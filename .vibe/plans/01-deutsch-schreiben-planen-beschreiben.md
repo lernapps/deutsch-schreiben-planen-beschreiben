@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -88,9 +88,10 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: 1. ja (Mustertext + Mängelkatalog). 2. ja (Zeitstrahl ganz kopieren, Modus bericht, nach dem Bau melden). 3. ja zu den Generatoren; Schreibfeld klein (Absätze, Überschrift, fett, kursiv, rückgängig; kopieren/einfügen kann der Browser), Übung ist Gliedern, nichts speichern; über 5 kB gzip vorher fragen.
 
 ### Answers
 
@@ -116,15 +117,15 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -133,11 +134,40 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Seiten** (7 Kapitel, 14 Seiten + 1 Wiederholung). Jede Seite: Einstiegsaufgabe, Prinzip mit Beispiel, Gegenbeispiel und typischem Fehler, „Merke“, mindestens vier Übungen von leicht nach schwer, davon eine feste Pflichtübung der Runtime. Die letzte Seite jedes Kapitels endet mit `open-task` (Checkliste + Musterlösung).
+
+| Kap. / Seite | Einstieg | Wechsel der Tätigkeit | Ertrag und Anlass |
+|---|---|---|---|
+| ziel/wer-liest | Zwei Nachrichten zum selben Hamster: Welche ging an die Eltern? | wählen, sortieren, zuordnen | zwei Fragen „Wer liest? Was soll er wissen oder tun?“; Ferienplatz für den Klassenhamster |
+| ziel/passend-schreiben | Ein Satz an Freundin, Schulleiter, jüngeres Kind | vergleichen, streichen, selbst schreiben | eigene Bitte; Checkliste Frage 1 |
+| plan/sammeln | ungeordneter Cluster zum Waldausflug | Ästen zuordnen, Fremdes streichen | Mindmap |
+| plan/schreibplan | ein Text ohne Plan springt | ordnen, Anfang/Mitte/Schluss, selbst planen | eigener Schreibplan; Frage 2 |
+| rechner/gliedern | Rezept „Bananenbrot für Riesen“ als Block | im Schreibfeld gliedern, wählen | „Neuer Gedanke, neuer Absatz“ |
+| rechner/formatieren | überladener Text | aufräumen, zuordnen, Auftrag fürs echte Programm | Frage 3 |
+| ueberarbeiten/checkliste | Einladung an die Großeltern mit „Leute“ | Frage für Frage prüfen, bessere Fassung wählen | Fragen 1–4 als Werkzeug |
+| ueberarbeiten/von-anderen | Was hilft mehr: „Ist gut“ oder eine Textlupe? | zuordnen, ordnen, selbst Rückmeldung schreiben | Schreibkonferenz |
+| beschreiben/gegenstand | Fundbüro: Welche Tasche ist gemeint? | ordnen, sachlich/wertend sortieren, zur Zeichnung | Fundmeldung |
+| beschreiben/person | gezeichnete Figur im Regenmantel | Sätze zur Zeichnung prüfen, ordnen, schreiben | Frage 5 |
+| anleiten/weg | Weg zur Geburtstagsfeier | Karte verfolgen, Sätze ordnen, falschen Satz finden, schreiben | Wegbeschreibung für einen Gast |
+| anleiten/vorgang | Rezept mit fehlendem Schritt | trennen, ordnen, Form prüfen, schreiben | Frage 6 |
+| berichten/das-brauchst-du (`recap`) | — | zwei Sätze auf dem Zeitstrahl | Präsens/Präteritum aus E03 |
+| berichten/w-fragen | Kürbis rollt über den Schulhof | W-Fragen zuordnen, Zeitfolge auf dem Strahl | Berichtsgerüst |
+| berichten/sachlich | Erlebnisfassung und Bericht nebeneinander | sachlich/erzählend, Präteritum, mit 7 Fragen prüfen, schreiben | Bericht für die Schülerzeitung; Frage 7 |
+
+**Muster:** *Sortieren* (Karten in Fächer; Ziel, Ast, Teil des Plans, sachlich/wertend/vage, Material/Schritt, W-Frage). *Ordnen* (Sätze in die einzig richtige Folge; nur wo Signalwörter oder Ablauf die Folge festlegen, sonst gelten alle zulässigen Folgen). *Prüfen mit Checkliste* (Mustertext mit 1–3 Mängeln; Urteil und Stelle). *Wählen* (`single-choice`, `generated` mit ≥4 Antworten; Position gemischt, per Test geprüft). *Selbst schreiben* (`open-task`).
+
+**Komponenten** (je `<Name>.vue/.ts/.test.ts`; Texte für Kinder und Daten in `src/data/*.yaml`):
+
+- Kopien: `Schreibfahrplan`, `SchreibfahrplanAnzeige` (K-01): Station sehen und Schritte zuordnen. `Checkliste`, `ChecklisteAnzeige` (K-02): Kern mit Mustertext und Mängelkatalog. `Zeitstrahl` + Satzbaukasten (K-12/K-15), neu Modus `bericht` (3–5 Sätze eines Berichts nach Zeitangaben vor dem Jetzt ordnen).
+- `Sortieren`: Aufgabe = Thema und gemischte Karten; prüft das Fach je Karte; `reason` nennt die erste falsche Karte und die Frage des Fachs.
+- `Ordnen`: Aufgabe = gemischte Sätze (generiert aus Vorrat, ohne Vorauswahl); prüft die Folge (Gruppen, die tauschen dürfen, stehen in den Daten); `reason` nennt das Signalwort.
+- `Zeichnung` (nur Anzeige) und `Bildsaetze` (Übung): gezeichnete Figur oder Gegenstand aus Merkmalen (SVG); Sätze als „genau“, „vage“, „wertet“, „stimmt nicht“ einordnen; der Generator kennt jedes Merkmal.
+- `Wegkarte`: Raster-Stadtplan, Start, Ziel, kürzester Weg, Sätze dazu (einer falsch); Antwort: falschen Satz markieren bzw. Sätze ordnen; `reason` zeigt, wohin der Satz führt. Kein Zeichnen eigener Wege.
+- `Schreibfeld`: Text ohne Absätze; das Kind setzt Absatzgrenzen, wählt eine Überschrift und räumt Überformatierung auf (fett/kursiv), mit Rückgängig. Geprüft: Absatzgrenzen, Überschrift, verbliebene Hervorhebung. Nichts gespeichert, kein bestimmtes Programm. Grenze 5 kB gzip.
+
+**Was die App nicht kann:** eigene Texte bewerten (Selbstkontrolle mit Checkliste), ein echtes Textprogramm ersetzen.
+
+**Fremde Voraussetzung:** nur `tempus-praesens-praeteritum` (Wiederholungsseite). **Neues Kapitel:** Ordner mit `chapter.yaml`, Daten in `src/data/`, Frage in `checkfragen.yaml`.
 
 ## Code
 
@@ -157,12 +187,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite ziel/wer-liest: app.yaml, Kapitel 1, Komponenten Sortieren und SchreibfahrplanAnzeige; zeigt Erklärung, generierte Wahl, Sortieren, feste Frage.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 und 2: ziel/passend-schreiben, plan/sammeln, plan/schreibplan; Komponente Ordnen; Kopie Schreibfahrplan.
+- [ ] Kapitel 3: rechner/gliedern, rechner/formatieren mit Schreibfeld.
+- [ ] Kapitel 4: Kopie Checkliste mit Mustertext und Mängelkatalog; ueberarbeiten/checkliste, ueberarbeiten/von-anderen.
+- [ ] Kapitel 5: Zeichnung und Bildsaetze; beschreiben/gegenstand, beschreiben/person.
+- [ ] Kapitel 6: Wegkarte; anleiten/weg, anleiten/vorgang.
+- [ ] Kapitel 7: Kopie Zeitstrahl mit Modus bericht; berichten/das-brauchst-du, berichten/w-fragen, berichten/sachlich.
+- [ ] Zwei Prüfer (Kind, fachlich), dann Korrekturen, dann Fable-Prüfer nach Nachtrag 4, Korrekturen, die zwei Prüfer über geänderte Seiten.
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
