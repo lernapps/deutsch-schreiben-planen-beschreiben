@@ -1,10 +1,18 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/schreiben
+title: Schreiben planen, beschreiben, berichten
+intro: |
+  Schreiben ist ein Weg mit vier Stationen: **Ziel und Adressat**, **Plan**, **Schreiben** und **Überarbeiten**. Du lernst
+  diesen Weg und gehst ihn dann mit Beschreibungen, Anleitungen und Berichten.
+
+  Am Ende hast du eine Checkliste mit sieben Fragen. Mit ihr prüfst du jeden Sachtext, auch deinen eigenen.
 languages: [de]
-chapters: [thema]
+chapters: [ziel]
+scope:
+  out: [Erzählungen schreiben, Zeichensetzung, Bildbeschreibung, sachlicher Brief]
+tutor:
+  rules: |
+    Die App übt das Schreiben mit dem Schreibfahrplan: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten. Hilf dem
+    Kind, selbst zu entscheiden: Frage nach Leser und Ziel, statt den Satz vorzugeben. Schreib nie den Text des Kindes.
+    Die Frage „Wer liest das?“ und „Was soll der Leser danach wissen oder tun?“ helfen beim Entscheiden.

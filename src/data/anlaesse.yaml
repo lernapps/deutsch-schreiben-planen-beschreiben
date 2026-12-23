@@ -1,0 +1,61 @@
+# Anlässe mit einem Satz und seinem Ziel, für die generierte Wahl auf ziel/wer-liest. Je Ziel gleich viele.
+- {
+    anlass: "Für das Sommerfest werden Helfer gesucht.",
+    satz: "Können Sie uns beim Aufbauen helfen?",
+    ziel: um etwas bitten,
+  }
+- {
+    anlass: "Du möchtest dir das Fahrrad deiner Schwester leihen.",
+    satz: "Darf ich bitte am Samstag dein Rad nehmen?",
+    ziel: um etwas bitten,
+  }
+- {
+    anlass: "Deine Oma hat am Sonntag Geburtstag.",
+    satz: "Kannst du mir sagen, was du dir wünschst?",
+    ziel: um etwas bitten,
+  }
+- {
+    anlass: "Die Theatergruppe spielt ein neues Stück.",
+    satz: "Die Aufführung ist am Dienstagabend in der Aula.",
+    ziel: informieren,
+  }
+- {
+    anlass: "Am Schultor wird gebaut.",
+    satz: "Ab Montag ist der Eingang an der Gartenstraße offen.",
+    ziel: informieren,
+  }
+- {
+    anlass: "Eure Gruppe stellt ein Tier vor.",
+    satz: "Ein Igel hält von November bis März Winterschlaf.",
+    ziel: informieren,
+  }
+- {
+    anlass: "Ihr wollt, dass die Parallelklasse euer Spiel spielen kann.",
+    satz: "Verteilt zuerst fünf Karten an jeden Spieler.",
+    ziel: anleiten,
+  }
+- {
+    anlass: "Dein Freund will deine Pfannkuchen nachkochen.",
+    satz: "Verrühre zuerst das Ei mit der Milch.",
+    ziel: anleiten,
+  }
+- {
+    anlass: "Dein Nachbar soll deine Pflanzen gießen.",
+    satz: "Gieße die Basilikumtöpfe jeden zweiten Tag.",
+    ziel: anleiten,
+  }
+- {
+    anlass: "Die Schülerzeitung bringt eine Seite zum Lachen.",
+    satz: "Unser Mathebuch hat mehr Aufgaben als ein Krake Arme.",
+    ziel: unterhalten,
+  }
+- {
+    anlass: "Beim Klassenabend wird vorgelesen.",
+    satz: "Es war einmal ein Wecker, der selbst verschlafen wollte.",
+    ziel: unterhalten,
+  }
+- {
+    anlass: "Du schreibst deiner Freundin eine lustige Karte.",
+    satz: "Mein Bruder hat heute mit einer Banane telefoniert.",
+    ziel: unterhalten,
+  }

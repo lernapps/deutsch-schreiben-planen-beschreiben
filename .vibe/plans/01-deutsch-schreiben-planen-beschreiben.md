@@ -183,12 +183,12 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite ziel/wer-liest: app.yaml, Kapitel 1, Komponenten Sortieren und SchreibfahrplanAnzeige; zeigt Erklärung, generierte Wahl, Sortieren, feste Frage.
+- [x] Musterseite ziel/wer-liest: app.yaml, Kapitel 1, Komponenten Sortieren und SchreibfahrplanAnzeige; zeigt Erklärung, generierte Wahl, Sortieren, feste Frage.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
