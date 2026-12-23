@@ -5,59 +5,71 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Schreiben planen, beschreiben, berichten“ (lernapps/apps#1485), `strand: deutsch/schreiben`, nur Deutsch.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch, Gymnasium, erste Stufe (Stufe nur intern nennen, nie in Texten der App: gemeinsame Regeln, Nachtrag 1).
+Orientierung: KMK-Bildungsstandards Deutsch ESA/MSA, Fassung 23.06.2022, Kapitel 4.2 Schreiben (S. 24–27),
+<https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Deutsch.pdf>.
+Reihenfolge und Zuschnitt: Issue lernapps/apps#1485 und Lernlandkarte.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel / Seite | Baustein | Ich kann … |
+|---|---|---|
+| ziel/wer-liest, ziel/passend-schreiben | schreibziel-und-adressat | vor dem Schreiben klären, für wen und wozu ich schreibe, und meinen Text danach ausrichten |
+| plan/sammeln, plan/schreibplan | schreibplan | Ideen mit Cluster oder Mindmap sammeln und daraus einen Schreibplan machen |
+| rechner/gliedern, rechner/formatieren | textverarbeitung | mit einem Textverarbeitungsprogramm einen Text schreiben, gliedern und formatieren |
+| ueberarbeiten/checkliste, ueberarbeiten/von-anderen | texte-ueberarbeiten | einen Text mit einer Checkliste, der Textlupe oder in einer Schreibkonferenz überarbeiten |
+| beschreiben/gegenstand | gegenstand-beschreiben | einen Gegenstand oder ein Tier sachlich, genau und in sinnvoller Reihenfolge beschreiben |
+| beschreiben/person | personenbeschreibung | eine Person nach Gesamteindruck, Einzelheiten und Besonderheiten beschreiben |
+| anleiten/weg | wegbeschreibung | einen Weg so beschreiben, dass andere ihn finden |
+| anleiten/vorgang | vorgangsbeschreibung | einen Vorgang Schritt für Schritt beschreiben |
+| berichten/w-fragen, berichten/sachlich | bericht | über ein Ereignis sachlich und in zeitlicher Reihenfolge berichten und dabei die W-Fragen beantworten |
+
+`berichten/das-brauchst-du` wiederholt `deutsch/tempus-praesens-praeteritum` (Explainer Zeitformen).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Sieben Kapitel = sieben Fragen der Checkliste. Seite: Abschnitte `einstieg` (erst eine Aufgabe, dann die Erklärung),
+`regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Merke), `uebung` (mindestens vier Übungen, leicht nach
+schwer, mindestens eine feste Frage). Die letzte Seite eines Kapitels endet mit Abschnitt `schreiben`: `open-task`
+mit Checkliste und Musterlösung. Höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Anrede „du“. Schreibfahrplan, Station (1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten), Adressat
+(„wer liest“), Ziel (informieren, anleiten, um etwas bitten, unterhalten), Schreibplan, Cluster, Mindmap, Checkliste,
+sachlich, wertend, Präsens, Präteritum (Fachausdrücke wie KMK). Kein bestimmtes Textprogramm.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Wählen**: `single-choice` oder `generated` (≥ 4 Antworten). Richtige Stelle wechselt; gleich viele Angebote.
+  Beispiel `ziel/wer-liest#wer-liest-ziel`.
+- **Sortieren** (`Sortieren`, `src/data/sortieren.yaml`): Karten in Fächer; jede Runde hat mindestens einen
+  Grenzfall, den die Rückmeldung erklärt.
+- **Ordnen** (`Ordnen`): gemischte Sätze; jede zulässige Vertauschung gilt (Test).
+- **Prüfen** (`Checkliste`): Mustertext mit 1–3 Mängeln, Urteil und Stelle je Frage.
+- **Schreiben**: `open-task` mit `points` und `solution`.
+- Absurde Beispiele sind selten, grammatisch richtig, ohne Gewalt, Beleidigung oder echte Personen.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Zeichnungen nur als eigene SVG (Komponenten `Zeichnung`, `Wegkarte`), erfundene Figuren, keine Fotos. Farbe nie das
+einzige Merkmal. Bilder von Personen werten keine Körper.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+KMK-Bildungsstandards (oben), Lernlandkarte <https://lernapps.net/apps/map/deutsch/>, Amtliches Regelwerk des Rats für
+deutsche Rechtschreibung (bei Schreibweisen und Zeichen), DWDS für Präteritumformen. Alle Texte selbst geschrieben.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Ordner `src/<kapitel>/` mit `chapter.yaml`, Kapitel in `src/app.yaml`. 2. Seiten nach „Content structure“.
+3. Kartendaten in `src/data/`, Frage in `src/data/checkfragen.yaml`. 4. `npx vp build`, `npx --no -- lernapps check`,
+commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Aus Welle 1: richtige Option nicht immer an derselben Stelle; Ablenker aus demselben Text; nichts vormarkiert.
