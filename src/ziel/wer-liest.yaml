@@ -19,18 +19,18 @@ blocks:
         id: wer-liest-kruemel
         text: Welche Nachricht schickst du den Eltern?
         options:
-          - text: "„Liebe Eltern, unser Hamster Krümel braucht in den Ferien zwei Wochen lang ein Zuhause. Wir hoffen, dass alles gut geht.“"
+          - text: "„Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Die Ferien beginnen am Freitag. Unsere Lehrerin ist Frau Sommer.“"
             correct: false
-            info: "Höflich, aber ohne Bitte. Die Eltern wissen nicht, dass sie etwas tun sollen."
-          - text: "„Liebe Eltern, können Sie Krümel nehmen? Sie wissen ja, worum es geht. Vielen Dank für Ihre Hilfe.“"
+            info: "Alle Angaben stimmen, aber die Bitte fehlt. Die Eltern wissen nicht, dass sie etwas tun sollen."
+          - text: "„Liebe Kinder, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer von euch nimmt ihn? Sagt bis Freitag Frau Sommer Bescheid.“"
             correct: false
-            info: "Das hat jemand für sich selbst geschrieben. Die Eltern wissen weder, wie lange Krümel bleiben soll, noch, bei wem sie sich melden sollen."
-          - text: "„Liebe Eltern, wer nimmt unseren Hamster Krümel in den Ferien zwei Wochen lang auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
+            info: "Falscher Adressat: Ob Krümel kommen darf, entscheiden die Eltern. An sie muss die Nachricht gehen."
+          - text: "„Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
             correct: true
-            info: "Sie sagt, was die Klasse braucht, wie lange, und was die Eltern tun sollen."
-          - text: "„Liebe Eltern, Krümel mag Gurken und schläft den ganzen Tag. Ist das nicht lustig? Viele Grüße von der Klasse.“"
+            info: "Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden."
+          - text: "„Liebe Eltern, unser Hamster Krümel schläft zwei Wochen lang jeden Tag und rennt nachts im Rad. Ist das nicht ein lustiger Kerl?“"
             correct: false
-            info: "Das unterhält. Die Eltern erfahren nicht, dass die Klasse ein Zuhause für ihn sucht."
+            info: "Das soll unterhalten. Dass die Klasse ein Zuhause für ihn sucht, erfahren die Eltern nicht."
         explanation: |
           Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du
           vorher weißt, wer liest und was danach passieren soll.
@@ -191,10 +191,10 @@ blocks:
           - text: "„Liebe Nachbarklasse, am Mittwochnachmittag proben wir auf dem Hof. Könnt ihr dann bitte woanders spielen?“"
             correct: true
             info: "Leser: die Nachbarklasse. Ziel: um etwas bitten. Wann und was sie tun sollen, steht da."
-          - text: "„Liebe Nachbarklasse, wir proben ein Theaterstück. Es geht um einen Drachen, der Angst vor Mäusen hat.“"
+          - text: "„Liebe Nachbarklasse, am Mittwochnachmittag proben wir ein Stück über einen Drachen, der Angst vor Mäusen hat.“"
             correct: false
             info: "Das informiert über das Stück. Die Bitte fehlt."
-          - text: "„Wir bitten um Ruhe. Die Theatergruppe.“"
+          - text: "„Liebe Alle, wir brauchen bald unbedingt Ruhe, weil wir viel proben müssen. Bitte denkt daran. Die Theatergruppe.“"
             correct: false
-            info: "Wer soll ruhig sein, wann und wo? Die Leser können nichts damit anfangen."
+            info: "Wer soll ruhig sein, wann und wo? Die Leser wissen nicht, was sie tun sollen."
         explanation: Erst Leser und Ziel klären, dann den Text wählen, der beides trifft.

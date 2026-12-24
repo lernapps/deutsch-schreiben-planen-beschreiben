@@ -192,8 +192,9 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Vorgabe: falsche Optionen gleich lang und gleich vollständig, nur Ziel und Adressat entscheiden. Weiter mit Kapitel 1 und 2.
 - [ ] Kapitel 1 und 2: ziel/passend-schreiben, plan/sammeln, plan/schreibplan; Komponente Ordnen; Kopie Schreibfahrplan.
 - [ ] Kapitel 3: rechner/gliedern, rechner/formatieren mit Schreibfeld.
 - [ ] Kapitel 4: Kopie Checkliste mit Mustertext und Mängelkatalog; ueberarbeiten/checkliste, ueberarbeiten/von-anderen.
