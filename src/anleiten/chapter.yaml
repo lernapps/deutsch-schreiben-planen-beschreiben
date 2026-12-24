@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Anleiten
+summary: Du beschreibst Wege und Vorgänge so, dass andere sie Schritt für Schritt nachgehen können.
+pages: [weg, vorgang]

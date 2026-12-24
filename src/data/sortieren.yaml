@@ -262,3 +262,41 @@
       text: "Der Text ist super, super, super."
       hinweis: "Erfährt Ali etwas Genaues?"
       grenzfall: "klingt freundlich, sagt aber nichts darüber, was gut ist oder fehlt."
+# ---------- anleiten/vorgang: Material oder Schritt
+- id: papierhut
+  auftrag: "Du schreibst eine Anleitung zum Falten eines Papierhuts."
+  faecher:
+    - { id: material, name: Material }
+    - { id: schritte, name: Schritte }
+  karten:
+    - {
+        id: ph1,
+        fach: material,
+        text: "ein großes Blatt Papier",
+        hinweis: "Ist es etwas, das man braucht, oder etwas, das man tut?",
+      }
+    - { id: ph2, fach: material, text: "Klebeband", hinweis: "Holt man das vorher oder macht man es?" }
+    - {
+        id: ph3,
+        fach: material,
+        text: "Buntstifte zum Bemalen",
+        hinweis: "Braucht man sie oder ist es eine Tätigkeit?",
+      }
+    - { id: ph4, fach: schritte, text: "Falte das Blatt in der Mitte.", hinweis: "Ist es etwas, das man tut?" }
+    - {
+        id: ph5,
+        fach: schritte,
+        text: "Knick die Ecken zur Mitte.",
+        hinweis: "Steht darin ein Verb, das eine Handlung nennt?",
+      }
+    - { id: ph6, fach: schritte, text: "Bemale den fertigen Hut.", hinweis: "Ist es etwas, das man tut?" }
+    - id: ph7
+      fach: schritte
+      text: "Nimm eine Schere und schneide den Rand gerade."
+      hinweis: "Was tut man hier?"
+      grenzfall: "nennt die Schere, sagt aber, was man tut. Die Schere selbst gehört ins Material."
+    - id: ph8
+      fach: material
+      text: "Schere (nur für den Rand)"
+      hinweis: "Ist es etwas, das man braucht, oder etwas, das man tut?"
+      grenzfall: "klingt nach Schneiden, ist aber nur das Werkzeug, das man vorher holt."

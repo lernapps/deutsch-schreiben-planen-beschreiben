@@ -150,3 +150,55 @@
     - { id: h2, platz: 2, text: "Ihre Haare sind kurz und grau.", hinweis: "Kopf oder Kleidung zuerst?" }
     - { id: h3, platz: 3, text: "Sie trägt braune Stiefel.", hinweis: "Was kommt nach dem Kopf?" }
     - { id: h4, platz: 4, text: "Am Arm hängt eine gelbe Tasche.", hinweis: "Wann kommen die Gegenstände?" }
+# ---------- anleiten
+- id: weg-fest
+  auftrag: "Du erklärst deinem Cousin den Weg zur Feier. Er steht am Bahnhof."
+  saetze:
+    - { id: wf1, platz: 1, text: "Geh aus dem Bahnhof und bieg links ab.", hinweis: "Wo beginnt der Weg?" }
+    - {
+        id: wf2,
+        platz: 2,
+        text: "Geh an der Bäckerei vorbei bis zum Brunnen.",
+        hinweis: "Von wo aus kommt man zur Bäckerei?",
+      }
+    - {
+        id: wf3,
+        platz: 3,
+        text: "Am Brunnen biegst du rechts in die Gartenstraße.",
+        hinweis: "Wann ist man am Brunnen?",
+      }
+    - { id: wf4, platz: 4, text: "Dort ist es das dritte Haus auf der linken Seite.", hinweis: "Wo ist „dort“?" }
+    - { id: wf5, platz: 5, text: "Klingel dann bei Familie Sommer.", hinweis: "Wann klingelt man?" }
+- id: weg-bus
+  auftrag: "Du erklärst, wie man von der Schule zum Schwimmbad kommt."
+  saetze:
+    - { id: wb1, platz: 1, text: "Geh vom Schultor zur Haltestelle Lindenplatz.", hinweis: "Wo beginnt der Weg?" }
+    - { id: wb2, platz: 2, text: "Steig dort in den Bus Linie 5.", hinweis: "Wo ist „dort“?" }
+    - { id: wb3, platz: 3, text: "Fahr vier Haltestellen bis zum Stadtpark.", hinweis: "Womit fährt man?" }
+    - { id: wb4, platz: 4, text: "Steig aus und geh durch das Parktor.", hinweis: "Wann steigt man aus?" }
+    - { id: wb5, platz: 5, text: "Hinter dem Tor siehst du das Schwimmbad.", hinweis: "Hinter welchem Tor?" }
+- id: brot
+  auftrag: "Du erklärst, wie man ein Käsebrot macht."
+  saetze:
+    - { id: br1, platz: 1, text: "Leg eine Scheibe Brot auf den Teller.", hinweis: "Womit fängt man an?" }
+    - { id: br2, platz: 2, text: "Streich Butter darauf.", hinweis: "Worauf?" }
+    - { id: br3, platz: 3, text: "Leg den Käse auf die Butter.", hinweis: "Welche Schicht ist schon da?" }
+    - { id: br4, platz: 4, text: "Belege den Käse mit Gurkenscheiben.", hinweis: "Wo liegt der Käse dann schon?" }
+- id: drachen
+  auftrag: "Du erklärst, wie man einen Papierhut faltet."
+  saetze:
+    - { id: hu1, platz: 1, text: "Falte ein großes Blatt einmal in der Mitte.", hinweis: "Womit beginnt man?" }
+    - {
+        id: hu2,
+        platz: 2,
+        text: "Falte die beiden oberen Ecken zur Mitte.",
+        hinweis: "Was hat man nach dem ersten Falten?",
+      }
+    - { id: hu3, platz: 3, text: "Klapp den unteren Rand vorn nach oben.", hinweis: "Wann sind die Ecken dran?" }
+    - { id: hu4, platz: 3, text: "Klapp den unteren Rand hinten nach oben.", hinweis: "Wann sind die Ecken dran?" }
+    - {
+        id: hu5,
+        platz: 4,
+        text: "Zum Schluss ziehst du den Hut auf.",
+        hinweis: "Was geht erst, wenn alles gefaltet ist?",
+      }

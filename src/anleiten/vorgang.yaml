@@ -1,0 +1,172 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vorgänge beschreiben
+description: Material und Schritte so beschreiben, dass jemand den Vorgang nachmachen kann.
+competencies: [vorgangsbeschreibung]
+scope: |
+  Die Kinder nennen zuerst das Material, beschreiben die Schritte in der richtigen Reihenfolge, lückenlos und in
+  gleicher Form (du, man oder ich), mit Verben, die passen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Rezept, das nicht gelingt
+    blocks:
+      - type: text
+        text: |
+          Lea schreibt ein Rezept für Obstsalat: „Schäle die Banane. Stell die Schüssel auf den Tisch. Rühr alles um.“
+      - type: single-choice
+        id: vorgang-einstieg
+        text: Was fehlt, damit ein anderes Kind den Salat machen kann?
+        options:
+          - text: Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen.
+            correct: true
+            info: "Ohne Zutaten und alle Schritte muss das Kind raten."
+          - text: Ein schöner Schlusssatz darüber, wie lecker der Salat am Ende wird.
+            correct: false
+            info: "Das hilft beim Nachmachen nicht."
+          - text: Eine lange Erklärung, warum Obstsalat für Kinder gesund ist.
+            correct: false
+            info: "Das gehört nicht zur Anleitung."
+          - text: Ein Bild der Küche, in der Lea den Salat gemacht hat.
+            correct: false
+            info: "Das Bild zeigt nicht, was man tun muss."
+        explanation: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
+  - type: section
+    id: regel
+    title: Material, dann Schritte
+    blocks:
+      - type: text
+        text: |
+          Zuerst steht das **Material** (oder die Zutaten). Dann folgen die **Schritte**, einer nach dem anderen, ohne
+          Lücke. Bleib bei einer Form: **du** („Schäle …“), **man** („Man schält …“) oder **ich** („Ich schäle …“).
+          Wörter wie **zuerst**, **dann**, **danach** und **zum Schluss** zeigen die Reihenfolge.
+      - type: example
+        title: Obstsalat, gut beschrieben
+        blocks:
+          - type: text
+            text: |
+              Zutaten: eine Banane, ein Apfel, etwas Saft.
+
+              Schäle zuerst die Banane. Schneide dann Banane und Apfel in Stücke. Gib alles in eine Schüssel. Gieß zum
+              Schluss den Saft darüber und rühr um.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Erst Material, dann Schritte. Alles in einer Form.
+
+              Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder lässt einen Schritt aus.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: vorgang-teile
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: papierhut
+          anzahl: 6
+          texte:
+            karte: Gehört der Eintrag zum Material oder zu den Schritten?
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jeden Eintrag zu. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Einträge
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "ph2": "material",
+                    "ph5": "schritte",
+                    "ph8": "material",
+                    "ph7": "schritte",
+                    "ph3": "material",
+                    "ph6": "schritte",
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "ph2": "schritte",
+                    "ph5": "schritte",
+                    "ph8": "material",
+                    "ph7": "schritte",
+                    "ph3": "material",
+                    "ph6": "schritte",
+                  },
+              }
+      - type: vue-component
+        id: vorgang-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: brot,drachen
+          texte:
+            frage: Bring die Schritte in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Schritte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["hu1", "hu2", "hu4", "hu3", "hu5"] }
+          rejected:
+            - { seed: 1, answer: ["hu5", "hu2", "hu4", "hu3", "hu1"] }
+      - type: generated
+        id: vorgang-form
+        given:
+          a: { pick: 1, from: { data: schritte } }
+        task:
+          text: |
+            „{{a.satz}}“
+
+            In welcher Form steht der Satz?
+        answer:
+          value: a.form
+          compare: { choice: ["Aufforderung mit „du“", "Aussage mit „man“", "Aussage mit „ich“", eine Frage] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: Sieh dir das erste Wort und das Zeichen am Ende an.
+      - type: single-choice
+        id: vorgang-luecke
+        text: |
+          „Falte das Blatt in der Mitte. Zieh die untere Ecke nach oben. Jetzt hast du einen Hut.“ Welcher Schritt fehlt
+          wahrscheinlich?
+        options:
+          - text: Die oberen Ecken zur Mitte falten.
+            correct: true
+            info: "Ohne diesen Schritt entsteht keine Spitze."
+          - text: Ein Foto vom fertigen Hut machen.
+            correct: false
+            info: "Das ist kein Schritt zum Hut."
+          - text: Den Hut auf den Kopf setzen und lachen.
+            correct: false
+            info: "Erst muss der Hut entstehen."
+          - text: Das Papier in eine Schublade legen.
+            correct: false
+            info: "Damit entsteht nichts."
+        explanation: Zwischen zwei Sätzen darf kein Schritt fehlen.
+  - type: section
+    id: schreiben
+    title: Du leitest an
+    blocks:
+      - type: open-task
+        id: vorgang-eigener
+        task: |
+          Beschreibe einem Kind, wie man ein belegtes Brot macht. Stell dir vor, du hast diese Notizen gemacht: *Brot ·
+          Butter · Käse · Gurke · Messer · Teller*.
+        answer: [text, photo]
+        points:
+          - { text: "Zuerst das Material, dann die Schritte.", source: /anleiten/vorgang/#regel }
+          - { text: "Kein Schritt fehlt, die Reihenfolge stimmt.", source: /anleiten/vorgang/#regel }
+          - { text: "Alles in einer Form (du, man oder ich).", source: /anleiten/vorgang/#regel }
+        solution: |
+          Material: Brot, Butter, Käse, Gurke, Messer, Teller. Leg zuerst eine Scheibe Brot auf den Teller. Streich
+          dann mit dem Messer Butter darauf. Leg danach den Käse auf die Butter. Schneide die Gurke in Scheiben. Leg
+          zum Schluss die Gurkenscheiben auf den Käse.

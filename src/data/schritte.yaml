@@ -1,0 +1,81 @@
+# Vorgänge: Ein Satz und seine Form (generated vorgang-form). Für diese App geschrieben (CC BY 4.0).
+- {
+    satz: "Schneide den Apfel in vier Teile.",
+    form: Aufforderung mit „du“,
+    w1: "Aussage mit „man“",
+    m1: "Hier steht kein „man“. Sieh das erste Wort an.",
+    w2: "Aussage mit „ich“",
+    m2: "Hier spricht niemand von sich.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Man rührt den Teig, bis er glatt ist.",
+    form: "Aussage mit „man“",
+    w1: Aufforderung mit „du“,
+    m1: "Das Verb steht nicht am Anfang.",
+    w2: "Aussage mit „ich“",
+    m2: "Es spricht niemand von sich.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Ich klebe die Ecken fest.",
+    form: "Aussage mit „ich“",
+    w1: Aufforderung mit „du“,
+    m1: "Hier wird niemand aufgefordert.",
+    w2: "Aussage mit „man“",
+    m2: "Hier steht „ich“, nicht „man“.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Falte das Blatt in der Mitte.",
+    form: Aufforderung mit „du“,
+    w1: "Aussage mit „man“",
+    m1: "Hier steht kein „man“.",
+    w2: "Aussage mit „ich“",
+    m2: "Hier spricht niemand von sich.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Man legt die Pappe auf den Tisch.",
+    form: "Aussage mit „man“",
+    w1: Aufforderung mit „du“,
+    m1: "Das Verb steht nicht am Anfang.",
+    w2: "Aussage mit „ich“",
+    m2: "Es spricht niemand von sich.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Gieße die Pflanze mit einem halben Glas Wasser.",
+    form: Aufforderung mit „du“,
+    w1: "Aussage mit „man“",
+    m1: "Hier steht kein „man“.",
+    w2: "Aussage mit „ich“",
+    m2: "Niemand spricht von sich.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Ich rolle den Teig dünn aus.",
+    form: "Aussage mit „ich“",
+    w1: Aufforderung mit „du“,
+    m1: "Hier wird niemand aufgefordert.",
+    w2: "Aussage mit „man“",
+    m2: "Hier steht „ich“.",
+    w3: eine Frage,
+    m3: "Am Ende steht kein Fragezeichen.",
+  }
+- {
+    satz: "Faltest du das Blatt in der Mitte?",
+    form: eine Frage,
+    w1: Aufforderung mit „du“,
+    m1: "Ein Fragezeichen am Ende zeigt eine Frage.",
+    w2: "Aussage mit „man“",
+    m2: "Hier steht kein „man“.",
+    w3: "Aussage mit „ich“",
+    m3: "Hier fragt jemand nach dem „du“.",
+  }

@@ -199,7 +199,7 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 - [x] Kapitel 3: rechner/gliedern, rechner/formatieren mit Schreibfeld.
 - [x] Kapitel 4: Kopie Checkliste mit Mustertext und Mängelkatalog; ueberarbeiten/checkliste, ueberarbeiten/von-anderen.
 - [x] Kapitel 5: Zeichnung und Bildsaetze; beschreiben/gegenstand, beschreiben/person.
-- [ ] Kapitel 6: Wegkarte; anleiten/weg, anleiten/vorgang.
+- [x] Kapitel 6: Wegkarte; anleiten/weg, anleiten/vorgang.
 - [ ] Kapitel 7: Kopie Zeitstrahl mit Modus bericht; berichten/das-brauchst-du, berichten/w-fragen, berichten/sachlich.
 - [ ] Zwei Prüfer (Kind, fachlich), dann Korrekturen, dann Fable-Prüfer nach Nachtrag 4, Korrekturen, die zwei Prüfer über geänderte Seiten.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
