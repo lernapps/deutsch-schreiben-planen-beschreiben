@@ -75,9 +75,9 @@ blocks:
           - text: Irgendetwas Schönes, das mir noch einfällt
             correct: false
             info: "Damit weißt du beim Schreiben nicht, was kommt."
-          - text: Bitte ganz viele Sätze über alles schreiben!
+          - text: Ausflug
             correct: false
-            info: "Das ist eine Aufforderung an dich selbst, aber kein Punkt aus dem Plan."
+            info: "Das ist nur das Thema. Welcher Punkt kommt?"
         explanation: Im Schreibplan stehen kurze Stichworte, keine fertigen Sätze.
       - type: vue-component
         id: plan-ordnen
@@ -109,6 +109,7 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jedes Stichwort einem Teil zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Stichworte
+
         examples:
           accepted:
             - {
@@ -183,8 +184,8 @@ blocks:
         id: plan-eigener
         task: |
           Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Stell dir vor, du hast dir diese
-          Notizen gemacht: *Treffpunkt Schule, 8 Uhr · Wanderweg am Bach · Regenschauer · Unterstand · Picknick ·
-          neue Jacke · zurück um 14 Uhr*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die
+          Notizen gemacht: *Picknick · neue Jacke · zurück um 14 Uhr · Regenschauer · Treffpunkt Schule, 8 Uhr ·
+          Unterstand · Wanderweg am Bach*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die
           Eltern nicht brauchen.
         answer: [text, photo]
         points:

@@ -5,7 +5,7 @@
     merkmal: farbe,
     wert: rot,
     genau: "Die Tasche ist rot.",
-    vage: "Die Tasche hat eine auffällige Farbe.",
+    vage: "Die Tasche hat irgendeine Farbe.",
     wertet: "Die Tasche hat eine wunderschöne Farbe.",
   }
 - {
@@ -13,7 +13,7 @@
     merkmal: farbe,
     wert: blau,
     genau: "Die Tasche ist blau.",
-    vage: "Die Tasche hat eine auffällige Farbe.",
+    vage: "Die Tasche hat irgendeine Farbe.",
     wertet: "Die Tasche hat eine wunderschöne Farbe.",
   }
 - {
@@ -21,7 +21,7 @@
     merkmal: farbe,
     wert: gruen,
     genau: "Die Tasche ist grün.",
-    vage: "Die Tasche hat eine auffällige Farbe.",
+    vage: "Die Tasche hat irgendeine Farbe.",
     wertet: "Die Tasche hat eine wunderschöne Farbe.",
   }
 - {
@@ -29,7 +29,7 @@
     merkmal: farbe,
     wert: gelb,
     genau: "Die Tasche ist gelb.",
-    vage: "Die Tasche hat eine auffällige Farbe.",
+    vage: "Die Tasche hat irgendeine Farbe.",
     wertet: "Die Tasche hat eine wunderschöne Farbe.",
   }
 - {

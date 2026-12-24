@@ -36,7 +36,7 @@ blocks:
       - type: text
         text: |
           Beschreibe Personen in einer festen Reihenfolge: erst den **Gesamteindruck** (etwa: ein Kind mit roter
-          Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände**. Schreib
+          Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände** und Besonderheiten. Schreib
           im Präsens, ohne Meinung und ohne Vermutung über den Charakter.
       - type: table
         caption: Meinung oder Beobachtung?
@@ -50,13 +50,30 @@ blocks:
         blocks:
           - type: text
             text: |
-              Schreib nur, was man sehen kann. Geh vom Kopf zu den Füßen.
+              Schreib nur, was man sehen kann. Erst der Gesamteindruck, dann von oben nach unten.
 
               Typischer Fehler: Du schreibst, was du über die Person denkst.
   - type: section
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: person-sachlich
+        text: Welcher Satz ist eine Beobachtung?
+        options:
+          - text: "„Der Mann trägt einen braunen Hut.“"
+            correct: true
+            info: "Das kann jeder sehen."
+          - text: "„Der Mann ist sicher sehr vergesslich.“"
+            correct: false
+            info: "Das ist eine Vermutung über den Charakter."
+          - text: "„Der Mann trägt einen schicken Hut.“"
+            correct: false
+            info: "„Schick“ ist eine Meinung."
+          - text: "„Der Mann wartet wohl auf jemanden.“"
+            correct: false
+            info: "Das ist eine Vermutung. Sehen kann man nur, dass er dasteht."
+        explanation: Eine Beobachtung kann jeder selbst prüfen.
       - type: vue-component
         id: person-bild
         component: Bildsaetze
@@ -105,23 +122,36 @@ blocks:
             - { seed: 1, answer: ["h1", "h2", "h3", "h4"] }
           rejected:
             - { seed: 1, answer: ["h4", "h3", "h2", "h1"] }
-      - type: single-choice
-        id: person-sachlich
-        text: Welcher Satz ist eine Beobachtung?
-        options:
-          - text: "„Der Mann trägt einen braunen Hut.“"
-            correct: true
-            info: "Das kann jeder sehen."
-          - text: "„Der Mann ist sicher sehr vergesslich.“"
-            correct: false
-            info: "Das ist eine Vermutung über den Charakter."
-          - text: "„Der Mann trägt einen albernen Hut.“"
-            correct: false
-            info: "„Albern“ ist eine Meinung."
-          - text: "„Der Mann ist der netteste weit und breit.“"
-            correct: false
-            info: "Das ist ein Urteil, keine Beobachtung."
-        explanation: Eine Beobachtung kann jeder selbst prüfen.
+      - type: vue-component
+        id: person-pruefen
+        component: Checkliste
+        props:
+          bisKapitel: 7
+          auswahl: fundmeldung
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "beschreiben": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "beschreiben": { "urteil": "erfuellt" },
+                  },
+              }
   - type: section
     id: schreiben
     title: Du beschreibst

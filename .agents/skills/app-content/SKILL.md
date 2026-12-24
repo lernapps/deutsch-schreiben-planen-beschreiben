@@ -50,7 +50,9 @@ sachlich, wertend, Präsens, Präteritum (Fachausdrücke wie KMK). Kein bestimmt
 - **Sortieren** (`Sortieren`, `src/data/sortieren.yaml`): Karten in Fächer; jede Runde hat mindestens einen
   Grenzfall, den die Rückmeldung erklärt.
 - **Ordnen** (`Ordnen`): gemischte Sätze; jede zulässige Vertauschung gilt (Test).
-- **Prüfen** (`Checkliste`): Mustertext mit 1–2 Mängeln, Urteil und Stelle je Frage.
+- **Prüfen** (`Checkliste`): Mustertext mit 1–2 Mängeln, Urteil und Stelle je Frage. In `checktexte.yaml` fügt
+  `neu: true` einen Störsatz ein, statt einen Kernsatz zu ersetzen; `offen` nennt Fragen, bei denen jedes Urteil über
+  diesen Satz gilt. Kein Mangel als Wortsalat oder Signalwort: echte Kinderfehler.
 - **Schreiben**: `open-task` mit `points` und `solution`.
 - Weitere Komponenten: `Schreibfeld` (gliedern, hervorheben; `src/data/schreibfeld.yaml`), `Bildsaetze` mit
   `Zeichnung` (Sätze zur Zeichnung: genau, ungenau, wertend, stimmt nicht; `bildsaetze.yaml`, `bildnamen.yaml`),

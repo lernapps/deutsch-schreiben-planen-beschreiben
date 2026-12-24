@@ -98,16 +98,33 @@ blocks:
           - text: "„Wir haben einen Turm gebaut. Er ist hoch und hat ein Dach.“"
             correct: true
             info: "Das Wort klingt nicht mehr dreimal, und der Sinn bleibt."
-          - text: "„Wir haben einen Turm gebaut. Das Ding ist hoch und das Ding hat ein Dach.“"
+          - text: "„Wir haben einen Turm gebaut. Es ist hoch und er hat ein Dach.“"
             correct: false
-            info: "„Ding“ ist ungenau und steht wieder doppelt."
-          - text: "„Turm gebaut, Turm hoch, Turm mit Dach, Turm fertig.“"
+            info: "„Es“ und „er“ meinen beide den Turm. Nur eines passt zu „der Turm“."
+          - text: "„Wir haben ihn gebaut. Er ist hoch. Er hat ein Dach.“"
             correct: false
-            info: "Jetzt klingt das Wort noch öfter."
+            info: "Jetzt weiß niemand, wer „ihn“ ist, und „er“ klingt zweimal."
           - text: "„Wir haben einen hohen Turm gebaut, der Turm ist ein Turm mit Dach.“"
             correct: false
             info: "Ein langer Satz, und „Turm“ steht dreimal darin."
         explanation: Ein Pronomen wie „er“ oder ein anderes passendes Wort ersetzt Wiederholungen.
+      - type: generated
+        id: checkliste-frage
+        given:
+          a: { pick: 1, from: { data: mangelsaetze } }
+        task:
+          text: |
+            In einem Text an **{{a.leser}}** steht: „{{a.satz}}“
+
+            Bei welcher Frage fällt dieser Satz durch?
+        answer:
+          value: a.frage
+          compare: { choice: ["1: Leser und Ziel", "2: Plan", "3: Überschrift", "4: verständlich, ohne Wiederholung"] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Frag: Passt er zum Leser? Steht er an der richtigen Stelle? Ist es eine Überschrift? Verstehe ich ihn, und klingt nichts doppelt?"
       - type: vue-component
         id: checkliste-pruefen
         component: Checkliste
@@ -141,23 +158,23 @@ blocks:
                     "verstaendlich": { "urteil": "erfuellt" },
                   },
               }
-      - type: generated
-        id: checkliste-frage
-        given:
-          a: { pick: 1, from: { data: mangelsaetze } }
-        task:
-          text: |
-            In einem Text an **{{a.leser}}** steht: „{{a.satz}}“
-
-            Bei welcher Frage fällt dieser Satz durch?
-        answer:
-          value: a.frage
-          compare: { choice: ["1: Leser und Ziel", "2: Plan", "3: Überschrift", "4: verständlich, ohne Wiederholung"] }
-        mistakes:
-          - { value: a.w1, message: "{{a.m1}}" }
-          - { value: a.w2, message: "{{a.m2}}" }
-          - { value: a.w3, message: "{{a.m3}}" }
-        hint: "Frag: Passt er zum Leser? Steht er an der richtigen Stelle? Ist es eine Überschrift? Verstehe ich ihn, und klingt nichts doppelt?"
+      - type: single-choice
+        id: checkliste-wie
+        text: "Du liest deinen Text mit Frage 2: Folgt er meinem Plan? Was tust du?"
+        options:
+          - text: "Ich lege den Plan daneben und vergleiche Punkt für Punkt."
+            correct: true
+            info: "So findest du fehlende und verrutschte Stellen."
+          - text: "Ich achte auf jedes Wort, das falsch geschrieben sein könnte."
+            correct: false
+            info: "Das ist eine andere Prüfung. Bleib bei einer Frage."
+          - text: "Ich prüfe gleich alle Fragen zusammen, das geht schneller."
+            correct: false
+            info: "Dann übersiehst du leicht etwas."
+          - text: "Ich lese nur den ersten Satz und schließe auf den Rest."
+            correct: false
+            info: "Ein Plan hat Anfang, Mitte und Schluss."
+        explanation: "Jede Frage hat ihren eigenen Durchgang."
   - type: section
     id: schreiben
     title: Du prüfst

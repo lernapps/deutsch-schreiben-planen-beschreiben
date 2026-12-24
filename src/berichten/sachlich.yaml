@@ -68,16 +68,14 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
+
         examples:
           accepted:
-            - {
-                seed: 1,
-                answer: { "sb2": "ja", "sb5": "nein", "sb8": "nein", "sb3": "ja", "sb7": "nein", "sb6": "nein" },
-              }
+            - { seed: 1, answer: { "sb1": "ja", "sb10": "ja", "sb2": "ja", "sb4": "ja", "sb8": "nein", "sb7": "nein" } }
           rejected:
             - {
                 seed: 1,
-                answer: { "sb2": "nein", "sb5": "nein", "sb8": "nein", "sb3": "ja", "sb7": "nein", "sb6": "nein" },
+                answer: { "sb1": "nein", "sb10": "ja", "sb2": "ja", "sb4": "ja", "sb8": "nein", "sb7": "nein" },
               }
       - type: generated
         id: sach-form
@@ -87,16 +85,24 @@ blocks:
           text: |
             „{{a.satz}}“
 
-            In welcher Zeitform steht der Satz, und passt er so in einen Bericht?
+            Ist der Satz sachlich, und steht er im Präteritum?
         answer:
           value: a.richtig
           compare:
-            { choice: ["Präteritum, passt", "Präsens, passt nicht", "Perfekt, passt nicht", "Zukunft, passt nicht"] }
+            {
+              choice:
+                [
+                  "Präteritum und sachlich",
+                  "Präteritum, aber nicht sachlich",
+                  "Sachlich, aber nicht Präteritum",
+                  "Weder sachlich noch Präteritum",
+                ],
+            }
         mistakes:
           - { value: a.w1, message: "{{a.m1}}" }
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
-        hint: "Sieh dir die Verbform an: ein Teil oder zwei Teile, mit „wird“?"
+        hint: "Mach zwei Proben: erst die Verbform, dann der Ton."
       - type: vue-component
         id: sach-pruefen
         component: Checkliste
@@ -132,6 +138,23 @@ blocks:
                     "bericht": { "urteil": "erfuellt" },
                   },
               }
+      - type: single-choice
+        id: sach-rede
+        text: "Frau Sommer hat „Schneller!“ gerufen. Wie steht das im Bericht?"
+        options:
+          - text: "„Frau Sommer feuerte die Klasse an.“"
+            correct: true
+            info: "Ohne wörtliche Rede, sachlich und im Präteritum."
+          - text: "„Frau Sommer rief: ‚Schneller, schneller!‘“"
+            correct: false
+            info: "Das ist wörtliche Rede. Gib wieder, was sie tat."
+          - text: "„Frau Sommer feuert die Klasse an.“"
+            correct: false
+            info: "Prüf die Zeitform."
+          - text: "„Die liebe Frau Sommer half uns toll.“"
+            correct: false
+            info: "Das ist eine Meinung, und der Ruf fehlt."
+        explanation: "Im Bericht gibst du Gesagtes ohne wörtliche Rede wieder."
   - type: section
     id: schreiben
     title: Du berichtest
@@ -148,15 +171,14 @@ blocks:
       - type: open-task
         id: sach-bericht
         task: |
-          Stell dir vor, du hast dir für die Schülerzeitung diese Notizen gemacht: *Freitag, 11 Uhr · Turnhalle ·
-          Staffellauf der Klassen · Klasse 2 führt · Staffelstab fällt · Klasse 1 gewinnt · Urkunden*. Schreib daraus
-          einen Bericht von fünf bis sieben Sätzen.
+          Stell dir vor, du hast dir für die Schülerzeitung diese Notizen gemacht: *Ali gewinnt · Bücherei · Jury aus drei
+          Kindern · Dienstag, 10 Uhr · Urkunde · sechs Kinder lesen vor · Vorlesewettbewerb*. Schreib daraus einen Bericht
+          von fünf bis sieben Sätzen.
         answer: [text, photo]
         points:
           - { text: "Die W-Fragen wer, was, wann und wo sind beantwortet.", source: /berichten/w-fragen/#regel }
           - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
           - { text: "Sachlich und im Präteritum.", source: /berichten/sachlich/#regel }
         solution: |
-          Am Freitag um 11 Uhr fand in der Turnhalle der Staffellauf der Klassen statt. Zuerst führte die zweite
-          Klasse. Dann fiel ihr der Staffelstab aus der Hand. So gewann die erste Klasse. Am Ende bekamen alle
-          Urkunden.
+          Am Dienstag um 10 Uhr fand in der Bücherei der Vorlesewettbewerb statt. Sechs Kinder lasen vor. Eine Jury aus
+          drei Kindern hörte zu. Am Ende gewann Ali. Er erhielt eine Urkunde.

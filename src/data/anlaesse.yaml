@@ -1,6 +1,6 @@
 # Anlässe mit einem Satz und seinem Ziel, für die generierte Wahl auf ziel/wer-liest. Je Ziel gleich viele. w1 bis w3 sind die falschen Ziele, m1 bis m3 ihre Rückmeldungen.
 - anlass: "Sommerfest, nächste Woche."
-  satz: "Wer hilft mir am Freitag beim Aufbauen der Tische?"
+  satz: "Bitte hilf mir am Freitag beim Aufbauen der Tische."
   ziel: um etwas bitten
   w1: informieren
   m1: "Der Satz will mehr, als dem Leser nur etwas mitzuteilen. Frag: Soll der Leser etwas tun, etwas nachmachen oder lachen?"
@@ -18,7 +18,7 @@
   w3: unterhalten
   m3: "Der Satz ist nicht zum Lachen oder Staunen gedacht. Was soll der Leser danach wissen oder tun?"
 - anlass: "Du planst eine Überraschung für Oma."
-  satz: "Schickst du mir ein Foto aus deinem Garten?"
+  satz: "Schick mir bitte ein Foto aus deinem Garten."
   ziel: um etwas bitten
   w1: informieren
   m1: "Der Satz will mehr, als dem Leser nur etwas mitzuteilen. Frag: Soll der Leser etwas tun, etwas nachmachen oder lachen?"

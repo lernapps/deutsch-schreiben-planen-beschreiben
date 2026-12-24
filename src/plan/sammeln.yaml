@@ -62,7 +62,7 @@ blocks:
           Station 2 ist der Plan: Welche Ideen brauche ich, und in welcher Reihenfolge?
       - type: definition
         term: Mindmap
-        explanation: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen.
+        explanation: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen. Bei einem Cluster schreibst du Einfälle rund um das Thema und verbindest, was zusammengehört, noch ohne Oberbegriffe.
       - type: table
         caption: Die Mindmap zum Waldausflug als Liste
         header: [Ast (Oberbegriff), Ideen daran]
@@ -113,6 +113,7 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Gib jeder Idee ein Fach. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Ideen
+
         examples:
           accepted:
             - {
@@ -162,3 +163,19 @@ blocks:
             correct: true
             info: "Das ist nett, hilft einem neuen Kind aber nicht, etwas auszuleihen."
         explanation: Frag bei jeder Idee, ob dein Leser sie für dein Ziel braucht.
+  - type: section
+    id: schreiben
+    title: Du sammelst
+    blocks:
+      - type: open-task
+        id: sammeln-eigene
+        task: |
+          Die Klasse plant ein Sommerfest. Sammle auf Papier mindestens acht Ideen als Cluster oder Mindmap. Ordne sie
+          dann drei Ästen mit Oberbegriffen zu.
+        answer: [text, photo]
+        points:
+          - { text: "Das Thema steht in der Mitte.", source: /plan/sammeln/#regel }
+          - { text: "Jeder Ast hat einen Oberbegriff, unter den seine Ideen passen.", source: /plan/sammeln/#regel }
+          - { text: "Was nicht zum Fest passt, ist gestrichen.", source: /plan/sammeln/#regel }
+        solution: |
+          **Essen:** Kuchen, Obst, Saft · **Spiele:** Sackhüpfen, Torwand · **Aufbau:** Tische, Schirme, Schilder

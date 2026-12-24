@@ -90,6 +90,7 @@ blocks:
             zuWenig: "Es fehlt noch ein Absatz. Lies Satz für Satz: Wo beginnt etwas Neues?"
             stil: "„{wort}“: {hinweis}"
             unbeantwortet: Setz die Absätze und wähle eine Überschrift. Dann kannst du prüfen.
+
         examples:
           accepted:
             - { seed: 1, answer: { "absaetze": [1, 3, 5], "ueberschrift": 0, "stile": {} } }
@@ -113,3 +114,20 @@ blocks:
             correct: false
             info: "Das ist nur der letzte Teil."
         explanation: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
+      - type: single-choice
+        id: gliedern-zuviel
+        text: "Alis Bericht hat nach jedem Satz einen neuen Absatz. Was ist das Problem?"
+        options:
+          - text: "Man sieht nicht mehr, welche Sätze zusammengehören."
+            correct: true
+            info: "Ein Absatz bündelt, was zu einem Gedanken gehört."
+          - text: "Der Text wird dadurch zu kurz für eine Überschrift."
+            correct: false
+            info: "Die Länge ändert sich nicht."
+          - text: "Die Sätze stehen nun in der falschen Reihenfolge."
+            correct: false
+            info: "Absätze ändern die Reihenfolge nicht."
+          - text: "Jeder Absatz braucht jetzt eine eigene Schriftart."
+            correct: false
+            info: "Absätze brauchen keine eigene Schrift."
+        explanation: "Neuer Gedanke, neuer Absatz, nicht neuer Satz."

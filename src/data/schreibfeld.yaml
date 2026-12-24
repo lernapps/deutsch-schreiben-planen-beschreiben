@@ -72,22 +72,16 @@
       }
     - { satz: 3, wort: sehr schön, start: fett, ziel: normal, hinweis: "Ist das eine Angabe, die man sucht?" }
 - id: stil-ausflug
-  auftrag: "Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Name des Museums. Alles andere normal."
+  auftrag: "Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Titel des Theaterstücks. Alles andere normal."
   saetze:
     - { text: "Liebe Eltern, bald ist unser toller Ausflug." }
-    - { text: "Wir fahren am 12. Mai ins Museum Schatzkiste." }
+    - { text: "Wir fahren am 12. Mai zum Stück Der Froschkönig." }
     - { text: "Treffpunkt ist um 8 Uhr am Bahnhof." }
     - { text: "Bitte geben Sie jedem Kind ein leckeres Brot mit." }
   woerter:
     - { satz: 0, wort: toller, start: fett, ziel: normal, hinweis: "Ist das eine Angabe oder eine Meinung?" }
     - { satz: 1, wort: 12. Mai, start: normal, ziel: fett, hinweis: "Sucht man diese Angabe später im Kalender?" }
-    - {
-        satz: 1,
-        wort: Museum Schatzkiste,
-        start: normal,
-        ziel: kursiv,
-        hinweis: "Was ist das: ein Datum oder ein Name?",
-      }
+    - { satz: 1, wort: Der Froschkönig, start: normal, ziel: kursiv, hinweis: "Was ist das: ein Datum oder ein Name?" }
     - { satz: 2, wort: 8 Uhr, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
     - { satz: 2, wort: Bahnhof, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
     - { satz: 3, wort: leckeres, start: kursiv, ziel: normal, hinweis: "Ist das eine Angabe oder eine Meinung?" }

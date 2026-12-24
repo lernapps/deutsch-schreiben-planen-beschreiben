@@ -11,9 +11,9 @@
   auftrag: "Die Klasse baute einen Turm. Ordne den Bericht nach der Zeit."
   saetze:
     - { id: t1, rang: 1, text: "Am Montag sammelten wir Kartons." }
-    - { id: t2, rang: 2, text: "Am Dienstag klebten wir die unteren Kartons zusammen." }
+    - { id: t2, rang: 2, text: "Am Tag darauf klebten wir die unteren Kartons zusammen." }
     - { id: t3, rang: 3, text: "Am Mittwoch setzten wir das Dach oben auf den Turm." }
-    - { id: t4, rang: 4, text: "Am Donnerstag malten wir den fertigen Turm bunt an." }
+    - { id: t4, rang: 4, text: "Einen Tag später malten wir den fertigen Turm bunt an." }
     - { id: t5, rang: 5, text: "Am Freitag zeigten wir ihn den Eltern." }
 - id: regen
   auftrag: "Beim Wandertag kam ein Regenschauer. Ordne den Bericht nach der Zeit."

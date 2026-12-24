@@ -4,7 +4,7 @@ description: Material und Schritte so beschreiben, dass jemand den Vorgang nachm
 competencies: [vorgangsbeschreibung]
 scope: |
   Die Kinder nennen zuerst das Material, beschreiben die Schritte in der richtigen Reihenfolge, lückenlos und in
-  gleicher Form (du, man oder ich), mit Verben, die passen.
+  gleicher Form (du, man oder ich) und nutzen Wörter für die Reihenfolge.
 blocks:
   - type: section
     id: einstieg
@@ -72,6 +72,7 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jeden Eintrag zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Einträge
+
         examples:
           accepted:
             - {
@@ -123,17 +124,20 @@ blocks:
           a: { pick: 1, from: { data: schritte } }
         task:
           text: |
-            „{{a.satz}}“
+            1. {{a.s1}}
+            2. {{a.s2}}
+            3. {{a.s3}}
+            4. {{a.s4}}
 
-            In welcher Form steht der Satz?
+            Welcher Satz fällt aus der Form?
         answer:
-          value: a.form
-          compare: { choice: ["Aufforderung mit „du“", "Aussage mit „man“", "Aussage mit „ich“", eine Frage] }
+          value: a.richtig
+          compare: { choice: [Satz 1, Satz 2, Satz 3, Satz 4] }
         mistakes:
           - { value: a.w1, message: "{{a.m1}}" }
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
-        hint: Sieh dir das erste Wort und das Zeichen am Ende an.
+        hint: "Frag bei jedem Satz: du, man oder ich?"
       - type: single-choice
         id: vorgang-luecke
         text: |
@@ -143,9 +147,9 @@ blocks:
           - text: Die oberen Ecken zur Mitte falten.
             correct: true
             info: "Ohne diesen Schritt entsteht keine Spitze."
-          - text: Ein Foto vom fertigen Hut machen.
+          - text: Den unteren Rand noch einmal falten.
             correct: false
-            info: "Das ist kein Schritt zum Hut."
+            info: "Das geht erst, wenn die Spitze schon da ist."
           - text: Den fertigen Hut mit Stiften anmalen.
             correct: false
             info: "Das macht den Hut bunt, ist aber kein Faltschritt."
@@ -153,6 +157,53 @@ blocks:
             correct: false
             info: "Ein zerschnittenes Blatt ergibt keinen Hut."
         explanation: Zwischen zwei Sätzen darf kein Schritt fehlen.
+      - type: single-choice
+        id: vorgang-woerter
+        text: "„Schneide das Brot. ___ streichst du Butter darauf.“ Welches Wort passt in die Lücke?"
+        options:
+          - text: "Danach"
+            correct: true
+            info: "Es sagt: Dieser Schritt kommt als nächster."
+          - text: "Zuerst"
+            correct: false
+            info: "„Zuerst“ passt nur zum ersten Schritt."
+          - text: "Zum Schluss"
+            correct: false
+            info: "Nach dem Butterstreichen kommt noch der Belag."
+          - text: "Vorher"
+            correct: false
+            info: "Ohne Brotscheibe kann man nichts bestreichen."
+        explanation: "Wörter wie zuerst, dann und danach zeigen die Reihenfolge."
+      - type: vue-component
+        id: vorgang-pruefen
+        component: Checkliste
+        props:
+          bisKapitel: 7
+          auswahl: bastelanleitung
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "anleiten": { "urteil": "nicht-erfuellt", "stelle": 4 },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "anleiten": { "urteil": "erfuellt" },
+                  },
+              }
   - type: section
     id: schreiben
     title: Du leitest an
@@ -160,14 +211,13 @@ blocks:
       - type: open-task
         id: vorgang-eigener
         task: |
-          Beschreibe einem Kind, wie man ein belegtes Brot macht. Stell dir vor, du hast diese Notizen gemacht: *Brot ·
-          Butter · Käse · Gurke · Messer · Teller*.
+          Beschreibe einem Kind, wie man Kresse sät. Stell dir vor, du hast diese Notizen gemacht: *ans Fenster stellen ·
+          Watte · Samen streuen · flache Schale · Watte nass machen · Kressesamen · jeden Tag gießen · Wasser*.
         answer: [text, photo]
         points:
           - { text: "Zuerst das Material, dann die Schritte.", source: /anleiten/vorgang/#regel }
           - { text: "Kein Schritt fehlt, die Reihenfolge stimmt.", source: /anleiten/vorgang/#regel }
           - { text: "Alles in einer Form (du, man oder ich).", source: /anleiten/vorgang/#regel }
         solution: |
-          Material: Brot, Butter, Käse, Gurke, Messer, Teller. Leg zuerst eine Scheibe Brot auf den Teller. Streich
-          dann mit dem Messer Butter darauf. Leg danach den Käse auf die Butter. Schneide die Gurke in Scheiben. Leg
-          zum Schluss die Gurkenscheiben auf den Käse.
+          Material: eine flache Schale, Watte, Wasser, Kressesamen. Leg zuerst die Watte in die Schale. Mach dann die
+          Watte nass. Streu danach die Samen darauf. Stell die Schale ans Fenster. Gieß zum Schluss jeden Tag ein wenig.

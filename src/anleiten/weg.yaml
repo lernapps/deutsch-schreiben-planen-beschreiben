@@ -57,25 +57,6 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
-      - type: single-choice
-        id: weg-drehung
-        text: |
-          Dein Freund geht auf dem Plan von oben nach unten. Er soll an der nächsten Kreuzung nach Osten, auf dem Plan
-          also nach rechts. Was sagst du?
-        options:
-          - text: "„Bieg dort links ab.“"
-            correct: true
-            info: "Wer nach unten geht, hat Osten zu seiner Linken."
-          - text: "„Bieg dort rechts ab.“"
-            correct: false
-            info: "Stell dich mit dem Gesicht nach unten: Welche Hand zeigt dann nach rechts auf dem Plan?"
-          - text: "„Geh dort geradeaus.“"
-            correct: false
-            info: "Geradeaus führt weiter nach Süden."
-          - text: "„Dreh dort ganz um.“"
-            correct: false
-            info: "Umdrehen bringt ihn zurück."
-        explanation: Die Richtung gilt aus der Laufrichtung, nicht aus der Sicht auf den Plan.
       - type: vue-component
         id: weg-karte
         component: Wegkarte
@@ -95,9 +76,28 @@ blocks:
 
         examples:
           accepted:
-            - { seed: 1, answer: 2 }
+            - { seed: 1, answer: 4 }
           rejected:
-            - { seed: 1, answer: 3 }
+            - { seed: 1, answer: 5 }
+      - type: single-choice
+        id: weg-drehung
+        text: |
+          Dein Freund geht auf dem Plan von oben nach unten. Er soll an der nächsten Kreuzung dorthin, wo auf dem Plan
+          rechts ist. Was sagst du?
+        options:
+          - text: "„Bieg dort links ab.“"
+            correct: true
+            info: "Wer nach unten geht, hat die rechte Seite des Plans zu seiner Linken."
+          - text: "„Bieg dort rechts ab.“"
+            correct: false
+            info: "Stell dich mit dem Gesicht nach unten: Welche Hand zeigt dann nach rechts auf dem Plan?"
+          - text: "„Geh dort geradeaus.“"
+            correct: false
+            info: "Geradeaus führt weiter nach unten."
+          - text: "„Dreh dort ganz um.“"
+            correct: false
+            info: "Umdrehen bringt ihn zurück."
+        explanation: Die Richtung gilt aus der Laufrichtung, nicht aus der Sicht auf den Plan.
       - type: vue-component
         id: weg-ordnen
         component: Ordnen
@@ -116,6 +116,23 @@ blocks:
             - { seed: 1, answer: ["wb1", "wb2", "wb3", "wb4", "wb5"] }
           rejected:
             - { seed: 1, answer: ["wb5", "wb2", "wb4", "wb3", "wb1"] }
+      - type: single-choice
+        id: weg-ort
+        text: "Welcher Satz hilft jemandem, der die Stadt nicht kennt, am besten?"
+        options:
+          - text: "„Bieg beim gelben Briefkasten links ab.“"
+            correct: true
+            info: "Richtung und ein Ort, den man sehen kann."
+          - text: "„Bieg da hinten irgendwo links ab.“"
+            correct: false
+            info: "Woran erkennt man die Stelle?"
+          - text: "„Bieg bei Oma Ernas Lieblingsplatz links ab.“"
+            correct: false
+            info: "Den Platz kennt nur, wer Oma Erna kennt."
+          - text: "„Bieg nach einer Weile links ab.“"
+            correct: false
+            info: "Wie lang ist eine Weile?"
+        explanation: "Nenne Orte, die man sehen kann."
   - type: section
     id: schreiben
     title: Du beschreibst einen Weg

@@ -133,14 +133,34 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Wähle zu jedem Satz ein Ziel. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
+
         examples:
           accepted:
-            - seed: 1
-              answer:
-                { "i2": informieren, "a1": anleiten, "u1": unterhalten, "b2": bitten, "g2": anleiten, "g1": bitten }
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "i2": "informieren",
+                    "a1": "anleiten",
+                    "u1": "unterhalten",
+                    "b2": "bitten",
+                    "g2": "anleiten",
+                    "g1": "bitten",
+                  },
+              }
           rejected:
-            - seed: 1
-              answer: { "i2": anleiten, "a1": anleiten, "u1": unterhalten, "b2": bitten, "g2": anleiten, "g1": bitten }
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "i2": "anleiten",
+                    "a1": "anleiten",
+                    "u1": "unterhalten",
+                    "b2": "bitten",
+                    "g2": "anleiten",
+                    "g1": "bitten",
+                  },
+              }
       - type: single-choice
         id: wer-liest-bruder
         text: |

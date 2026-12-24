@@ -79,6 +79,23 @@ blocks:
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
         hint: "Lies den Hinweis in der Klammer."
+      - type: single-choice
+        id: gegenstand-praesens
+        text: Welcher Satz passt in eine Beschreibung?
+        options:
+          - text: "„Die Uhr hatte ein rundes Zifferblatt aus Glas.“"
+            correct: false
+            info: "Das steht im Präteritum. Beschreibungen stehen im Präsens."
+          - text: "„Die Uhr hat ein rundes Zifferblatt aus Glas.“"
+            correct: true
+            info: "Präsens, sachlich und genau."
+          - text: "„Die Uhr wird ein rundes Zifferblatt haben.“"
+            correct: false
+            info: "Das spricht von der Zukunft."
+          - text: "„Die Uhr hat ein supercooles Zifferblatt.“"
+            correct: false
+            info: "„Supercool“ ist eine Meinung."
+        explanation: Beschreibungen stehen im Präsens und bleiben sachlich.
       - type: vue-component
         id: gegenstand-bild
         component: Bildsaetze
@@ -121,23 +138,6 @@ blocks:
             - { seed: 1, answer: ["d1", "d2", "d4", "d3"] }
           rejected:
             - { seed: 1, answer: ["d4", "d3", "d2", "d1"] }
-      - type: single-choice
-        id: gegenstand-praesens
-        text: Welcher Satz passt in eine Beschreibung?
-        options:
-          - text: "„Die Uhr hatte ein rundes Zifferblatt aus Glas.“"
-            correct: false
-            info: "Das steht im Präteritum. Beschreibungen stehen im Präsens."
-          - text: "„Die Uhr hat ein rundes Zifferblatt aus Glas.“"
-            correct: true
-            info: "Präsens, sachlich und genau."
-          - text: "„Die Uhr wird ein rundes Zifferblatt haben.“"
-            correct: false
-            info: "Das spricht von der Zukunft."
-          - text: "„Die Uhr hat ein supercooles Zifferblatt.“"
-            correct: false
-            info: "„Supercool“ ist eine Meinung."
-        explanation: Beschreibungen stehen im Präsens und bleiben sachlich.
   - type: section
     id: schreiben
     title: Du beschreibst

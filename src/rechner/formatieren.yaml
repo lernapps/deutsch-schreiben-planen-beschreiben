@@ -37,7 +37,7 @@ blocks:
       - type: text
         text: |
           **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
-          für Titel von Büchern, Filmen oder Theaterstücken und für Namen wie den eines Museums. Alles andere bleibt normal. Eine Schrift reicht.
+          für Titel von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
       - type: example
         title: Vorher und nachher
         blocks:
@@ -66,7 +66,7 @@ blocks:
           text: |
             Auf einem Zettel an die Eltern steht: „{{a.satz}}“
 
-            Wie schreibst du **{{a.wort}}**?
+            Wie schreibst du „{{a.wort}}“?
         answer:
           value: a.stil
           compare: { choice: [fett, kursiv, normal] }
@@ -93,6 +93,7 @@ blocks:
             zuWenig: ""
             stil: "„{wort}“ stimmt noch nicht. {hinweis}"
             unbeantwortet: Ändere die Wörter, die nicht passen. Dann kannst du prüfen.
+
         examples:
           accepted:
             - {
@@ -114,6 +115,41 @@ blocks:
                     "stile": { "0": "fett", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
                   },
               }
+      - type: single-choice
+        id: formatieren-schrift
+        text: "Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?"
+        options:
+          - text: "Nimm eine Schrift und hebe nur das Gesuchte fett hervor."
+            correct: true
+            info: "So findet der Leser Tag, Uhrzeit und Ort."
+          - text: "Nimm noch eine fünfte Schrift für den Ort des Festes."
+            correct: false
+            info: "Jede neue Schrift lenkt mehr ab."
+          - text: "Schreib lieber alles fett, dann braucht es nur eine Schrift."
+            correct: false
+            info: "Was überall fett ist, fällt nirgends auf."
+          - text: "Schreib jede Zeile kursiv, das wirkt besonders festlich."
+            correct: false
+            info: "Kursiv ist für Titel."
+        explanation: "Eine Schrift reicht."
+
+      - type: single-choice
+        id: formatieren-verschieben
+        text: "Der Satz mit der Uhrzeit steht zu weit unten. Wie verschiebst du ihn am Rechner, ohne neu zu tippen?"
+        options:
+          - text: "Markieren, ausschneiden, an die neue Stelle klicken, einfügen."
+            correct: true
+            info: "Ausschneiden nimmt den Satz mit, Einfügen setzt ihn wieder ein."
+          - text: "Markieren, kopieren, an die neue Stelle klicken, einfügen."
+            correct: false
+            info: "Dann steht der Satz zweimal im Text."
+          - text: "Markieren, löschen, an die neue Stelle klicken, einfügen."
+            correct: false
+            info: "Beim Löschen wird nichts zum Einfügen gemerkt."
+          - text: "An die neue Stelle klicken, einfügen, dann markieren."
+            correct: false
+            info: "Du hast noch nichts ausgeschnitten."
+        explanation: "Ausschneiden und Einfügen verschieben Text."
   - type: section
     id: schreiben
     title: Probier es im Programm

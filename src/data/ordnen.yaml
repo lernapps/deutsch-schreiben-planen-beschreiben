@@ -80,7 +80,7 @@
       }
     - {
         id: r5,
-        platz: 4,
+        platz: 3,
         text: "Am linken Reißverschluss hängt ein kleiner Stern.",
         hinweis: "Wie klein ist diese Einzelheit?",
       }
@@ -190,9 +190,4 @@
       }
     - { id: hu3, platz: 3, text: "Klapp den unteren Rand vorn nach oben.", hinweis: "Wann sind die Ecken dran?" }
     - { id: hu4, platz: 3, text: "Klapp den unteren Rand hinten nach oben.", hinweis: "Wann sind die Ecken dran?" }
-    - {
-        id: hu5,
-        platz: 4,
-        text: "Zum Schluss setzt du den Hut auf.",
-        hinweis: "Was geht erst, wenn alles gefaltet ist?",
-      }
+    - { id: hu5, platz: 4, text: "Setz zum Schluss den Hut auf.", hinweis: "Was geht erst, wenn alles gefaltet ist?" }

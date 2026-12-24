@@ -4,7 +4,7 @@
     wort: Montag,
     stil: fett,
     w1: kursiv,
-    m1: "Kursiv ist für Titel und Namen. Den Tag sucht man sofort.",
+    m1: "Kursiv ist für Titel. Den Tag sucht man sofort.",
     w2: normal,
     m2: "Den Tag muss der Leser schnell finden.",
   }
@@ -13,7 +13,7 @@
     wort: 9 Uhr,
     stil: fett,
     w1: kursiv,
-    m1: "Kursiv ist für Titel und Namen.",
+    m1: "Kursiv ist für Titel.",
     w2: normal,
     m2: "Die Uhrzeit muss man sofort finden.",
   }
@@ -60,7 +60,7 @@
     w1: fett,
     m1: "Das Wort sagt nur, wie ihr euch fühlt. Niemand sucht es.",
     w2: kursiv,
-    m2: "Es ist weder Titel noch Name.",
+    m2: "Es ist kein Titel.",
   }
 - {
     satz: "Bitte bringt auch gute Laune mit.",
@@ -69,7 +69,7 @@
     w1: fett,
     m1: "Kein Leser sucht das Wort „auch“.",
     w2: kursiv,
-    m2: "Es ist weder Titel noch Name.",
+    m2: "Es ist kein Titel.",
   }
 - {
     satz: "Es wird bestimmt ein schöner Tag.",
@@ -78,5 +78,5 @@
     w1: fett,
     m1: "Das ist eine Meinung, keine Angabe.",
     w2: kursiv,
-    m2: "Es ist weder Titel noch Name.",
+    m2: "Es ist kein Titel.",
   }

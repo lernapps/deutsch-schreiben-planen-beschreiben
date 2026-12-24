@@ -59,7 +59,7 @@ blocks:
           - text: "„Der Ball wird auf die Straße rollen.“"
             correct: false
             info: "Das ist Zukunft."
-          - text: "„Der Ball, rollen auf die Straße!“"
+          - text: "„Der Ball ist auf die Straße gerollt.“"
             correct: false
-            info: "Hier steht kein gebeugtes Verb."
+            info: "Das ist Perfekt: zwei Verbteile."
         explanation: Das Präteritum erzählt von etwas, das vorher war.

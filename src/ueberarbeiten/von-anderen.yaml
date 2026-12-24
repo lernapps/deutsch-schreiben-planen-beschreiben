@@ -37,7 +37,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          In einer **Schreibkonferenz** lesen Kinder die Texte der anderen. Mit der **Textlupe** schreibst du drei Dinge
+          In einer **Schreibkonferenz** liest ein Kind seinen Text vor, die anderen fragen und machen Vorschläge, und es
+          notiert, was es ändern will. Mit der **Textlupe** schreibst du drei Dinge
           auf: ein **Lob**, eine **Frage** und einen **Vorschlag**. Du nennst immer die Stelle.
       - type: table
         caption: Die Textlupe
@@ -80,33 +81,34 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jeder Rückmeldung. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Rückmeldungen
+
         examples:
           accepted:
             - {
                 seed: 1,
                 answer:
-                  { "tl2": "hilft", "tl5": "nicht", "tl8": "nicht", "tl3": "hilft", "tl7": "hilft", "tl6": "nicht" },
+                  { "tl1": "hilft", "tl10": "hilft", "tl2": "hilft", "tl7": "hilft", "tl8": "nicht", "tl4": "nicht" },
               }
           rejected:
             - {
                 seed: 1,
                 answer:
-                  { "tl2": "nicht", "tl5": "nicht", "tl8": "nicht", "tl3": "hilft", "tl7": "hilft", "tl6": "nicht" },
+                  { "tl1": "nicht", "tl10": "hilft", "tl2": "hilft", "tl7": "hilft", "tl8": "nicht", "tl4": "nicht" },
               }
       - type: single-choice
         id: anderen-nutzen
         text: |
-          Ali schlägt Mia vor: „Schreib noch, dass du die Pinguine süß findest.“ Mia schreibt einen Bericht. Was tut sie?
+          Mia lädt die Großeltern zum Theaterstück ein. Ali schlägt vor: „Schreib noch, was es gestern in der Mensa gab.“ Was tut Mia?
         options:
-          - text: Sie übernimmt den Vorschlag nicht, weil ein Bericht sachlich ist.
+          - text: Sie übernimmt den Vorschlag nicht, weil die Großeltern das für den Besuch nicht brauchen.
             correct: true
             info: "Vorschläge prüfst du selbst: Passt er zum Ziel und Leser?"
           - text: Sie übernimmt den Vorschlag, weil Ali ihn freundlich gemeint hat.
             correct: false
             info: "Ein netter Ton macht einen Vorschlag nicht passend."
-          - text: Sie löscht alles über die Pinguine, weil Ali etwas dazu gesagt hat.
+          - text: Sie löscht die ganze Einladung, weil Ali etwas daran ändern will.
             correct: false
-            info: "Die Pinguine gehören zum Ausflug. Nur das Urteil passt nicht."
+            info: "Die Einladung braucht Mia noch. Nur der Vorschlag passt nicht."
           - text: Sie schreibt den ganzen Bericht neu, so wie Ali ihn schreiben würde.
             correct: false
             info: "Es ist Mias Text. Sie wählt aus, was hilft."

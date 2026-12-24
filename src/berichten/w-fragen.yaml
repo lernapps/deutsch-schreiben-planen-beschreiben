@@ -73,6 +73,7 @@ blocks:
             falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jede Angabe zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Angaben
+
         examples:
           accepted:
             - {
@@ -128,13 +129,30 @@ blocks:
       - type: open-task
         id: w-notizen
         task: |
-          Stell dir vor, du hast dir diese Notizen gemacht: *Mittwoch · große Pause · Schulhof · Fußball in die
-          Regenrinne · Herr Yilmaz · Leiter · Ball wieder da*. Schreib zu jeder W-Frage eine kurze Antwort und
-          ordne die Geschehnisse nach der Zeit.
+          Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz ·
+          Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den
+          Notizen) und ordne die Geschehnisse nach der Zeit.
         answer: [text, photo]
         points:
           - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
           - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
         solution: |
           **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
-          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da.
+          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.
+      - type: single-choice
+        id: w-wie
+        text: "„Herr Yilmaz holte den Ball mit einer Leiter.“ Auf welche W-Frage antwortet „mit einer Leiter“?"
+        options:
+          - text: "Wie?"
+            correct: true
+            info: "Es sagt, auf welche Art er den Ball holte."
+          - text: "Wann?"
+            correct: false
+            info: "Ein Zeitpunkt steht nicht da."
+          - text: "Warum?"
+            correct: false
+            info: "Ein Grund wird nicht genannt."
+          - text: "Wer?"
+            correct: false
+            info: "Wer etwas tut, ist Herr Yilmaz."
+        explanation: "Wie fragt nach der Art, etwas zu tun."

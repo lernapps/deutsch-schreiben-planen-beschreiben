@@ -227,6 +227,19 @@
     - { id: nicht, name: hilft nicht }
   karten:
     - {
+        id: tl9,
+        fach: nicht,
+        text: "Ich finde deinen Text irgendwie ganz anders als meinen, und meiner gefällt mir ehrlich gesagt besser.",
+        hinweis: "Erfährt Ali, was er an seinem Text ändern kann?",
+        grenzfall: "Lang ist nicht hilfreich: Hier steht keine Stelle und kein Vorschlag.",
+      }
+    - {
+        id: tl10,
+        fach: hilft,
+        text: "Satz 2: Wann kamt ihr an?",
+        hinweis: "Zeigt die Frage eine Stelle, an der etwas fehlt?",
+      }
+    - {
         id: tl1,
         fach: hilft,
         text: "Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu.",
@@ -334,6 +347,19 @@
     - { id: ja, name: passt in den Bericht }
     - { id: nein, name: passt nicht }
   karten:
+    - {
+        id: sb9,
+        fach: nein,
+        text: "„Schneller!“, rief Frau Sommer.",
+        hinweis: "Steht da wörtliche Rede?",
+        grenzfall: "Auch wenn es so war: Im Bericht steht Gesagtes ohne wörtliche Rede.",
+      }
+    - {
+        id: sb10,
+        fach: ja,
+        text: "Frau Sommer feuerte die Klasse an.",
+        hinweis: "Sagt der Satz sachlich, was geschah?",
+      }
     - {
         id: sb1,
         fach: ja,

@@ -123,7 +123,7 @@
 - {
     leser: die Bäckerin Frau Otto,
     ziel: Brötchen bestellen,
-    satz: "Liefern Sie bitte 30 Brötchen.",
+    satz: "Könnten Sie uns bitte 30 Brötchen liefern?",
     urteil: es fehlt etwas,
     w1: passt,
     m1: "Wann und wohin sollen die Brötchen kommen?",

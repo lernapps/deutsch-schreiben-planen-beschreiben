@@ -111,7 +111,8 @@ export function generate(seed: number, props: Props): Task {
   for (let x = 0; x < GROESSE; x++) for (let y = 0; y < GROESSE; y++) if (!belegt({ x, y })) frei.push({ x, y });
   const [f1, f2] = mischen(frei, next) as [Punkt, Punkt];
   const t = props.texte;
-  const falsch = 1 + ganz(5);
+  // Satz 4 verlangt den Blick aus der Laufrichtung (der typische Fehler), darum kommt er öfter.
+  const falsch = ganz(2) === 0 ? 4 : ([1, 2, 3, 5][ganz(4)] as number);
   const andere = (r: Richtung) => (r === "links" ? "rechts" : "links");
   const dir = (i: number, satz: number) => t[falsch === satz ? andere(abbiegen[i]!) : abbiegen[i]!];
   const saetze = [
