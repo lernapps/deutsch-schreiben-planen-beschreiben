@@ -180,7 +180,7 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
   - ✓ Sie übernimmt den Vorschlag nicht, weil die Großeltern das für den Besuch nicht brauchen. – Vorschläge prüfst du selbst: Passt er zum Ziel und Leser?
   - ✗ Sie übernimmt den Vorschlag, weil Ali ihn freundlich gemeint hat. – Ein netter Ton macht einen Vorschlag nicht passend.
   - ✗ Sie löscht die ganze Einladung, weil Ali etwas daran ändern will. – Die Einladung braucht Mia noch. Nur der Vorschlag passt nicht.
-  - ✗ Sie schreibt den ganzen Bericht neu, so wie Ali ihn schreiben würde. – Es ist Mias Text. Sie wählt aus, was hilft.
+  - ✗ Sie schreibt alles neu, so wie Ali es schreiben würde. – Es ist Mias Text. Sie wählt aus, was hilft.
 - Lösung: Sie übernimmt den Vorschlag nicht, weil die Großeltern das für den Besuch nicht brauchen.
 - Erklärung: Rückmeldungen sind Vorschläge, du entscheidest.
 - Link: [../?via=tutor#anderen-nutzen](../?via=tutor#anderen-nutzen)

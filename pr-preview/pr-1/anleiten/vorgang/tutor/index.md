@@ -243,12 +243,12 @@ Nr. | a.s1 | a.s2 | a.s3 | a.s4 | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
 
 ### Aufgabe vorgang-woerter
 
-- Aufgabe: „Schneide das Brot. ___ streichst du Butter darauf.“ Welches Wort passt in die Lücke?
+- Aufgabe: „Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Danach – Es sagt: Dieser Schritt kommt als nächster.
   - ✗ Zuerst – „Zuerst“ passt nur zum ersten Schritt.
-  - ✗ Zum Schluss – Nach dem Butterstreichen kommt noch der Belag.
+  - ✗ Zum Schluss – Danach kommt noch der Käse.
   - ✗ Vorher – Ohne Brotscheibe kann man nichts bestreichen.
 - Lösung: Danach
 - Erklärung: Wörter wie zuerst, dann und danach zeigen die Reihenfolge.
