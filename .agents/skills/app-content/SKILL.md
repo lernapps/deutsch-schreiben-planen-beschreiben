@@ -50,8 +50,15 @@ sachlich, wertend, Präsens, Präteritum (Fachausdrücke wie KMK). Kein bestimmt
 - **Sortieren** (`Sortieren`, `src/data/sortieren.yaml`): Karten in Fächer; jede Runde hat mindestens einen
   Grenzfall, den die Rückmeldung erklärt.
 - **Ordnen** (`Ordnen`): gemischte Sätze; jede zulässige Vertauschung gilt (Test).
-- **Prüfen** (`Checkliste`): Mustertext mit 1–3 Mängeln, Urteil und Stelle je Frage.
+- **Prüfen** (`Checkliste`): Mustertext mit 1–2 Mängeln, Urteil und Stelle je Frage.
 - **Schreiben**: `open-task` mit `points` und `solution`.
+- Weitere Komponenten: `Schreibfeld` (gliedern, hervorheben; `src/data/schreibfeld.yaml`), `Bildsaetze` mit
+  `Zeichnung` (Sätze zur Zeichnung: genau, ungenau, wertend, stimmt nicht; `bildsaetze.yaml`, `bildnamen.yaml`),
+  `Wegkarte` (falschen Satz finden; `orte.yaml`), `Zeitstrahl` (Modus `bericht`: `berichte.yaml`),
+  `Schreibfahrplan(Anzeige)`, `ChecklisteAnzeige`.
+- Kopien mit Herkunft im Kopf: `Schreibfahrplan*` (deutsch-maerchen-fabeln-sagen), `Checkliste*`
+  (deutsch-satzzeichen), `Zeitstrahl`, `Satzbaukasten*`, `Wortarten` und ihre Daten (deutsch-zeitformen).
+  Erweiterungen im Kopf nennen; `zeitmeldungen.yaml` sind die Texte des Zeitstrahls.
 - Absurde Beispiele sind selten, grammatisch richtig, ohne Gewalt, Beleidigung oder echte Personen.
 
 ## Figures
@@ -73,3 +80,6 @@ commit.
 ## Rules learned from mistakes
 
 - Aus Welle 1: richtige Option nicht immer an derselben Stelle; Ablenker aus demselben Text; nichts vormarkiert.
+- Die richtige Antwort ist nicht die längste oder die einzige vollständige (`Zufall.test.ts` prüft Stellen und Länge).
+  Alle Einzelwahlfragen haben vier Optionen.
+- Jede Rückmeldung nennt eine Prüffrage, nicht die Lösung; jeder Grenzfall wird nach richtiger Lösung erklärt.
