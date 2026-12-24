@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "ziel/wer-liest/",
+      "title": "Wer liest, und wozu?",
+      "competencies": [
+        "schreibziel-und-adressat"
+      ]
+    },
+    {
+      "path": "ziel/passend-schreiben/",
+      "title": "Passend formulieren",
+      "competencies": [
+        "schreibziel-und-adressat"
+      ]
+    },
+    {
+      "path": "plan/sammeln/",
+      "title": "Ideen sammeln und ordnen",
+      "competencies": [
+        "schreibplan"
+      ]
+    },
+    {
+      "path": "plan/schreibplan/",
+      "title": "Der Schreibplan",
+      "competencies": [
+        "schreibplan"
+      ]
+    },
+    {
+      "path": "rechner/gliedern/",
+      "title": "Gliedern",
+      "competencies": [
+        "textverarbeitung"
+      ]
+    },
+    {
+      "path": "rechner/formatieren/",
+      "title": "Formatieren und bearbeiten",
+      "competencies": [
+        "textverarbeitung"
+      ]
+    },
+    {
+      "path": "ueberarbeiten/checkliste/",
+      "title": "Mit der Checkliste prüfen",
+      "competencies": [
+        "texte-ueberarbeiten"
+      ]
+    },
+    {
+      "path": "ueberarbeiten/von-anderen/",
+      "title": "Rückmeldung geben und nutzen",
+      "competencies": [
+        "texte-ueberarbeiten"
+      ]
+    },
+    {
+      "path": "beschreiben/gegenstand/",
+      "title": "Gegenstände beschreiben",
+      "competencies": [
+        "gegenstand-beschreiben"
+      ]
+    },
+    {
+      "path": "beschreiben/person/",
+      "title": "Personen beschreiben",
+      "competencies": [
+        "personenbeschreibung"
+      ]
+    },
+    {
+      "path": "anleiten/weg/",
+      "title": "Wege beschreiben",
+      "competencies": [
+        "wegbeschreibung"
+      ]
+    },
+    {
+      "path": "anleiten/vorgang/",
+      "title": "Vorgänge beschreiben",
+      "competencies": [
+        "vorgangsbeschreibung"
+      ]
+    },
+    {
+      "path": "berichten/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/tempus-praesens-praeteritum"
+    },
+    {
+      "path": "berichten/w-fragen/",
+      "title": "W-Fragen und Reihenfolge",
+      "competencies": [
+        "bericht"
+      ]
+    },
+    {
+      "path": "berichten/sachlich/",
+      "title": "Sachlich im Präteritum",
+      "competencies": [
+        "bericht"
+      ]
+    }
+  ]
+}
