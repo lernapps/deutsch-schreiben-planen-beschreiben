@@ -100,14 +100,14 @@ Zwei Zeitformen:
   - Nr. 19: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade lacht ein Opa. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 20: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt schreibt ihr eine Zeitung. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 21: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche suchte das Pferd einen Regenschirm. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gestern sangen die Schuhe. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 22: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gestern sangen die Lehrerinnen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 23: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Hund sucht eine Lampe. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 24: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzten Sommer schliefen die Omas. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 25: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein lautes Pferd tanzte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 25: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein langsamer Onkel tanzte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 26: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Nachbar spielte. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 27: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt rufen die Pinguine die Oma. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 28: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade lächelst du. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 29: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die frechen Giraffen wuschen den langsamen Frosch. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 29: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die frechen Tanten wuschen den langsamen Hamster. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 30: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Nachbarin malte eine Schnecke. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 31: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Oma fand einen schnellen Affen. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 32: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade malen die Omas einen Baum. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
@@ -123,7 +123,7 @@ Zwei Zeitformen:
   - Nr. 42: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Nachbarin tanzt. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 43: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ich holte eine Mütze. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 44: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Eine Tante schläft. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 45: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt fängt die grüne Mütze das Kissen. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 45: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt fängt der große Igel den Hut. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 46: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Onkel goss den Baum. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 47: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche aßen Hamster die Suppe. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 48: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade holen wir einen Regenschirm. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
@@ -141,7 +141,7 @@ Zwei Zeitformen:
   - Nr. 60: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Vorgestern lachte die Oma. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 61: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Die Nachbarin singt. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 62: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Ein Onkel fütterte den Frosch. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 63: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt rufen Fahrräder die Katze. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 63: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Jetzt rufen Mäuse die Katze. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 64: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Gerade trage ich das Fahrrad. Plätze: vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 65: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Letzte Woche warf der Opa einen Hut. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 66: Wo liegt der Satz auf dem Strahl? Wähl den Platz. Nachbarn streichelten die Schnecke. Plätze: vor dem Jetzt · jetzt → Lösung: vor dem Jetzt

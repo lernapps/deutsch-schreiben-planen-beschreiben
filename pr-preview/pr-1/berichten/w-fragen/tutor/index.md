@@ -153,8 +153,7 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 44: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - um halb zehn - auf der Treppe zum Schulhof - wegen des starken Windes am Morgen - Ben aus der Klasse - weil die Stufe schief ist - weil ein Ball dagegen flog → Lösung: - um halb zehn → Wann? - auf der Treppe zum Schulhof → Wo? - wegen des starken Windes am Morgen → Warum? - Ben aus der Klasse → Wer? - weil die Stufe schief ist → Warum? - weil ein Ball dagegen flog → Warum?
   - Nr. 45: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - Ben aus der Klasse - die Hausmeisterin - nach der zweiten Stunde - neben dem Fahrradständer - wegen des starken Windes am Morgen - auf der Treppe zum Schulhof → Lösung: - Ben aus der Klasse → Wer? - die Hausmeisterin → Wer? - nach der zweiten Stunde → Wann? - neben dem Fahrradständer → Wo? - wegen des starken Windes am Morgen → Warum? - auf der Treppe zum Schulhof → Wo?
   - Nr. 46: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - auf der Treppe zum Schulhof - Ben aus der Klasse - um halb zehn - wegen des starken Windes am Morgen - weil ein Ball dagegen flog - weil die Stufe schief ist → Lösung: - auf der Treppe zum Schulhof → Wo? - Ben aus der Klasse → Wer? - um halb zehn → Wann? - wegen des starken Windes am Morgen → Warum? - weil ein Ball dagegen flog → Warum? - weil die Stufe schief ist → Warum?
-  - Nr. 47: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - wegen des starken Windes am Morgen - auf der Treppe zum Schulhof - neben dem Fahrradständer - weil ein Ball dagegen flog - um halb zehn - die Hausmeisterin → Lösung: - wegen des starken Windes am Morgen → Warum? - auf der Treppe zum Schulhof → Wo? - neben dem Fahrradständer → Wo? - weil ein Ball dagegen flog → Warum? - um halb zehn → Wann? - die Hausmeisterin → Wer?
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-bericht
 
@@ -212,11 +211,12 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 43: Beim Wandertag kam ein Regenschauer. Ordne den Bericht nach der Zeit. - Gleich nach dem Frühstück liefen wir los. - Wir warteten unter einem Dach, bis der Regen aufhörte. - Kurz darauf begann es stark zu regnen. - Am Nachmittag kamen wir trocken zurück. - Gegen zehn Uhr zogen dunkle Wolken auf. → Lösung: 1. Gleich nach dem Frühstück liefen wir los. 2. Gegen zehn Uhr zogen dunkle Wolken auf. 3. Kurz darauf begann es stark zu regnen. 4. Wir warteten unter einem Dach, bis der Regen aufhörte. 5. Am Nachmittag kamen wir trocken zurück.
   - Nr. 44: Die Klasse baute einen Turm. Ordne den Bericht nach der Zeit. - Am Donnerstag malten wir den fertigen Turm bunt an. - Am Mittwoch setzten wir das Dach oben auf den Turm. - Am Dienstag klebten wir die unteren Kartons zusammen. - Am Montag sammelten wir Kartons. - Am Freitag zeigten wir ihn den Eltern. → Lösung: 1. Am Montag sammelten wir Kartons. 2. Am Dienstag klebten wir die unteren Kartons zusammen. 3. Am Mittwoch setzten wir das Dach oben auf den Turm. 4. Am Donnerstag malten wir den fertigen Turm bunt an. 5. Am Freitag zeigten wir ihn den Eltern.
   - Nr. 45: Die Klasse baute einen Turm. Ordne den Bericht nach der Zeit. - Am Dienstag klebten wir die unteren Kartons zusammen. - Am Donnerstag malten wir den fertigen Turm bunt an. - Am Mittwoch setzten wir das Dach oben auf den Turm. - Am Montag sammelten wir Kartons. - Am Freitag zeigten wir ihn den Eltern. → Lösung: 1. Am Montag sammelten wir Kartons. 2. Am Dienstag klebten wir die unteren Kartons zusammen. 3. Am Mittwoch setzten wir das Dach oben auf den Turm. 4. Am Donnerstag malten wir den fertigen Turm bunt an. 5. Am Freitag zeigten wir ihn den Eltern.
-- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 46: Beim Wandertag kam ein Regenschauer. Ordne den Bericht nach der Zeit. - Am Nachmittag kamen wir trocken zurück. - Gegen zehn Uhr zogen dunkle Wolken auf. - Wir warteten unter einem Dach, bis der Regen aufhörte. - Kurz darauf begann es stark zu regnen. - Gleich nach dem Frühstück liefen wir los. → Lösung: 1. Gleich nach dem Frühstück liefen wir los. 2. Gegen zehn Uhr zogen dunkle Wolken auf. 3. Kurz darauf begann es stark zu regnen. 4. Wir warteten unter einem Dach, bis der Regen aufhörte. 5. Am Nachmittag kamen wir trocken zurück.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-fehlt
 
-- Aufgabe: „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Er rollte hinunter.“ Welche W-Frage bleibt offen?
+- Aufgabe: „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wann ist das passiert? – Keine Angabe zur Zeit.
@@ -229,11 +229,11 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 
 ### Aufgabe w-notizen
 
-- Aufgabe: Stell dir vor, du hast dir diese Notizen gemacht: *Mittwoch · große Pause · Schulhof · Fußball in die Regenrinne · Herr Yilmaz · Leiter · Ball wieder da*. Schreib in Stichworten die Antworten auf die W-Fragen und ordne die Geschehnisse nach der Zeit.
+- Aufgabe: Stell dir vor, du hast dir diese Notizen gemacht: *Mittwoch · große Pause · Schulhof · Fußball in die Regenrinne · Herr Yilmaz · Leiter · Ball wieder da*. Schreib zu jeder W-Frage eine kurze Antwort und ordne die Geschehnisse nach der Zeit.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zu wer, was, wann und wo steht eine Antwort. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
   - P2 (Inhalt) Die Geschehnisse stehen in zeitlicher Folge. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-- Musterantwort: **Wer:** Herr Yilmaz und die Kinder · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da.
+- Musterantwort: **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#w-notizen](../?via=tutor#w-notizen)

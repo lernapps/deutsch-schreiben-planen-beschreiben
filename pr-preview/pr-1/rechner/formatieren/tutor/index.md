@@ -58,7 +58,7 @@ Mias Aushang: „**KOMMT** **ALLE** *am* **Freitag** *um* **15 Uhr** **in** **di
 ### Weniger ist mehr
 
 **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
-für Titel und Namen von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
+für Titel von Büchern, Filmen oder Theaterstücken und für Namen wie den eines Museums. Alles andere bleibt normal. Eine Schrift reicht.
 
 **Beispiel: Vorher und nachher**
 
@@ -94,14 +94,14 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Fol
   - ✓ Weil so viel hervorgehoben ist, dass nichts mehr auffällt. – Hervorheben wirkt nur, wenn es selten ist.
   - ✗ Weil die Uhrzeit mit Ziffern statt mit Wörtern geschrieben ist. – Ziffern findet man sogar schneller.
   - ✗ Weil auf dem Aushang noch ein Bild von der Aula fehlt. – Ein Bild ändert nichts am überladenen Text.
-  - ✗ Weil der Satz mit einem Ausrufezeichen endet statt mit Punkt. – Das Zeichen stört nicht. Sieh dir die Hervorhebungen an.
+  - ✗ Weil der Satz mit einem Ausrufezeichen endet statt mit einem Punkt. – Das Zeichen stört nicht. Sieh dir die Hervorhebungen an.
 - Lösung: Weil so viel hervorgehoben ist, dass nichts mehr auffällt.
 - Erklärung: Was überall fett ist, fällt nirgends auf.
 - Link: [../?via=tutor#formatieren-einstieg](../?via=tutor#formatieren-einstieg)
 
 ### Aufgabe formatieren-stil
 
-- Aufgabe: „In einem Zettel an die Eltern steht: „{a.satz}“ Wie schreibst du **{a.wort}**?“
+- Aufgabe: „Auf einem Zettel an die Eltern steht: „{a.satz}“ Wie schreibst du **{a.wort}**?“
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Sucht der Leser das Wort, ist es ein Titel, oder ist es nur ein Füllwort?“
 - Typische Fehler und was die App sagt:
@@ -132,12 +132,12 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
   - F1: Einen neuen Gedanken nicht in einen eigenen Absatz gesetzt, oder zu viel hervorgehoben.
 - Link zu Nummer n: `../?formatieren-feld=n&via=tutor#formatieren-feld`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Im Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Name des Museums. Alles andere normal. Liebe Eltern, bald ist unser toller Ausflug. Wir fahren am 12. Mai ins Museum Schatzkiste. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Museum Schatzkiste (normal), 8 Uhr (normal), Bahnhof (normal), leckeres (kursiv) → Lösung: toller: normal 12. Mai: fett Museum Schatzkiste: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal
+  - Nr. 1: Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Name des Museums. Alles andere normal. Liebe Eltern, bald ist unser toller Ausflug. Wir fahren am 12. Mai ins Museum Schatzkiste. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Museum Schatzkiste (normal), 8 Uhr (normal), Bahnhof (normal), leckeres (kursiv) → Lösung: toller: normal 12. Mai: fett Museum Schatzkiste: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal
   - Nr. 2: Im Aushang ist zu viel hervorgehoben. Fett: nur Tag, Uhrzeit und Ort. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Wir laden euch ganz herzlich zu unserer Aufführung ein. Wir spielen das Stück Der Löwe und die Maus. Sie findet am Freitag um 15 Uhr in der Aula statt. Kommt bitte alle, es wird sehr schön. herzlich (fett), Der Löwe und die Maus (normal), Freitag (normal), 15 Uhr (normal), Aula (normal), alle (kursiv), sehr schön (fett) → Lösung: herzlich: normal Der Löwe und die Maus: kursiv Freitag: fett 15 Uhr: fett Aula: fett alle: normal sehr schön: normal
 
 ### Aufgabe formatieren-programm
 
-- Aufgabe: Stell dir vor, du hast dir für eine Einladung an die Nachbarn diese Notizen gemacht: *Sommerfest · Samstag, 6. Juni · ab 14 Uhr · Schulhof · Kuchen mitbringen · Theaterstück „Der Fuchs und die Trauben“*. Schreib die Einladung in einem Textprogramm (oder auf Papier). Gib ihr eine Überschrift, gliedere sie in Absätze und hebe sparsam hervor. Schiebe dabei einen Satz mit Ausschneiden und Einfügen um.
+- Aufgabe: Stell dir vor, du hast dir für eine Einladung an die Nachbarn diese Notizen gemacht: *Sommerfest · Samstag, 6. Juni · ab 14 Uhr · Schulhof · Kuchen mitbringen · Theaterstück „Der Fuchs und die Trauben“*. Schreib die Einladung in einem Textprogramm (oder auf Papier). Gib ihr eine Überschrift, gliedere sie in Absätze und hebe sparsam hervor. Verschiebe dabei einen Satz mit Ausschneiden und Einfügen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Überschrift und Absätze zeigen, was zusammengehört. Quelle: [/rechner/gliedern/#regel](../../../rechner/gliedern/#regel)
