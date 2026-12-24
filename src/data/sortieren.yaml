@@ -186,7 +186,7 @@
     - {
         id: pt2,
         fach: anfang,
-        text: "Anlass: Thema Feuer im Unterricht",
+        text: "Vorher: Thema Feuer im Unterricht",
         hinweis: "Muss der Leser das vor oder nach dem Besuch erfahren?",
       }
     - {
@@ -216,9 +216,9 @@
       }
     - id: pt8
       fach: anfang
-      text: "Ziel: das Löschfahrzeug sehen"
-      hinweis: "Wann nennt man ein Ziel: vor dem Besuch oder am Ende?"
-      grenzfall: "klingt nach einem Ergebnis, nennt aber, warum die Klasse hinging. Das steht am Anfang."
+      text: "Unser Wunsch: das Löschfahrzeug sehen"
+      hinweis: "Wann hat man diesen Wunsch: vor dem Besuch oder am Ende?"
+      grenzfall: "klingt nach einem Ergebnis, nennt aber, was die Klasse vorher wollte. Das steht am Anfang."
 # ---------- ueberarbeiten/von-anderen: hilfreiche Rückmeldungen
 - id: textlupe
   auftrag: "Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo."
@@ -328,16 +328,16 @@
         text: "Ben aus der Klasse",
         hinweis: "Nennt die Angabe eine Person, eine Zeit, einen Ort oder einen Grund?",
       }
-    - { id: wf2, fach: wer, text: "die Hausmeisterin", hinweis: "Ist das eine Person?" }
+    - { id: wf2, fach: wer, text: "der Hausmeister Herr Yilmaz", hinweis: "Ist das eine Person?" }
     - { id: wf3, fach: wann, text: "um halb zehn", hinweis: "Antwortet die Angabe auf die Zeit?" }
     - { id: wf4, fach: wann, text: "nach der zweiten Stunde", hinweis: "Antwortet die Angabe auf die Zeit?" }
     - { id: wf5, fach: wo, text: "auf der Treppe zum Schulhof", hinweis: "Nennt die Angabe eine Stelle?" }
     - { id: wf6, fach: wo, text: "neben dem Fahrradständer", hinweis: "Nennt die Angabe eine Stelle?" }
     - { id: wf7, fach: warum, text: "weil ein Ball dagegen flog", hinweis: "Nennt die Angabe eine Ursache?" }
-    - { id: wf8, fach: warum, text: "weil die Stufe schief ist", hinweis: "Nennt die Angabe eine Ursache?" }
+    - { id: wf8, fach: warum, text: "weil Ben ein Tor schießen wollte", hinweis: "Nennt die Angabe eine Ursache?" }
     - id: wf9
       fach: warum
-      text: "wegen des starken Windes am Morgen"
+      text: "wegen eines Torschusses am Morgen"
       hinweis: "Ist die Zeit hier das Wichtigste oder der Grund?"
       grenzfall: "nennt den Morgen, gibt aber den Grund an."
 # ---------- berichten/sachlich

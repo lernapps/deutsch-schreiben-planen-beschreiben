@@ -65,7 +65,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Passt jeder Satz in einen Bericht?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
 

@@ -106,7 +106,7 @@ blocks:
           anzahl: 6
           texte:
             karte: In welchen Teil des Plans gehört das Stichwort?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jedes Stichwort einem Teil zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Stichworte
 

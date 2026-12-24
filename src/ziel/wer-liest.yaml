@@ -50,7 +50,7 @@ blocks:
         text: |
           So sieht das am Schreibfahrplan aus. Oben steht der Auftrag: der **Anlass** (warum man schreibt), der
           **Adressat** und die **Schreibform** (welche Art Text). Das Ziel steckt hier in der Schreibform: eine Bitte.
-          Darunter stehen die vier Stationen. Du bist an Station 1, die anderen lernst du später.
+          Dieser Plan vom Auftrag bis zum fertigen Text heißt **Schreibfahrplan**. Darunter stehen seine vier Stationen. Du bist an Station 1, die anderen lernst du später.
       - type: vue-component
         id: fahrplan-station-1
         component: SchreibfahrplanAnzeige
@@ -130,7 +130,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Wähle zu jedem Satz das Ziel.
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Wähle zu jedem Satz ein Ziel. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
 

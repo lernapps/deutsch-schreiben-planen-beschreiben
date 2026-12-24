@@ -54,6 +54,14 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 
 **Ungeprüft:** Amtliches Regelwerk (Adresse beim Rat noch zu finden); Präteritumformen am Wörterbuch (beim Bau der Verbliste).
 
+**Lerner-Check der ganzen App (im Browser, 360 px):** alle Bedienelemente gingen. Behoben: Hinweis zu Frage 3 ohne
+Absätze, „Hausmeisterin“ statt Herr Yilmaz, widersprüchliche Ursachen beim Kürbis, „Ziel/Anlass“ als Plan-Stichwort,
+Überschrift auf „Passend formulieren“, „Schreibfahrplan“ erklärt, ein Satz zu Station 3, „Falsche Karten: n“.
+
+**Offen:** Die Wiederholungsseite zeigt die Kennung `deutsch/tempus-praesens-praeteritum` (kommt aus der Vorlage);
+Präsens und Präteritum werden vor der Wiederholung genannt; Figuren ohne Vorstellung; manche Einstiegsfragen ohne
+die Seite lösbar; Zeitstrahl-Sätze teils seltsam; Sammeln ohne gezeichnete Mindmap; Übungen ohne Tutor-Tabelle.
+
 ## Explore
 
 <!--
@@ -203,9 +211,9 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 - [x] Kapitel 7: Kopie Zeitstrahl mit Modus bericht; berichten/das-brauchst-du, berichten/w-fragen, berichten/sachlich.
 - [x] Zwei Prüfer (Kind, fachlich), dann Korrekturen, dann Fable-Prüfer nach Nachtrag 4, Korrekturen, die zwei Prüfer über geänderte Seiten.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.

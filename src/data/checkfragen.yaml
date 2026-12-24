@@ -14,7 +14,7 @@
   nr: 3
   kapitel: 3
   text: Zeigen Überschrift und Absätze meinen Plan?
-  hinweis: Zu jedem Punkt des Plans gehört ein Absatz. Die Überschrift sagt, worum es geht.
+  hinweis: Die Überschrift sagt, worum es im ganzen Text geht. Hat der Text Absätze, gehört zu jedem Punkt des Plans einer.
 - id: verstaendlich
   nr: 4
   kapitel: 4

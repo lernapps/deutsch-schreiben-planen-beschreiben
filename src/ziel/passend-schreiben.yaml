@@ -8,7 +8,7 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: Wer hat die Frage gestellt?
+    title: Wie fragt Lea Frau Demir?
     blocks:
       - type: text
         text: |

@@ -26,9 +26,9 @@ blocks:
           - text: Wie sehr Ben den Kürbis mag.
             correct: true
             info: "Die Vorliebe gehört nicht zum Geschehen."
-          - text: Wer ihn angestoßen hat.
+          - text: Wodurch er ins Rollen kam.
             correct: false
-            info: "Das gehört zu „wer“."
+            info: "Die Ursache gehört zum „Warum“."
         explanation: Ein Bericht beantwortet die W-Fragen und lässt Unwichtiges weg.
   - type: section
     id: regel
@@ -70,7 +70,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Welche W-Frage beantwortet die Angabe?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jede Angabe zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Angaben
 
