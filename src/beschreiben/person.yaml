@@ -25,7 +25,7 @@ blocks:
           - text: "„Ein Kind, das gerne Bücher liest, Fußball spielt und am liebsten Pizza mit viel Käse isst.“"
             correct: false
             info: "Vorlieben sieht man nicht."
-          - text: "„Ein Kind, das so ungefähr aussieht wie viele andere in der Klasse, eben ganz normal.“"
+          - text: "„Ein Kind mit Haaren, Jacke und Hose, das ungefähr so groß ist wie die anderen in seiner Klasse.“"
             correct: false
             info: "Damit kann man niemanden erkennen."
         explanation: Man beschreibt, was man sehen kann.
@@ -153,6 +153,23 @@ blocks:
                     "beschreiben": { "urteil": "erfuellt" },
                   },
               }
+      - type: single-choice
+        id: person-grenzfall
+        text: "Du denkst: „Das Mädchen ist traurig.“ Was schreibst du in die Beschreibung?"
+        options:
+          - text: "„Ihre Mundwinkel zeigen nach unten.“"
+            correct: true
+            info: "Das sieht man. Was sie fühlt, weißt du nicht."
+          - text: "„Sie wirkt ziemlich unglücklich.“"
+            correct: false
+            info: "Auch „wirkt unglücklich“ ist deine Deutung."
+          - text: "„Sie hat wahrscheinlich geweint.“"
+            correct: false
+            info: "Das ist eine Vermutung."
+          - text: "„Sie sieht ganz schön traurig aus.“"
+            correct: false
+            info: "Das sagt dasselbe wie dein Gedanke. Was genau siehst du?"
+        explanation: "Schreib, was man sieht, nicht, was du daraus schließt."
   - type: section
     id: schreiben
     title: Du beschreibst

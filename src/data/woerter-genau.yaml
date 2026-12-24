@@ -1,6 +1,6 @@
 # Ein ungenaues Wort durch ein treffendes ersetzen (generated gegenstand-wort). Für diese App geschrieben (CC BY 4.0).
 - {
-    satz: "Die Brotdose ist so komisch geformt (sie hat vier gerade Kanten).",
+    satz: "Die Brotdose ist so komisch geformt (wie ein Ziegelstein).",
     schwach: so komisch geformt,
     richtig: eckig,
     w1: rund,
@@ -11,7 +11,7 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Die Kiste ist merkwürdig geformt (sie hat lauter gerade Seiten).",
+    satz: "Die Kiste ist merkwürdig geformt (wie ein Schuhkarton).",
     schwach: merkwürdig geformt,
     richtig: eckig,
     w1: rund,
@@ -22,7 +22,7 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Der Teller ist nett geformt (sein Rand ist überall gleich weit von der Mitte).",
+    satz: "Der Teller ist nett geformt (wie eine Münze).",
     schwach: nett geformt,
     richtig: rund,
     w1: oval,
@@ -33,7 +33,7 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Der Deckel ist irgendwie geformt (er sieht aus wie ein Kreis).",
+    satz: "Der Deckel ist irgendwie geformt (wie bei einem Rad).",
     schwach: irgendwie geformt,
     richtig: rund,
     w1: oval,
@@ -44,7 +44,7 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Der Spiegel ist besonders geformt (er sieht aus wie ein Ei).",
+    satz: "Der Spiegel ist besonders geformt (wie ein Ei).",
     schwach: besonders geformt,
     richtig: oval,
     w1: rund,
@@ -55,7 +55,7 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Das Schild ist irgendwie anders geformt (ein Kreis, der in die Länge gezogen ist).",
+    satz: "Das Schild ist irgendwie anders geformt (wie eine Wassermelone).",
     schwach: irgendwie anders geformt,
     richtig: oval,
     w1: rund,
@@ -66,7 +66,7 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Der Stift ist vorn so komisch (er läuft schmal zusammen und pikst).",
+    satz: "Der Stift ist vorn so komisch (wie eine Nadel).",
     schwach: so komisch,
     richtig: spitz,
     w1: rund,
@@ -77,7 +77,7 @@
     m3: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
   }
 - {
-    satz: "Der Hut ist oben merkwürdig (er läuft nach oben schmal zusammen wie eine Nadel).",
+    satz: "Der Hut ist oben merkwürdig (wie das untere Ende einer Schultüte).",
     schwach: merkwürdig,
     richtig: spitz,
     w1: rund,

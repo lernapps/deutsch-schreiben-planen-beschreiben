@@ -23,9 +23,9 @@ blocks:
           - text: Wo er lag und wohin er rollte.
             correct: false
             info: "Ohne den Ort weiß sie nicht, was passiert ist."
-          - text: Wie sehr Ben den Kürbis mag.
+          - text: Welche Farbe der Kürbis hatte.
             correct: true
-            info: "Die Vorliebe gehört nicht zum Geschehen."
+            info: "Die Farbe ändert nichts daran, was geschehen ist."
           - text: Wodurch er ins Rollen kam.
             correct: false
             info: "Die Ursache gehört zum „Warum“."
@@ -61,6 +61,15 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: matching
+        id: w-wie
+        text: "„Am Montag holte Herr Yilmaz den Ball mit einer Leiter vom Dach.“ Auf welche W-Frage antwortet jeder Teil?"
+        pairs:
+          - { left: "Herr Yilmaz", right: "Wer?" }
+          - { left: "am Montag", right: "Wann?" }
+          - { left: "vom Dach", right: "Wo?" }
+          - { left: "mit einer Leiter", right: "Wie?" }
+        explanation: Wie fragt nach der Art, etwas zu tun.
       - type: vue-component
         id: w-sortieren
         component: Sortieren
@@ -126,23 +135,6 @@ blocks:
             correct: false
             info: "Ein Ball traf den Kürbis."
         explanation: Prüf jede W-Frage einzeln.
-      - type: single-choice
-        id: w-wie
-        text: "„Herr Yilmaz holte den Ball mit einer Leiter.“ Auf welche W-Frage antwortet „mit einer Leiter“?"
-        options:
-          - text: "Wie?"
-            correct: true
-            info: "Es sagt, auf welche Art er den Ball holte."
-          - text: "Wann?"
-            correct: false
-            info: "Ein Zeitpunkt steht nicht da."
-          - text: "Warum?"
-            correct: false
-            info: "Ein Grund wird nicht genannt."
-          - text: "Wer?"
-            correct: false
-            info: "Wer etwas tut, ist Herr Yilmaz."
-        explanation: "Wie fragt nach der Art, etwas zu tun."
       - type: open-task
         id: w-notizen
         task: |

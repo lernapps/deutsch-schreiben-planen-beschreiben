@@ -28,9 +28,9 @@ blocks:
           - text: "„Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
             correct: true
             info: "Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden."
-          - text: "„Liebe Eltern, unser Hamster Krümel schläft zwei Wochen lang jeden Tag und rennt nachts im Rad. Ist das nicht ein lustiger Kerl?“"
+          - text: "„Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Er frisst Körner, schläft am Tag und rennt nachts in seinem Rad.“"
             correct: false
-            info: "Das soll unterhalten. Dass die Klasse ein Zuhause für ihn sucht, erfahren die Eltern nicht."
+            info: "Die Eltern erfahren viel über Krümel, aber nicht, was sie tun sollen."
         explanation: |
           Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du
           vorher weißt, wer liest und was danach passieren soll.
@@ -162,52 +162,31 @@ blocks:
                   },
               }
       - type: single-choice
-        id: wer-liest-bruder
-        text: |
-          Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was
-          schreibst du ihm?
-        options:
-          - text: "„Der Startspieler wird durch Würfeln ermittelt.“"
-            correct: false
-            info: "Das sagt dasselbe mit noch schwereren Wörtern."
-          - text: "„Das Würfeln am Anfang ist immer sehr spannend für alle.“"
-            correct: false
-            info: "Das unterhält vielleicht. Was er tun soll, erfährt er nicht."
-          - text: "„Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“"
-            correct: true
-            info: "Kurze Sätze, bekannte Wörter, und er kann es sofort nachmachen."
-          - text: "„Du weißt ja, wie man bei einem neuen Spiel anfängt.“"
-            correct: false
-            info: "Das weiß er nicht, sonst würdest du es nicht aufschreiben."
-        explanation: Der Adressat ist sechs. Der Satz muss für ihn verständlich sein und ihn anleiten.
-      - type: single-choice
         id: wer-liest-fehler
-        text: |
-          Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“.
-          Was muss Herr Yilmaz noch wissen?
+        text: "Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“. Was muss Herr Yilmaz noch wissen?"
         options:
-          - text: Wie man ein großes Tor mit dem Schlüssel aufschließt.
-            correct: false
-            info: "Ein Hausmeister weiß das. Schreib nur, was der Leser nicht weiß."
-          - text: Welches Tor Tim meint und bis wann es offen sein soll.
+          - text: "Welches Tor Tim meint und bis wann es offen sein soll."
             correct: true
-            info: "Ohne diese Angaben kann er die Bitte nicht erfüllen."
-          - text: Dass Tim sich sehr freuen würde, wenn das Tor offen wäre.
+            info: "Ohne beides kann er die Bitte nicht erfüllen."
+          - text: "Warum Tim ihn so höflich mit „Sie“ anschreibt."
             correct: false
-            info: "Das ist nett, hilft Herrn Yilmaz aber nicht beim Aufschließen."
-          - text: Was Tim heute in der Schule alles erlebt und gelernt hat.
+            info: "Das Siezen passt schon. Was braucht er, um zu handeln?"
+          - text: "Dass Tim den Zettel ganz allein geschrieben hat."
             correct: false
-            info: "Das gehört nicht zum Ziel des Zettels."
-        explanation: "Frag dich beim Schreiben: Was muss mein Leser wissen, damit er tun kann, was ich will?"
+            info: "Das hilft ihm beim Aufschließen nicht."
+          - text: "Wie Tim selbst gern von Herrn Yilmaz angesprochen werden möchte."
+            correct: false
+            info: "Es geht darum, was Herr Yilmaz tun soll."
+        explanation: "Frag: Kann der Leser mit diesem Text handeln?"
       - type: single-choice
         id: wer-liest-planen
         text: |
           Ihr übt für das Theaterstück auf dem Schulhof und braucht dafür am Mittwochnachmittag Ruhe. Die Nachbarklasse
           spielt dort sonst Fußball. Welcher Text passt zu Leser und Ziel?
         options:
-          - text: "„Hallo, ihr Nachbarn, eure Fußballspiele sind wirklich nicht mehr zum Aushalten.“"
+          - text: "„Liebe Nachbarklasse, wir brauchen den Hof für unsere Proben. Könnt ihr bitte woanders Fußball spielen?“"
             correct: false
-            info: "Das beschwert sich. Die Leser erfahren nicht, was sie tun sollen."
+            info: "Freundlich, aber der Tag fehlt. Wann soll die Klasse Platz machen?"
           - text: "„Liebe Nachbarklasse, am Mittwochnachmittag proben wir auf dem Hof. Könnt ihr dann bitte woanders spielen?“"
             correct: true
             info: "Leser: die Nachbarklasse. Ziel: um etwas bitten. Wann und was sie tun sollen, steht da."
@@ -218,3 +197,32 @@ blocks:
             correct: false
             info: "Wer soll ruhig sein, wann und wo? Die Leser wissen nicht, was sie tun sollen."
         explanation: Erst Leser und Ziel klären, dann den Text wählen, der beides trifft.
+      - type: single-choice
+        id: wer-liest-bruder
+        text: "Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was schreibst du ihm?"
+        options:
+          - text: "„Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“"
+            correct: false
+            info: "Kürzer ist es nicht leichter: „ermittelt“ kennt er vielleicht nicht."
+          - text: "„Der Jüngste darf anfangen. Dann geht es reihum.“"
+            correct: false
+            info: "Leicht zu verstehen, aber es ist eine andere Regel."
+          - text: "„Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“"
+            correct: true
+            info: "Bekannte Wörter, und die Regel bleibt gleich."
+          - text: "„Würfelt aus, wer von euch der Startspieler ist.“"
+            correct: false
+            info: "„Würfelt aus“ ist genau das, was er nicht versteht."
+        explanation: "Für den Leser leichter schreiben, ohne den Inhalt zu ändern."
+  - type: section
+    id: schreiben
+    title: Du bist dran
+    blocks:
+      - type: open-task
+        id: wer-liest-eigene
+        task: "Dein Fahrrad hat einen Platten, und du kommst deshalb später zum Treffen. Schreib eine kurze Nachricht an die Leiterin deiner Gruppe, Frau Kaya."
+        answer: [text, photo]
+        points:
+          - { text: "Die Anrede passt zu einer Erwachsenen.", source: /ziel/passend-schreiben/#regel }
+          - { text: "Frau Kaya erfährt, warum du später kommst und wann.", source: /ziel/wer-liest/#regel }
+        solution: "Liebe Frau Kaya, mein Fahrrad hat einen Platten. Ich komme deshalb erst um halb vier zum Treffen. Viele Grüße, Mia"

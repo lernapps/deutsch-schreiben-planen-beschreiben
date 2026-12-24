@@ -34,7 +34,9 @@ Reihenfolge und Zuschnitt: Issue lernapps/apps#1485 und Lernlandkarte.
 
 Sieben Kapitel = sieben Fragen der Checkliste. Seite: Abschnitte `einstieg` (erst eine Aufgabe, dann die Erklärung),
 `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Merke), `uebung` (mindestens vier Übungen, leicht nach
-schwer, mindestens eine feste Frage). Die letzte Seite eines Kapitels (und manche davor) endet mit Abschnitt `schreiben`: `open-task`
+schwer, mindestens eine feste Frage). Feste Folge jeder Übungsseite (Nachtrag 4): erkennen, dann anwenden, dann ein
+Grenzfall, dann offen (`open-task` am Seitenende). Keine Frage darf sich an Länge, Wortlaut oder einer unsinnigen
+falschen Antwort lösen lassen. Die letzte Seite eines Kapitels (und manche davor) endet mit Abschnitt `schreiben`: `open-task`
 mit Checkliste und Musterlösung. Höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology

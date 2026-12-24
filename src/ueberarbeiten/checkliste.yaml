@@ -108,6 +108,15 @@ blocks:
             correct: false
             info: "Ein langer Satz, und „Turm“ steht dreimal darin."
         explanation: Ein Pronomen wie „er“ oder ein anderes passendes Wort ersetzt Wiederholungen.
+      - type: matching
+        id: checkliste-wie
+        text: Jede Frage der Checkliste hat ihre eigene Probe. Welche Probe gehört zu welcher Frage?
+        pairs:
+          - { left: "Ich frage bei jedem Satz, ob mein Leser ihn braucht.", right: "1: Leser und Ziel" }
+          - { left: "Ich lege den Plan daneben und vergleiche Punkt für Punkt.", right: "2: Plan" }
+          - { left: "Ich prüfe, ob die Überschrift zum ganzen Text passt.", right: "3: Überschrift" }
+          - { left: "Ich lese laut und achte, wo ich stocke.", right: "4: verständlich" }
+        explanation: Jede Frage hat ihren eigenen Weg. Arbeite sie nacheinander ab.
       - type: generated
         id: checkliste-frage
         given:
@@ -159,22 +168,22 @@ blocks:
                   },
               }
       - type: single-choice
-        id: checkliste-wie
-        text: "Du liest deinen Text mit Frage 2: Folgt er meinem Plan? Was tust du?"
+        id: checkliste-grenzfall
+        text: "„Gib Mehl in die Schüssel. Gib den Zucker dazu. Rühr den Zucker unter das Mehl.“ Ben findet: „Mehl“ und „Zucker“ stehen doppelt. Was rätst du?"
         options:
-          - text: "Ich lege den Plan daneben und vergleiche Punkt für Punkt."
+          - text: "Lass es: Mit „ihn“ oder „es“ wüsste man nicht sicher, was gemeint ist."
             correct: true
-            info: "So findest du fehlende und verrutschte Stellen."
-          - text: "Ich achte auf jedes Wort, das falsch geschrieben sein könnte."
+            info: "Wiederholen ist kein Mangel, wenn es Klarheit schafft."
+          - text: "Ersetze jedes zweite „Zucker“ durch „ihn“ und jedes zweite „Mehl“ durch „es“, damit nichts doppelt ist."
             correct: false
-            info: "Das ist eine andere Prüfung. Bleib bei einer Frage."
-          - text: "Ich prüfe gleich alle Fragen zusammen, das geht schneller."
+            info: "„Rühr ihn unter es“ versteht kaum jemand."
+          - text: "Streiche den dritten Satz, dann steht nichts mehr doppelt."
             correct: false
-            info: "Dann übersiehst du leicht etwas."
-          - text: "Ich lese nur den ersten Satz und schließe auf den Rest."
+            info: "Dann fehlt ein Schritt."
+          - text: "Schreib statt „Mehl“ beim zweiten Mal „das weiße Zeug“."
             correct: false
-            info: "Ein Plan hat Anfang, Mitte und Schluss."
-        explanation: "Jede Frage hat ihren eigenen Durchgang."
+            info: "Das ist ungenau und klingt, als wäre es etwas anderes."
+        explanation: "Frage 4 heißt: verständlich. Eine Wiederholung stört nur, wenn sie nichts klärt."
   - type: section
     id: schreiben
     title: Du prüfst

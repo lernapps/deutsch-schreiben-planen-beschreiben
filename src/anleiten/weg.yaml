@@ -25,9 +25,9 @@ blocks:
           - text: "„Vorbei an ein paar Häusern, irgendwann abbiegen und dann noch ein Stück weitergehen.“"
             correct: false
             info: "Ali weiß nicht, wo er abbiegen soll."
-          - text: "„Das Fest wird ganz toll, mit Kuchen und Spielen, und ich freue mich schon sehr auf dich.“"
+          - text: "„Geh geradeaus bis zur Kirche und bieg dort ab. Das Haus mit dem roten Tor ist es dann.“"
             correct: false
-            info: "Das ist nett, aber keine Wegbeschreibung."
+            info: "Fast alles da, nur nicht, ob links oder rechts."
         explanation: Eine Wegbeschreibung nennt Richtungen und Orte in der richtigen Reihenfolge.
   - type: section
     id: regel
@@ -57,6 +57,41 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: weg-ort
+        text: "Welcher Satz hilft jemandem, der die Stadt nicht kennt, am besten?"
+        options:
+          - text: "„Bieg beim gelben Briefkasten links ab.“"
+            correct: true
+            info: "Richtung und ein Ort, den man sehen kann."
+          - text: "„Bieg da hinten irgendwo links ab.“"
+            correct: false
+            info: "Woran erkennt man die Stelle?"
+          - text: "„Bieg bei Oma Ernas Lieblingsplatz links ab.“"
+            correct: false
+            info: "Den Platz kennt nur, wer Oma Erna kennt."
+          - text: "„Bieg nach einer Weile links ab.“"
+            correct: false
+            info: "Wie lang ist eine Weile?"
+        explanation: "Nenne Orte, die man sehen kann."
+      - type: vue-component
+        id: weg-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: weg-fest,weg-bus
+          texte:
+            frage: Bring die Sätze mit den Pfeilen in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - { seed: 1, answer: ["wb1", "wb2", "wb3", "wb4", "wb5"] }
+          rejected:
+            - { seed: 1, answer: ["wb5", "wb2", "wb4", "wb3", "wb1"] }
       - type: vue-component
         id: weg-karte
         component: Wegkarte
@@ -94,45 +129,10 @@ blocks:
           - text: "„Geh dort geradeaus.“"
             correct: false
             info: "Geradeaus führt weiter nach unten."
-          - text: "„Dreh dort ganz um.“"
+          - text: "„Bieg dort nach unten ab.“"
             correct: false
-            info: "Umdrehen bringt ihn zurück."
+            info: "Nach unten geht er schon. Er braucht links oder rechts."
         explanation: Die Richtung gilt aus der Laufrichtung, nicht aus der Sicht auf den Plan.
-      - type: vue-component
-        id: weg-ordnen
-        component: Ordnen
-        props:
-          runden: { data: ordnen }
-          auswahl: weg-fest,weg-bus
-          texte:
-            frage: Bring die Sätze mit den Pfeilen in die richtige Reihenfolge.
-            hoch: Nach oben
-            runter: Nach unten
-            falsch: "„{karte}“ steht zu früh. {hinweis}"
-            unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
-
-        examples:
-          accepted:
-            - { seed: 1, answer: ["wb1", "wb2", "wb3", "wb4", "wb5"] }
-          rejected:
-            - { seed: 1, answer: ["wb5", "wb2", "wb4", "wb3", "wb1"] }
-      - type: single-choice
-        id: weg-ort
-        text: "Welcher Satz hilft jemandem, der die Stadt nicht kennt, am besten?"
-        options:
-          - text: "„Bieg beim gelben Briefkasten links ab.“"
-            correct: true
-            info: "Richtung und ein Ort, den man sehen kann."
-          - text: "„Bieg da hinten irgendwo links ab.“"
-            correct: false
-            info: "Woran erkennt man die Stelle?"
-          - text: "„Bieg bei Oma Ernas Lieblingsplatz links ab.“"
-            correct: false
-            info: "Den Platz kennt nur, wer Oma Erna kennt."
-          - text: "„Bieg nach einer Weile links ab.“"
-            correct: false
-            info: "Wie lang ist eine Weile?"
-        explanation: "Nenne Orte, die man sehen kann."
   - type: section
     id: schreiben
     title: Du beschreibst einen Weg

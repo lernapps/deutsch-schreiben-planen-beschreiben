@@ -63,12 +63,12 @@ blocks:
     blocks:
       - type: matching
         id: anderen-arten
-        text: Was ist es, Lob, Frage oder Vorschlag? Ordne jedem Satz seine Art zu.
+        text: Lob, Frage oder Vorschlag? Achte darauf, was der Satz will, nicht nur auf das Satzzeichen.
         pairs:
-          - { left: "„Dein Schluss fasst alles gut zusammen.“", right: Lob }
-          - { left: "„Wer ist mit ‚sie‘ im zweiten Satz gemeint?“", right: Frage }
-          - { left: "„Nenne am Anfang auch den Tag.“", right: Vorschlag }
-        explanation: Lob sagt, was gelungen ist, die Frage zeigt Unklares, der Vorschlag sagt, was zu ändern ist.
+          - { left: "„Lass den Schluss genau so, er fasst alles zusammen.“", right: Lob }
+          - { left: "„Wen du mit ‚sie‘ meinst, habe ich nicht verstanden.“", right: Frage }
+          - { left: "„Könntest du am Anfang noch den Tag nennen?“", right: Vorschlag }
+        explanation: Lob sagt, was gelungen ist. Eine Frage zeigt Unklares, auch ohne Fragezeichen. Ein Vorschlag sagt, was zu ändern ist, auch als Frage.
       - type: vue-component
         id: anderen-hilfreich
         component: Sortieren
@@ -97,22 +97,21 @@ blocks:
               }
       - type: single-choice
         id: anderen-nutzen
-        text: |
-          Mia lädt die Großeltern zum Theaterstück ein. Ali schlägt vor: „Schreib noch, was es gestern in der Mensa gab.“ Was tut Mia?
+        text: "Mia lädt die Großeltern zum Theaterstück ein. Ali schlägt vor: „Lass die Uhrzeit weg, dein Text ist zu lang.“ Was tut Mia?"
         options:
-          - text: Sie übernimmt den Vorschlag nicht, weil die Großeltern das für den Besuch nicht brauchen.
+          - text: "Sie behält die Uhrzeit und kürzt lieber an einer anderen Stelle."
             correct: true
-            info: "Vorschläge prüfst du selbst: Passt er zum Ziel und Leser?"
-          - text: Sie übernimmt den Vorschlag, weil Ali ihn freundlich gemeint hat.
+            info: "Alis Wunsch nach Kürze kann stimmen, die Uhrzeit braucht der Leser."
+          - text: "Sie streicht die Uhrzeit, weil ein kurzer Text immer besser ist."
             correct: false
-            info: "Ein netter Ton macht einen Vorschlag nicht passend."
-          - text: Sie löscht die ganze Einladung, weil Ali etwas daran ändern will.
+            info: "Dann wissen die Großeltern nicht, wann sie kommen sollen."
+          - text: "Sie ändert gar nichts, weil Ali nicht ihr Leser ist."
             correct: false
-            info: "Die Einladung braucht Mia noch. Nur der Vorschlag passt nicht."
-          - text: Sie schreibt alles neu, so wie Ali es schreiben würde.
+            info: "Sein Hinweis, der Text sei lang, ist eine Prüfung wert."
+          - text: "Sie streicht den Gruß und die Anrede, damit er kürzer wird."
             correct: false
-            info: "Es ist Mias Text. Sie wählt aus, was hilft."
-        explanation: Rückmeldungen sind Vorschläge, du entscheidest.
+            info: "Anrede und Gruß gehören zu einer Einladung."
+        explanation: "Ein Vorschlag kann halb richtig sein. Du entscheidest mit Blick auf Leser und Ziel."
       - type: open-task
         id: anderen-textlupe
         task: |

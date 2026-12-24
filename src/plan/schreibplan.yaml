@@ -64,21 +64,21 @@ blocks:
     blocks:
       - type: single-choice
         id: plan-stichwort
-        text: Welcher Eintrag passt gut in einen Schreibplan?
+        text: "Welcher Eintrag passt gut in einen Schreibplan?"
         options:
-          - text: Am Ende des Ausflugs waren alle sehr müde und froh.
+          - text: "Auf der Rückfahrt sangen wir im Bus ein Lied."
             correct: false
-            info: "Das ist schon ein ganzer Satz. Im Plan stehen Stichworte."
+            info: "Das ist schon ein fertiger Satz. Im Plan stehen Stichworte."
           - text: "Rückfahrt: müde, Lied im Bus"
             correct: true
-            info: "Kurze Stichworte, aus denen du später Sätze machst."
-          - text: Irgendetwas Schönes, das mir noch einfällt
+            info: "Kurz, und du weißt, was du erzählen willst."
+          - text: "Die Rückfahrt und alles, was da war"
             correct: false
             info: "Damit weißt du beim Schreiben nicht, was kommt."
-          - text: Ausflug
+          - text: "Rückfahrt: schön, toll, super"
             correct: false
-            info: "Das ist nur das Thema. Welcher Punkt kommt?"
-        explanation: Im Schreibplan stehen kurze Stichworte, keine fertigen Sätze.
+            info: "Das sind Meinungen. Was ist geschehen?"
+        explanation: "Im Plan stehen Stichworte, die sagen, was passiert."
       - type: vue-component
         id: plan-ordnen
         component: Ordnen
@@ -165,6 +165,23 @@ blocks:
             - { seed: 1, answer: { "st-k7": 4, "st-k4": 2, "st-k8": 3, "st-k1": 1, "st-k6": 3 } }
           rejected:
             - { seed: 1, answer: { "st-k7": 1, "st-k4": 2, "st-k8": 3, "st-k1": 1, "st-k6": 3 } }
+      - type: single-choice
+        id: plan-grenzfall
+        text: "Unter „Schluss“ steht in deinem Plan „Picknick“. Gepicknickt habt ihr aber mittags, mitten auf der Wanderung. Was tust du?"
+        options:
+          - text: "Ich schiebe „Picknick“ in die Mitte, an seine Stelle im Tag."
+            correct: true
+            info: "Der Plan folgt dem Tag, und das Picknick gehört zur Mitte."
+          - text: "Ich lasse es am Schluss, weil Essen ein gutes Ende ist."
+            correct: false
+            info: "Dann stimmt die Reihenfolge des Tages nicht mehr."
+          - text: "Ich streiche es, weil Essen nicht zum Wandern gehört."
+            correct: false
+            info: "Es gehört zum Tag. Nur die Stelle ist falsch."
+          - text: "Ich schreibe es an den Anfang, damit man es nicht vergisst."
+            correct: false
+            info: "Am Anfang steht, wer, wann und wohin."
+        explanation: "Prüf den Plan vor dem Schreiben: Stimmt jede Stelle?"
   - type: section
     id: schreiben
     title: Du planst

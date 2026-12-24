@@ -147,22 +147,21 @@ blocks:
             - { seed: 1, answer: ["z5", "z2", "z4", "z3", "z1"] }
       - type: single-choice
         id: sammeln-streichen
-        text: |
-          Du schreibst für neue Kinder, wie eure Schulbücherei funktioniert. Welche Idee streichst du?
+        text: "Du schreibst für neue Kinder, wie man in eurer Schulbücherei ein Buch ausleiht. Welche Idee streichst du?"
         options:
-          - text: Am Ausleihtisch steht eine Liste, in die man sich einträgt.
-            correct: false
-            info: "Das muss ein neues Kind wissen, um auszuleihen."
-          - text: Die Bücher bringt man nach zwei Wochen wieder zurück.
-            correct: false
-            info: "Ohne diese Angabe weiß das Kind nicht, wann es zurückgeben muss."
-          - text: Die Bücherei hat donnerstags in der großen Pause geöffnet.
-            correct: false
-            info: "Das sagt, wann man hingehen kann."
-          - text: Unsere Bibliothekarin mag am liebsten Geschichten über Pferde.
+          - text: "Vor drei Jahren bekam die Bücherei neue Regale."
             correct: true
-            info: "Das ist nett, hilft einem neuen Kind aber nicht, etwas auszuleihen."
-        explanation: Frag bei jeder Idee, ob dein Leser sie für dein Ziel braucht.
+            info: "Es geht zwar um die Bücherei, aber zum Ausleihen braucht man es nicht."
+          - text: "Nachschlagewerke darf man nicht mit nach Hause nehmen."
+            correct: false
+            info: "Das muss man beim Ausleihen wissen."
+          - text: "Wer ein Buch verliert, sagt es am Ausleihtisch."
+            correct: false
+            info: "Das kann beim Ausleihen wichtig werden."
+          - text: "Zum Ausleihen nennt man seinen Namen und die Klasse."
+            correct: false
+            info: "Ohne das kann man nichts ausleihen."
+        explanation: "Passt zum Thema heißt noch nicht: passt zum Ziel."
   - type: section
     id: schreiben
     title: Du sammelst

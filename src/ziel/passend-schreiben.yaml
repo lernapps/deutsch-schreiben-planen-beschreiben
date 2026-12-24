@@ -26,9 +26,9 @@ blocks:
           - text: "„Sehr geehrte Frau Demir, die Wand im Flur ist leer und unsere Bilder sind fertig. Viele Grüße, Lea“"
             correct: false
             info: "Höflich, aber ohne Bitte. Frau Demir weiß nicht, was sie tun soll."
-          - text: "„Sehr geehrte Frau Demir, ich erzähle Ihnen heute von meinem Hund, der gern Bilder ansieht. Lea“"
+          - text: "„Sehr geehrte Frau Demir, dürfen wir bitte im Flur etwas aufhängen? Viele liebe Grüße, Lea“"
             correct: false
-            info: "Die Anrede stimmt, aber der Inhalt hat nichts mit der Bitte zu tun."
+            info: "Höflich, aber ungenau: Welche Wand, und was soll dorthin?"
         explanation: Die Nachricht muss zur Person und zum Ziel passen.
   - type: section
     id: regel
@@ -69,6 +69,24 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: passend-kind
+        text: |
+          Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
+        options:
+          - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
+            correct: false
+            info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
+          - text: "„Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“"
+            correct: true
+            info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
+          - text: "„Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“"
+            correct: false
+            info: "Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung."
+          - text: "„Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“"
+            correct: false
+            info: "Er erfährt, wie lange, aber nicht, wie er putzt."
+        explanation: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
       - type: generated
         id: passend-urteil
         given:
@@ -130,24 +148,6 @@ blocks:
                     "o6": "streichen",
                   },
               }
-      - type: single-choice
-        id: passend-kind
-        text: |
-          Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
-        options:
-          - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
-            correct: false
-            info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
-          - text: "„Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“"
-            correct: true
-            info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
-          - text: "„Du weißt schon, wie man putzt. Mach es so wie immer, dann klappt es.“"
-            correct: false
-            info: "Er weiß es nicht, darum fragt er. Die Schritte fehlen."
-          - text: "„Zähne sind sehr wichtig. Ohne Zähne könntest du gar nichts Gutes essen.“"
-            correct: false
-            info: "Das ist wahr, erklärt aber nicht, wie man putzt."
-        explanation: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
       - type: single-choice
         id: passend-anrede
         text: |

@@ -22,7 +22,7 @@ blocks:
           - text: "„Plötzlich – oh nein! – flog ein Ball heran, und der arme Kürbis purzelte los.“"
             correct: false
             info: "Ausrufe und „armer Kürbis“ erzählen spannend."
-          - text: "„Stell dir vor, wie ich mich erschrocken habe, als der Kürbis losrollte!“"
+          - text: "„Stell dir vor, wie sehr ich mich erschrocken habe, als der große Kürbis plötzlich losrollte!“"
             correct: false
             info: "Gefühle und „stell dir vor“ gehören nicht in einen Bericht."
           - text: "„Ein Ball wird den Kürbis anstoßen und er rollt dann hinunter.“"
@@ -103,6 +103,23 @@ blocks:
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
         hint: "Mach zwei Proben: erst die Verbform, dann der Ton."
+      - type: single-choice
+        id: sach-rede
+        text: "Frau Sommer hat „Schneller!“ gerufen. Wie steht das im Bericht?"
+        options:
+          - text: "„Frau Sommer feuerte die Klasse an.“"
+            correct: true
+            info: "Ohne wörtliche Rede, sachlich und im Präteritum."
+          - text: "„Frau Sommer rief: ‚Schneller, schneller!‘“"
+            correct: false
+            info: "Das ist wörtliche Rede. Gib wieder, was sie tat."
+          - text: "„Frau Sommer feuert die Klasse an.“"
+            correct: false
+            info: "Prüf die Zeitform."
+          - text: "„Die liebe Frau Sommer half uns toll.“"
+            correct: false
+            info: "Das ist eine Meinung, und der Ruf fehlt."
+        explanation: "Im Bericht gibst du Gesagtes ohne wörtliche Rede wieder."
       - type: vue-component
         id: sach-pruefen
         component: Checkliste
@@ -139,22 +156,22 @@ blocks:
                   },
               }
       - type: single-choice
-        id: sach-rede
-        text: "Frau Sommer hat „Schneller!“ gerufen. Wie steht das im Bericht?"
+        id: sach-grenzfall
+        text: "„Der Ball flog leider gegen die Scheibe.“ Der Satz steht im Präteritum. Kann er so in den Bericht?"
         options:
-          - text: "„Frau Sommer feuerte die Klasse an.“"
+          - text: "Nein, „leider“ sagt, wie ich es finde. Ich streiche es."
             correct: true
-            info: "Ohne wörtliche Rede, sachlich und im Präteritum."
-          - text: "„Frau Sommer rief: ‚Schneller, schneller!‘“"
+            info: "Ein einziges Wort kann wertend sein."
+          - text: "Ja, denn ohne Ausrufezeichen ist ein Satz sachlich."
             correct: false
-            info: "Das ist wörtliche Rede. Gib wieder, was sie tat."
-          - text: "„Frau Sommer feuert die Klasse an.“"
+            info: "Auch ein ruhiger Satz kann eine Meinung enthalten."
+          - text: "Ja, denn „leider“ gehört zu dem, was an diesem Tag wirklich geschehen ist."
             correct: false
-            info: "Prüf die Zeitform."
-          - text: "„Die liebe Frau Sommer half uns toll.“"
+            info: "Geschehen ist nur, dass der Ball flog."
+          - text: "Nein, „flog“ muss zu „ist geflogen“ werden."
             correct: false
-            info: "Das ist eine Meinung, und der Ruf fehlt."
-        explanation: "Im Bericht gibst du Gesagtes ohne wörtliche Rede wieder."
+            info: "„Flog“ ist richtig: Präteritum."
+        explanation: "Sachlich heißt: kein Wort, das deine Meinung zeigt."
   - type: section
     id: schreiben
     title: Du berichtest

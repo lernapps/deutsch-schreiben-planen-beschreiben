@@ -60,6 +60,23 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: vorgang-woerter
+        text: "„Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?"
+        options:
+          - text: "Danach"
+            correct: true
+            info: "Es sagt: Dieser Schritt kommt als nächster."
+          - text: "Zuerst"
+            correct: false
+            info: "„Zuerst“ passt nur zum ersten Schritt."
+          - text: "Zum Schluss"
+            correct: false
+            info: "Danach kommt noch der Käse."
+          - text: "Vorher"
+            correct: false
+            info: "Ohne Brotscheibe kann man nichts bestreichen."
+        explanation: "Wörter wie zuerst, dann und danach zeigen die Reihenfolge."
       - type: vue-component
         id: vorgang-teile
         component: Sortieren
@@ -138,42 +155,6 @@ blocks:
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
         hint: "Frag bei jedem Satz: du, man oder ich?"
-      - type: single-choice
-        id: vorgang-luecke
-        text: |
-          „Falte das Blatt in der Mitte. Zieh den unteren Rand nach oben. Jetzt hast du einen Hut.“ Welcher Schritt fehlt
-          wahrscheinlich?
-        options:
-          - text: Die oberen Ecken zur Mitte falten.
-            correct: true
-            info: "Ohne diesen Schritt entsteht keine Spitze."
-          - text: Den unteren Rand noch einmal falten.
-            correct: false
-            info: "Das geht erst, wenn die Spitze schon da ist."
-          - text: Den fertigen Hut mit Stiften anmalen.
-            correct: false
-            info: "Das macht den Hut bunt, ist aber kein Faltschritt."
-          - text: Das Blatt vorher in vier Teile schneiden.
-            correct: false
-            info: "Ein zerschnittenes Blatt ergibt keinen Hut."
-        explanation: Zwischen zwei Sätzen darf kein Schritt fehlen.
-      - type: single-choice
-        id: vorgang-woerter
-        text: "„Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?"
-        options:
-          - text: "Danach"
-            correct: true
-            info: "Es sagt: Dieser Schritt kommt als nächster."
-          - text: "Zuerst"
-            correct: false
-            info: "„Zuerst“ passt nur zum ersten Schritt."
-          - text: "Zum Schluss"
-            correct: false
-            info: "Danach kommt noch der Käse."
-          - text: "Vorher"
-            correct: false
-            info: "Ohne Brotscheibe kann man nichts bestreichen."
-        explanation: "Wörter wie zuerst, dann und danach zeigen die Reihenfolge."
       - type: vue-component
         id: vorgang-pruefen
         component: Checkliste
@@ -205,6 +186,23 @@ blocks:
                     "anleiten": { "urteil": "erfuellt" },
                   },
               }
+      - type: single-choice
+        id: vorgang-luecke
+        text: "„Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?"
+        options:
+          - text: "Gieß das kochende Wasser vorsichtig in die Tasse."
+            correct: true
+            info: "Sonst bleibt der Beutel trocken."
+          - text: "Rühr zwei Löffel Zucker in den fertigen Tee."
+            correct: false
+            info: "Das kann man tun, muss man aber nicht."
+          - text: "Trockne die Tasse vorher mit einem Tuch ab."
+            correct: false
+            info: "Ohne diesen Schritt gibt es trotzdem Tee."
+          - text: "Häng den Teebeutel noch ein zweites Mal hinein."
+            correct: false
+            info: "Er hängt schon in der Tasse. Was fehlt dort?"
+        explanation: "Geh die Schritte in Gedanken nach: Wo klappt es nicht?"
   - type: section
     id: schreiben
     title: Du leitest an

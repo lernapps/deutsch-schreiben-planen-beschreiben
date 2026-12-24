@@ -62,6 +62,23 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: gegenstand-praesens
+        text: Welcher Satz passt in eine Beschreibung?
+        options:
+          - text: "„Die Uhr hatte ein rundes Zifferblatt aus Glas.“"
+            correct: false
+            info: "Das steht im Präteritum. Beschreibungen stehen im Präsens."
+          - text: "„Die Uhr hat ein rundes Zifferblatt aus Glas.“"
+            correct: true
+            info: "Präsens, sachlich und genau."
+          - text: "„Die Uhr wird ein rundes Zifferblatt haben.“"
+            correct: false
+            info: "Das spricht von der Zukunft."
+          - text: "„Die Uhr hat ein besonders hübsches Zifferblatt.“"
+            correct: false
+            info: "„Hübsch“ ist eine Meinung, auch wenn es höflich klingt."
+        explanation: Beschreibungen stehen im Präsens und bleiben sachlich.
       - type: generated
         id: gegenstand-wort
         given:
@@ -79,23 +96,6 @@ blocks:
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
         hint: "Lies den Hinweis in der Klammer."
-      - type: single-choice
-        id: gegenstand-praesens
-        text: Welcher Satz passt in eine Beschreibung?
-        options:
-          - text: "„Die Uhr hatte ein rundes Zifferblatt aus Glas.“"
-            correct: false
-            info: "Das steht im Präteritum. Beschreibungen stehen im Präsens."
-          - text: "„Die Uhr hat ein rundes Zifferblatt aus Glas.“"
-            correct: true
-            info: "Präsens, sachlich und genau."
-          - text: "„Die Uhr wird ein rundes Zifferblatt haben.“"
-            correct: false
-            info: "Das spricht von der Zukunft."
-          - text: "„Die Uhr hat ein supercooles Zifferblatt.“"
-            correct: false
-            info: "„Supercool“ ist eine Meinung."
-        explanation: Beschreibungen stehen im Präsens und bleiben sachlich.
       - type: vue-component
         id: gegenstand-bild
         component: Bildsaetze
@@ -138,6 +138,23 @@ blocks:
             - { seed: 1, answer: ["d1", "d2", "d4", "d3"] }
           rejected:
             - { seed: 1, answer: ["d4", "d3", "d2", "d1"] }
+      - type: single-choice
+        id: gegenstand-grenzfall
+        text: "Welche Angabe ist eine Meinung, obwohl sie sachlich klingt?"
+        options:
+          - text: "„Die Tasche hat vorn ein praktisches Fach.“"
+            correct: true
+            info: "Was praktisch ist, findet jeder anders. Man sieht es nicht."
+          - text: "„Die Tasche hat vorn ein flaches Fach.“"
+            correct: false
+            info: "„Flach“ kann man sehen und nachprüfen."
+          - text: "„Die Tasche hat vorn ein Fach mit Klappe.“"
+            correct: false
+            info: "Die Klappe sieht man."
+          - text: "„Die Tasche hat vorn ein schmales Fach.“"
+            correct: false
+            info: "„Schmal“ beschreibt die Form, man kann es nachmessen."
+        explanation: "Probe: Kann ein Fremder es am Gegenstand nachprüfen?"
   - type: section
     id: schreiben
     title: Du beschreibst

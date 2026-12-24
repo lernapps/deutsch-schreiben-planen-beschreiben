@@ -74,6 +74,32 @@ blocks:
           - { value: a.w1, message: "{{a.m1}}" }
           - { value: a.w2, message: "{{a.m2}}" }
         hint: Sucht der Leser das Wort, ist es ein Titel, oder ist es nur ein Füllwort?
+      - type: single-choice
+        id: formatieren-schrift
+        text: "Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?"
+        options:
+          - text: "Nimm eine Schrift und hebe nur das Gesuchte fett hervor."
+            correct: true
+            info: "So findet der Leser Tag, Uhrzeit und Ort."
+          - text: "Nimm zwei Schriften: eine für den Gruß, eine für den Rest."
+            correct: false
+            info: "Auch die zweite Schrift hilft niemandem beim Finden."
+          - text: "Schreib lieber alles fett, dann braucht es nur eine Schrift."
+            correct: false
+            info: "Was überall fett ist, fällt nirgends auf."
+          - text: "Schreib jede Zeile kursiv, das wirkt besonders festlich."
+            correct: false
+            info: "Kursiv ist für Titel."
+        explanation: "Eine Schrift reicht."
+      - type: ordering
+        id: formatieren-verschieben
+        text: Der Satz mit der Uhrzeit steht zu weit unten. Bring die Schritte zum Verschieben ohne Neutippen in die richtige Reihenfolge.
+        items:
+          - Den Satz markieren.
+          - Den Satz ausschneiden.
+          - An die neue Stelle klicken.
+          - Den Satz einfügen.
+        explanation: Ausschneiden nimmt den Satz mit, Einfügen setzt ihn an der neuen Stelle wieder ein.
       - type: vue-component
         id: formatieren-feld
         component: Schreibfeld
@@ -116,40 +142,22 @@ blocks:
                   },
               }
       - type: single-choice
-        id: formatieren-schrift
-        text: "Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?"
+        id: formatieren-grenzfall
+        text: "Auf einem Zettel ist noch nichts fett. Der Treffpunkt wurde geändert: statt am Bahnhof jetzt am Rathaus. Was hebst du hervor?"
         options:
-          - text: "Nimm eine Schrift und hebe nur das Gesuchte fett hervor."
+          - text: "Nur „am Rathaus“, denn das muss jeder sofort sehen."
             correct: true
-            info: "So findet der Leser Tag, Uhrzeit und Ort."
-          - text: "Nimm noch eine fünfte Schrift für den Ort des Festes."
+            info: "Fett zeigt das, was der Leser sucht und nicht verpassen darf."
+          - text: "Den ganzen Satz über den Treffpunkt und den Gruß."
             correct: false
-            info: "Jede neue Schrift lenkt mehr ab."
-          - text: "Schreib lieber alles fett, dann braucht es nur eine Schrift."
+            info: "Je mehr fett ist, desto weniger fällt auf."
+          - text: "„Bahnhof“ und „Rathaus“, denn beides sind Orte."
             correct: false
-            info: "Was überall fett ist, fällt nirgends auf."
-          - text: "Schreib jede Zeile kursiv, das wirkt besonders festlich."
+            info: "Wer nur die fetten Wörter liest, geht vielleicht zum Bahnhof."
+          - text: "Nichts, denn fett sind nur Tage und Uhrzeiten."
             correct: false
-            info: "Kursiv ist für Titel."
-        explanation: "Eine Schrift reicht."
-
-      - type: single-choice
-        id: formatieren-verschieben
-        text: "Der Satz mit der Uhrzeit steht zu weit unten. Wie verschiebst du ihn am Rechner, ohne neu zu tippen?"
-        options:
-          - text: "Markieren, ausschneiden, an die neue Stelle klicken, einfügen."
-            correct: true
-            info: "Ausschneiden nimmt den Satz mit, Einfügen setzt ihn wieder ein."
-          - text: "Markieren, kopieren, an die neue Stelle klicken, einfügen."
-            correct: false
-            info: "Dann steht der Satz zweimal im Text."
-          - text: "Markieren, löschen, an die neue Stelle klicken, einfügen."
-            correct: false
-            info: "Beim Löschen wird nichts zum Einfügen gemerkt."
-          - text: "An die neue Stelle klicken, einfügen, dann markieren."
-            correct: false
-            info: "Du hast noch nichts ausgeschnitten."
-        explanation: "Ausschneiden und Einfügen verschieben Text."
+            info: "Auch ein Ort kann die gesuchte Angabe sein."
+        explanation: "Frag: Was muss mein Leser finden?"
   - type: section
     id: schreiben
     title: Probier es im Programm
