@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Formatieren und bearbeiten
+description: Sparsam hervorheben und einen Text am Rechner überarbeiten.
+competencies: [textverarbeitung]
+scope: |
+  Die Kinder heben nur das Wichtige fett oder kursiv hervor und räumen überladene Texte auf. Sie probieren Befehle in
+  einem Textprogramm selbst aus.
+blocks:
+  - type: section
+    id: einstieg
+    title: Alles schreit
+    blocks:
+      - type: text
+        text: |
+          Mias Aushang: „**KOMMT** **ALLE** *am* **Freitag** *um* **15 Uhr** **in** **die** *Aula*!“
+      - type: single-choice
+        id: formatieren-einstieg
+        text: Warum findet der Leser auf Mias Aushang nichts schnell?
+        options:
+          - text: Weil so viel hervorgehoben ist, dass nichts mehr auffällt.
+            correct: true
+            info: "Hervorheben wirkt nur, wenn es selten ist."
+          - text: Weil die Uhrzeit mit Ziffern statt mit Wörtern geschrieben ist.
+            correct: false
+            info: "Ziffern findet man sogar schneller."
+          - text: Weil auf dem Aushang noch ein Bild von der Aula fehlt.
+            correct: false
+            info: "Ein Bild ändert nichts am überladenen Text."
+          - text: Weil der Satz mit einem Ausrufezeichen endet statt mit Punkt.
+            correct: false
+            info: "Das Zeichen stört nicht. Sieh dir die Hervorhebungen an."
+        explanation: Was überall fett ist, fällt nirgends auf.
+  - type: section
+    id: regel
+    title: Weniger ist mehr
+    blocks:
+      - type: text
+        text: |
+          **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
+          für Titel und Namen von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
+      - type: example
+        title: Vorher und nachher
+        blocks:
+          - type: text
+            text: |
+              Vorher: „**Kommt** **alle** **am** **Freitag** **in** **die** **Aula**!“
+
+              Nachher: „Kommt alle am **Freitag** in die **Aula**!“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Hebe nur das hervor, was der Leser suchen wird.
+
+              Typischer Fehler: Mehr Fett und mehr Schriftarten machen den Text „schöner“.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: generated
+        id: formatieren-stil
+        given:
+          a: { pick: 1, from: { data: hervorheben } }
+        task:
+          text: |
+            In einem Zettel an die Eltern steht: „{{a.satz}}“
+
+            Wie schreibst du **{{a.wort}}**?
+        answer:
+          value: a.stil
+          compare: { choice: [fett, kursiv, normal] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+        hint: Sucht der Leser das Wort, ist es ein Titel, oder ist es nur ein Füllwort?
+      - type: vue-component
+        id: formatieren-feld
+        component: Schreibfeld
+        props:
+          blaetter: { data: schreibfeld }
+          auswahl: stil-fest,stil-ausflug
+          texte:
+            ueberschrift: Überschrift wählen
+            absatz: Absatz vor diesem Satz setzen
+            keinAbsatz: Absatz vor diesem Satz entfernen
+            fett: fett
+            kursiv: kursiv
+            werkzeug: Werkzeug wählen, dann ein umrandetes Wort antippen
+            rueckgaengig: Rückgängig
+            zuViel: "{satz}"
+            zuWenig: ""
+            stil: "„{wort}“ stimmt noch nicht. {hinweis}"
+            unbeantwortet: Ändere die Wörter, die nicht passen. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "absaetze": [],
+                    "ueberschrift": -1,
+                    "stile": { "0": "normal", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "absaetze": [],
+                    "ueberschrift": -1,
+                    "stile": { "0": "fett", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
+                  },
+              }
+  - type: section
+    id: schreiben
+    title: Probier es im Programm
+    blocks:
+      - type: text
+        text: Die dritte Frage der Checkliste prüft Überschrift und Absätze.
+      - type: vue-component
+        id: formatieren-checkliste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 3
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Folgt mein Text meinem Plan? 3. Zeigen
+          Überschrift und Absätze meinen Plan?
+      - type: open-task
+        id: formatieren-programm
+        task: |
+          Stell dir vor, du hast dir für eine Einladung an die Nachbarn diese Notizen gemacht: *Sommerfest ·
+          Samstag, 6. Juni · ab 14 Uhr · Schulhof · Kuchen mitbringen · Theaterstück „Der Fuchs und die Trauben“*.
+          Schreib die Einladung in einem Textprogramm (oder auf Papier). Gib ihr eine Überschrift, gliedere sie in
+          Absätze und hebe sparsam hervor. Schiebe dabei einen Satz mit Ausschneiden und Einfügen um.
+        answer: [text, photo]
+        points:
+          - { text: "Überschrift und Absätze zeigen, was zusammengehört.", source: /rechner/gliedern/#regel }
+          - {
+              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv.",
+              source: /rechner/formatieren/#regel,
+            }
+          - { text: "Die Einladung sagt den Nachbarn, was sie tun sollen.", source: /ziel/wer-liest/#regel }
+        solution: |
+          **Einladung zum Sommerfest**
+
+          Liebe Nachbarn, wir laden Sie herzlich ein!
+
+          Das Fest ist am **Samstag, 6. Juni**, ab **14 Uhr** auf dem **Schulhof**. Wir spielen *Der Fuchs und die
+          Trauben*.
+
+          Bitte bringen Sie einen Kuchen mit.

@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gliedern
+description: Einen Text mit Absätzen und Überschrift übersichtlich machen.
+competencies: [textverarbeitung]
+scope: |
+  Die Kinder gliedern einen Text in Absätze nach Gedanken, wählen eine passende Überschrift und kennen die Befehle zum
+  Ausschneiden, Kopieren, Einfügen und Rückgängigmachen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Block ohne Pause
+    blocks:
+      - type: text
+        text: |
+          Ben tippt: „Wir backen Bananenbrot für Riesen. Man braucht 100 Bananen. Zuerst zerdrückst du sie. Dann kommt das
+          Mehl dazu. Der Ofen muss so groß wie ein Schulbus sein. Guten Appetit!“
+      - type: single-choice
+        id: gliedern-einstieg
+        text: Was macht Bens Text am schnellsten übersichtlich?
+        options:
+          - text: Eine Überschrift und für jeden Gedanken einen neuen Absatz.
+            correct: true
+            info: "So findet der Leser Zutaten, Schritte und Schluss sofort."
+          - text: Jedes Wort in Fettdruck, damit man alles gut lesen kann.
+            correct: false
+            info: "Wenn alles fett ist, sticht nichts hervor."
+          - text: Eine andere Schriftart für jeden Satz, damit es bunt wird.
+            correct: false
+            info: "Viele Schriftarten lenken ab und ordnen nichts."
+          - text: Alle Sätze größer schreiben, bis die Seite voll ist.
+            correct: false
+            info: "Größere Schrift trennt die Gedanken nicht."
+        explanation: Absätze und eine Überschrift zeigen dem Leser den Aufbau.
+  - type: section
+    id: regel
+    title: Neuer Gedanke, neuer Absatz
+    blocks:
+      - type: text
+        text: |
+          Am Rechner gliederst du mit zwei Mitteln: Die **Überschrift** sagt, worum es geht. Ein **Absatz** hält
+          zusammen, was zu einem Gedanken gehört.
+
+          So teilst du Bens Text: erst die Zutaten, dann die Schritte, am Ende den Gruß.
+      - type: table
+        caption: Befehle, die du in jedem Textprogramm findest
+        header: [Du willst, Befehl]
+        rowHeaders: true
+        rows:
+          - [einen Satz an eine andere Stelle setzen, "Ausschneiden, dann Einfügen"]
+          - [einen Satz ein zweites Mal nutzen, "Kopieren, dann Einfügen"]
+          - [etwas wegnehmen, "Löschen"]
+          - [den letzten Schritt ungeschehen machen, "Rückgängig"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Neuer Gedanke, neuer Absatz. Die Überschrift passt zum ganzen Text.
+
+              Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zusammengehört.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: gliedern-befehl
+        text: Welcher Befehl passt zu jedem Wunsch?
+        pairs:
+          - { left: Der letzte Satz soll an den Anfang., right: "Ausschneiden, dann Einfügen" }
+          - { left: Eine Zeile soll zweimal im Text stehen., right: "Kopieren, dann Einfügen" }
+          - { left: Ein überflüssiger Satz soll weg., right: Löschen }
+          - { left: Du hast versehentlich etwas gelöscht., right: Rückgängig }
+        explanation: Ausschneiden und Einfügen verschiebt Text, Kopieren und Einfügen verdoppelt ihn.
+      - type: vue-component
+        id: gliedern-feld
+        component: Schreibfeld
+        props:
+          blaetter: { data: schreibfeld }
+          auswahl: ausflug,fest,hamster
+          texte:
+            ueberschrift: Überschrift wählen
+            absatz: Absatz vor diesem Satz setzen
+            keinAbsatz: Absatz vor diesem Satz entfernen
+            fett: fett
+            kursiv: kursiv
+            werkzeug: Werkzeug
+            rueckgaengig: Rückgängig
+            zuViel: "Vor „{satz}“ braucht es keinen Absatz: Der Satz gehört noch zum Gedanken davor."
+            zuWenig: "Es fehlt noch ein Absatz. Lies Satz für Satz: Wo beginnt etwas Neues?"
+            stil: "„{wort}“: {hinweis}"
+            unbeantwortet: Setz die Absätze und wähle eine Überschrift. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: { "absaetze": [1, 3, 5], "ueberschrift": 0, "stile": {} } }
+          rejected:
+            - { seed: 1, answer: { "absaetze": [3, 5], "ueberschrift": 0, "stile": {} } }
+      - type: single-choice
+        id: gliedern-ueberschrift
+        text: |
+          Ein Text erzählt vom Sporttag: Wettlauf, Weitwurf, Siegerehrung. Welche Überschrift passt zum ganzen Text?
+        options:
+          - text: Der Wettlauf
+            correct: false
+            info: "Das ist nur ein Teil."
+          - text: Unser Sporttag
+            correct: true
+            info: "Sie umfasst alle drei Teile."
+          - text: Die Schule
+            correct: false
+            info: "Zu weit: Der Text handelt nicht von der Schule insgesamt."
+          - text: Meine Schuhe
+            correct: false
+            info: "Davon handelt der Text nicht."
+        explanation: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
