@@ -86,6 +86,25 @@
       "competencies": [
         "vorgangsbeschreibung"
       ]
+    },
+    {
+      "path": "berichten/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/tempus-praesens-praeteritum"
+    },
+    {
+      "path": "berichten/w-fragen/",
+      "title": "W-Fragen und Reihenfolge",
+      "competencies": [
+        "bericht"
+      ]
+    },
+    {
+      "path": "berichten/sachlich/",
+      "title": "Sachlich im Präteritum",
+      "competencies": [
+        "bericht"
+      ]
     }
   ]
 }
