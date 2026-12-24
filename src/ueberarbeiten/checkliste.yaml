@@ -112,10 +112,13 @@ blocks:
         id: checkliste-wie
         text: Jede Frage der Checkliste hat ihre eigene Probe. Welche Probe gehört zu welcher Frage?
         pairs:
-          - { left: "Ich frage bei jedem Satz, ob mein Leser ihn braucht.", right: "1: Leser und Ziel" }
-          - { left: "Ich lege den Plan daneben und vergleiche Punkt für Punkt.", right: "2: Plan" }
-          - { left: "Ich prüfe, ob die Überschrift zum ganzen Text passt.", right: "3: Überschrift" }
-          - { left: "Ich lese laut und achte, wo ich stocke.", right: "4: verständlich" }
+          - {
+              left: "Ich frage bei jedem Satz: Braucht das die Person, an die ich schreibe?",
+              right: "1: Leser und Ziel",
+            }
+          - { left: "Ich lege meine Stichworte daneben und hake ab, was im Text steht.", right: "2: Plan" }
+          - { left: "Ich schaue, ob die erste Zeile zum ganzen Text passt.", right: "3: Überschrift" }
+          - { left: "Ich lese laut und achte darauf, wo ich stocke.", right: "4: verständlich" }
         explanation: Jede Frage hat ihren eigenen Weg. Arbeite sie nacheinander ab.
       - type: generated
         id: checkliste-frage
@@ -169,20 +172,20 @@ blocks:
               }
       - type: single-choice
         id: checkliste-grenzfall
-        text: "„Gib Mehl in die Schüssel. Gib den Zucker dazu. Rühr den Zucker unter das Mehl.“ Ben findet: „Mehl“ und „Zucker“ stehen doppelt. Was rätst du?"
+        text: "„Leg die Karte neben die Schachtel. Dreh die Schachtel dann um.“ Ben findet: „Schachtel“ steht doppelt, schreib „sie“. Was rätst du?"
         options:
-          - text: "Lass es: Mit „ihn“ oder „es“ wüsste man nicht sicher, was gemeint ist."
+          - text: "Lass es: Bei „Dreh sie dann um“ könnte auch die Karte gemeint sein."
             correct: true
             info: "Wiederholen ist kein Mangel, wenn es Klarheit schafft."
-          - text: "Ersetze jedes zweite „Zucker“ durch „ihn“ und jedes zweite „Mehl“ durch „es“, damit nichts doppelt ist."
+          - text: "Schreib „sie“: Ein Wort darf nie zweimal kurz nacheinander stehen."
             correct: false
-            info: "„Rühr ihn unter es“ versteht kaum jemand."
-          - text: "Streiche den dritten Satz, dann steht nichts mehr doppelt."
+            info: "Dann weiß man nicht, was man umdrehen soll."
+          - text: "Schreib beim zweiten Mal „die Kiste“: Ein anderes Wort ist besser."
+            correct: false
+            info: "Dann denkt der Leser an einen zweiten Gegenstand."
+          - text: "Streiche den zweiten Satz, dann steht nichts mehr doppelt darin."
             correct: false
             info: "Dann fehlt ein Schritt."
-          - text: "Schreib statt „Mehl“ beim zweiten Mal „das weiße Zeug“."
-            correct: false
-            info: "Das ist ungenau und klingt, als wäre es etwas anderes."
         explanation: "Frage 4 heißt: verständlich. Eine Wiederholung stört nur, wenn sie nichts klärt."
   - type: section
     id: schreiben

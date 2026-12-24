@@ -70,6 +70,24 @@ blocks:
           - { left: "vom Dach", right: "Wo?" }
           - { left: "mit einer Leiter", right: "Wie?" }
         explanation: Wie fragt nach der Art, etwas zu tun.
+      - type: single-choice
+        id: w-fehlt
+        text: |
+          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+        options:
+          - text: Wann ist das passiert?
+            correct: true
+            info: "Keine Angabe zur Zeit."
+          - text: Wer hat den Kürbis hingestellt?
+            correct: false
+            info: "Ben steht da."
+          - text: Was geschah mit dem Kürbis?
+            correct: false
+            info: "Er rollte hinunter."
+          - text: Wodurch bewegte er sich?
+            correct: false
+            info: "Ein Ball traf den Kürbis."
+        explanation: Prüf jede W-Frage einzeln.
       - type: vue-component
         id: w-sortieren
         component: Sortieren
@@ -118,23 +136,22 @@ blocks:
           rejected:
             - { seed: 1, answer: "k5,k3,k4,k1,k2" }
       - type: single-choice
-        id: w-fehlt
-        text: |
-          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+        id: w-grenzfall
+        text: "Im Bericht steht: „Ben lief wegen des Gewitters ins Haus.“ Auf welche W-Frage antwortet „wegen des Gewitters“?"
         options:
-          - text: Wann ist das passiert?
+          - text: "Warum?"
             correct: true
-            info: "Keine Angabe zur Zeit."
-          - text: Wer hat den Kürbis hingestellt?
+            info: "Das Gewitter ist der Grund, auch wenn es wie ein Zeitpunkt klingt."
+          - text: "Wann?"
             correct: false
-            info: "Ben steht da."
-          - text: Was geschah mit dem Kürbis?
+            info: "Es sagt nicht, zu welcher Zeit er lief."
+          - text: "Wo?"
             correct: false
-            info: "Er rollte hinunter."
-          - text: Wodurch bewegte er sich?
+            info: "Ein Ort ist das Gewitter nicht."
+          - text: "Wie?"
             correct: false
-            info: "Ein Ball traf den Kürbis."
-        explanation: Prüf jede W-Frage einzeln.
+            info: "Es sagt nicht, auf welche Art er lief."
+        explanation: "„Wegen“ zeigt einen Grund an."
       - type: open-task
         id: w-notizen
         task: |

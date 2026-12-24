@@ -15,21 +15,21 @@ blocks:
           Mias Aushang: „**KOMMT** **ALLE** *am* **Freitag** *um* **15 Uhr** **in** **die** *Aula*!“
       - type: single-choice
         id: formatieren-einstieg
-        text: Warum findet der Leser auf Mias Aushang nichts schnell?
+        text: "Warum findet der Leser auf Mias Aushang nichts schnell?"
         options:
-          - text: Weil so viel hervorgehoben ist, dass nichts mehr auffällt.
+          - text: "Weil so viel hervorgehoben ist, dass nichts mehr auffällt."
             correct: true
             info: "Hervorheben wirkt nur, wenn es selten ist."
-          - text: Weil die Uhrzeit mit Ziffern statt mit Wörtern geschrieben ist.
+          - text: "Weil fett und kursiv gemischt sind. Alles sollte fett sein."
             correct: false
-            info: "Ziffern findet man sogar schneller."
-          - text: Weil auf dem Aushang noch ein Bild von der Aula fehlt.
+            info: "Was überall fett ist, fällt nirgends auf."
+          - text: "Weil Tag, Uhrzeit und Ort hervorgehoben sind statt normal."
             correct: false
-            info: "Ein Bild ändert nichts am überladenen Text."
-          - text: Weil der Satz mit einem Ausrufezeichen endet statt mit einem Punkt.
+            info: "Genau diese Angaben sucht der Leser."
+          - text: "Weil der Aushang nur aus einem Satz besteht statt aus vielen."
             correct: false
-            info: "Das Zeichen stört nicht. Sieh dir die Hervorhebungen an."
-        explanation: Was überall fett ist, fällt nirgends auf.
+            info: "Mehr Text macht das Suchen schwerer."
+        explanation: "Was überall fett ist, fällt nirgends auf."
   - type: section
     id: regel
     title: Weniger ist mehr
@@ -185,7 +185,7 @@ blocks:
         points:
           - { text: "Überschrift und Absätze zeigen, was zusammengehört.", source: /rechner/gliedern/#regel }
           - {
-              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen) (auf Papier in Anführungszeichen).",
+              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen).",
               source: /rechner/formatieren/#regel,
             }
           - { text: "Die Einladung sagt den Nachbarn, was sie tun sollen.", source: /ziel/wer-liest/#regel }

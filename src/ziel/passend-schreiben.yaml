@@ -69,24 +69,6 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
-      - type: single-choice
-        id: passend-kind
-        text: |
-          Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
-        options:
-          - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
-            correct: false
-            info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
-          - text: "„Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“"
-            correct: true
-            info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
-          - text: "„Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“"
-            correct: false
-            info: "Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung."
-          - text: "„Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“"
-            correct: false
-            info: "Er erfährt, wie lange, aber nicht, wie er putzt."
-        explanation: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
       - type: generated
         id: passend-urteil
         given:
@@ -108,6 +90,43 @@ blocks:
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
         hint: "Frag nacheinander: Passt die Anrede? Versteht der Leser alles? Hat er alles, was er braucht?"
+      - type: single-choice
+        id: passend-anrede
+        text: |
+          Du schreibst an die Bäckerin, Frau Otto, ob sie für das Klassenfest Brötchen liefern kann. Welcher Satz ist
+          richtig geschrieben und höflich?
+        options:
+          - text: "„Können sie uns am Freitag dreißig Brötchen liefern?“"
+            correct: false
+            info: "Die Anrede „Sie“ schreibt man groß."
+          - text: "„Kannst du uns am Freitag dreißig Brötchen liefern?“"
+            correct: false
+            info: "Frau Otto ist eine erwachsene Person, die du nicht gut kennst. Du sagst „Sie“."
+          - text: "„Können Sie uns am Freitag dreißig Brötchen liefern?“"
+            correct: true
+            info: "„Sie“ groß, höflich, und sie weiß, was, wann und wie viel."
+          - text: "„Ich möchte, dass Sie uns am Freitag dreißig Brötchen liefern.“"
+            correct: false
+            info: "Das klingt fordernd. Eine Bitte als Frage ist höflicher."
+        explanation: An eine erwachsene Person, die du nicht gut kennst, schreibst du „Sie“, großgeschrieben, und du bittest höflich.
+      - type: single-choice
+        id: passend-kind
+        text: |
+          Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
+        options:
+          - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
+            correct: false
+            info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
+          - text: "„Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“"
+            correct: true
+            info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
+          - text: "„Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“"
+            correct: false
+            info: "Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung."
+          - text: "„Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“"
+            correct: false
+            info: "Er erfährt, wie lange, aber nicht, wie er putzt."
+        explanation: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
       - type: vue-component
         id: passend-streichen
         component: Sortieren
@@ -148,25 +167,6 @@ blocks:
                     "o6": "streichen",
                   },
               }
-      - type: single-choice
-        id: passend-anrede
-        text: |
-          Du schreibst an die Bäckerin, Frau Otto, ob sie für das Klassenfest Brötchen liefern kann. Welcher Satz ist
-          richtig geschrieben und höflich?
-        options:
-          - text: "„Können sie uns am Freitag dreißig Brötchen liefern?“"
-            correct: false
-            info: "Die Anrede „Sie“ schreibt man groß."
-          - text: "„Kannst du uns am Freitag dreißig Brötchen liefern?“"
-            correct: false
-            info: "Frau Otto ist eine erwachsene Person, die du nicht gut kennst. Du sagst „Sie“."
-          - text: "„Können Sie uns am Freitag dreißig Brötchen liefern?“"
-            correct: true
-            info: "„Sie“ groß, höflich, und sie weiß, was, wann und wie viel."
-          - text: "„Ich möchte, dass Sie uns am Freitag dreißig Brötchen liefern.“"
-            correct: false
-            info: "Das klingt fordernd. Eine Bitte als Frage ist höflicher."
-        explanation: An eine erwachsene Person, die du nicht gut kennst, schreibst du „Sie“, großgeschrieben, und du bittest höflich.
   - type: section
     id: schreiben
     title: Du schreibst

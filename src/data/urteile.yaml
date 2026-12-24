@@ -111,12 +111,12 @@
 - {
     leser: der Hausmeister Herr Yilmaz,
     ziel: um Hilfe beim Aufbau bitten,
-    satz: "Los, helfen Sie mal mit den Bänken, ist ja wohl nicht so schwer.",
+    satz: "Los, helfen Sie mal am Freitag um acht in der Aula mit den Bänken, ist ja wohl nicht so schwer.",
     urteil: zu locker,
     w1: passt,
     m1: "Würdest du Herrn Yilmaz so um Hilfe bitten?",
     w2: es fehlt etwas,
-    m2: "Schau zuerst, wie der Satz klingt: nicht wie eine Bitte.",
+    m2: "Tag, Zeit und Ort stehen da. Schau, wie der Satz klingt.",
     w3: zu schwer zu verstehen,
     m3: "Die Wörter sind leicht. Der Ton stimmt nicht.",
   }

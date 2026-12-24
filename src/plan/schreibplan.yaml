@@ -16,21 +16,21 @@ blocks:
           dem Bus los. Die Spur führte zum Bach. Im Bus haben wir gesungen.“
       - type: single-choice
         id: plan-einstieg
-        text: Was hätte Anton vor dem Schreiben helfen können?
+        text: "Was hätte Anton vor dem Schreiben helfen können?"
         options:
-          - text: Ein Plan, in dem die Ideen in der Reihenfolge des Tages stehen.
+          - text: "Ein Plan, in dem die Ideen in der Reihenfolge des Tages stehen."
             correct: true
             info: "Mit dem Plan weiß er, was zuerst kommt und was zusammengehört."
-          - text: Ein größeres Blatt, auf dem alle Sätze nebeneinander stehen.
+          - text: "Wörter wie „zuerst“ und „dann“ am Anfang von jedem Satz."
             correct: false
-            info: "Mehr Platz ändert nichts an der Reihenfolge."
-          - text: Ein neues Wort für „Spur“, damit es nicht zweimal vorkommt.
+            info: "Die Sätze stünden trotzdem in der falschen Reihenfolge."
+          - text: "Eine Mindmap, in der alle seine Ideen zum Ausflug gesammelt sind."
             correct: false
-            info: "Das verbessert ein Wort. Der Text springt trotzdem."
-          - text: Ein längerer erster Satz, der alles auf einmal erzählt.
+            info: "Sie sammelt, legt aber keine Reihenfolge fest."
+          - text: "Mehr Absätze, sodass jeder Satz für sich allein steht."
             correct: false
-            info: "Ein langer Satz ordnet nichts. Der Leser verliert erst recht den Faden."
-        explanation: Ein Plan hält die Reihenfolge fest, bevor du Sätze schreibst.
+            info: "Absätze ordnen nichts um."
+        explanation: "Ein Plan hält die Reihenfolge fest, bevor du Sätze schreibst."
   - type: section
     id: regel
     title: Anfang, Mitte, Schluss
@@ -167,21 +167,21 @@ blocks:
             - { seed: 1, answer: { "st-k7": 1, "st-k4": 2, "st-k8": 3, "st-k1": 1, "st-k6": 3 } }
       - type: single-choice
         id: plan-grenzfall
-        text: "Unter „Schluss“ steht in deinem Plan „Picknick“. Gepicknickt habt ihr aber mittags, mitten auf der Wanderung. Was tust du?"
+        text: "Du stellst in der Schülerzeitung euren neuen Klassenraum vor: Leseecke, Pflanzenregal, Tafelwand. Nichts davon geschah nacheinander. Wie ordnest du die Mitte deines Plans?"
         options:
-          - text: "Ich schiebe „Picknick“ in die Mitte, an seine Stelle im Tag."
+          - text: "Nach dem Raum: einmal hindurch, von der Tür bis zum Fenster."
             correct: true
-            info: "Der Plan folgt dem Tag, und das Picknick gehört zur Mitte."
-          - text: "Ich lasse es am Schluss, weil Essen ein gutes Ende ist."
+            info: "Ohne Zeitfolge hilft eine andere Ordnung, die der Leser nachgehen kann."
+          - text: "In der Reihenfolge, in der mir die Dinge gerade eingefallen sind."
             correct: false
-            info: "Dann stimmt die Reihenfolge des Tages nicht mehr."
-          - text: "Ich streiche es, weil Essen nicht zum Wandern gehört."
+            info: "Das ist deine Reihenfolge, nicht die des Lesers."
+          - text: "Gar nicht: Ohne Zeitfolge braucht die Mitte keine Ordnung."
             correct: false
-            info: "Es gehört zum Tag. Nur die Stelle ist falsch."
-          - text: "Ich schreibe es an den Anfang, damit man es nicht vergisst."
+            info: "Dann springt der Text."
+          - text: "Das Schönste an den Anfang und den ganzen Rest an den Schluss."
             correct: false
-            info: "Am Anfang steht, wer, wann und wohin."
-        explanation: "Prüf den Plan vor dem Schreiben: Stimmt jede Stelle?"
+            info: "Am Anfang steht, worum es geht, und die Mitte wäre leer."
+        explanation: "Ein Plan ordnet auch Dinge, die nicht nacheinander geschehen."
   - type: section
     id: schreiben
     title: Du planst

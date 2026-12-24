@@ -46,7 +46,7 @@
   }
 - {
     leser: die Eltern,
-    satz: "Die Kuchentheke (Titel über der Einladung zum ganzen Sommerfest)",
+    satz: "Ganz oben steht groß „Die Kuchentheke“, darunter lädt der Text zum ganzen Sommerfest ein.",
     frage: "Überschrift",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
@@ -57,7 +57,7 @@
   }
 - {
     leser: die Klasse,
-    satz: "Der Staffelstab (Titel über dem Bericht vom ganzen Sporttag)",
+    satz: "Ganz oben steht groß „Der Staffelstab“, darunter berichtet der Text vom ganzen Sporttag.",
     frage: "Überschrift",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",

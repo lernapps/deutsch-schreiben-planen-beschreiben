@@ -30,7 +30,7 @@ blocks:
             info: "Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden."
           - text: "„Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Er frisst Körner, schläft am Tag und rennt nachts in seinem Rad.“"
             correct: false
-            info: "Die Eltern erfahren viel über Krümel, aber nicht, was sie tun sollen."
+            info: "Und was sollen die Eltern tun?"
         explanation: |
           Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du
           vorher weißt, wer liest und was danach passieren soll.
@@ -163,20 +163,20 @@ blocks:
               }
       - type: single-choice
         id: wer-liest-fehler
-        text: "Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“. Was muss Herr Yilmaz noch wissen?"
+        text: "Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“. Was muss Herr Yilmaz unbedingt noch wissen, damit er die Bitte erfüllen kann?"
         options:
           - text: "Welches Tor Tim meint und bis wann es offen sein soll."
             correct: true
             info: "Ohne beides kann er die Bitte nicht erfüllen."
-          - text: "Warum Tim ihn so höflich mit „Sie“ anschreibt."
+          - text: "In welche Klasse Tim geht und wer seine Lehrerin ist."
             correct: false
-            info: "Das Siezen passt schon. Was braucht er, um zu handeln?"
-          - text: "Dass Tim den Zettel ganz allein geschrieben hat."
+            info: "Damit kann er nicht aufschließen."
+          - text: "Dass Tim sich schon jetzt herzlich für die Mühe bedankt."
             correct: false
-            info: "Das hilft ihm beim Aufschließen nicht."
-          - text: "Wie Tim selbst gern von Herrn Yilmaz angesprochen werden möchte."
+            info: "Höflich, aber welches Tor?"
+          - text: "Dass Tim die Bitte selbst geschrieben und unterschrieben hat."
             correct: false
-            info: "Es geht darum, was Herr Yilmaz tun soll."
+            info: "Der Name steht da. Es fehlt, was er tun soll."
         explanation: "Frag: Kann der Leser mit diesem Text handeln?"
       - type: single-choice
         id: wer-liest-planen

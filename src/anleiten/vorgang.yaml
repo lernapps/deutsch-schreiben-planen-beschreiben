@@ -20,15 +20,15 @@ blocks:
           - text: Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen.
             correct: true
             info: "Ohne Zutaten und alle Schritte muss das Kind raten."
-          - text: Ein schöner Schlusssatz darüber, wie lecker der Salat am Ende wird.
+          - text: Nur die Zutaten am Anfang, denn die drei Schritte reichen schon aus.
             correct: false
-            info: "Das hilft beim Nachmachen nicht."
-          - text: Eine lange Erklärung, warum Obstsalat für Kinder und Erwachsene gesund ist.
+            info: "Schneiden und Einfüllen fehlen."
+          - text: Wörter wie „zuerst“ und „dann“, mit denen das Rezept vollständig wird.
             correct: false
-            info: "Das gehört nicht zur Anleitung."
-          - text: Ein Bild der Küche, in der Lea den Salat gemacht hat.
+            info: "Sie zeigen die Reihenfolge, füllen aber keine Lücke."
+          - text: Überall „man“ statt „du“, damit jeder einzelne Schritt ganz richtig geschrieben ist.
             correct: false
-            info: "Das Bild zeigt nicht, was man tun muss."
+            info: "„Du“ ist erlaubt, wenn es überall steht."
         explanation: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
   - type: section
     id: regel
@@ -135,6 +135,23 @@ blocks:
             - { seed: 1, answer: ["hu1", "hu2", "hu4", "hu3", "hu5"] }
           rejected:
             - { seed: 1, answer: ["hu5", "hu2", "hu4", "hu3", "hu1"] }
+      - type: single-choice
+        id: vorgang-luecke
+        text: "„Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?"
+        options:
+          - text: "Gieß das kochende Wasser vorsichtig in die Tasse."
+            correct: true
+            info: "Sonst bleibt der Beutel trocken."
+          - text: "Rühr zwei Löffel Zucker in den fertigen Tee."
+            correct: false
+            info: "Das kann man tun, muss man aber nicht."
+          - text: "Trockne die Tasse vorher mit einem Tuch ab."
+            correct: false
+            info: "Ohne diesen Schritt gibt es trotzdem Tee."
+          - text: "Häng den Teebeutel noch ein zweites Mal hinein."
+            correct: false
+            info: "Er hängt schon in der Tasse. Was fehlt dort?"
+        explanation: "Geh die Schritte in Gedanken nach: Wo klappt es nicht?"
       - type: generated
         id: vorgang-form
         given:
@@ -187,22 +204,22 @@ blocks:
                   },
               }
       - type: single-choice
-        id: vorgang-luecke
-        text: "„Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?"
+        id: vorgang-grenzfall
+        text: "„Schäle die Banane. Dann schneidest du sie in Stücke. Man gibt sie in die Schüssel.“ Welcher Satz fällt aus der Form?"
         options:
-          - text: "Gieß das kochende Wasser vorsichtig in die Tasse."
+          - text: "Der dritte: Er wechselt von „du“ zu „man“."
             correct: true
-            info: "Sonst bleibt der Beutel trocken."
-          - text: "Rühr zwei Löffel Zucker in den fertigen Tee."
+            info: "„Schäle“ und „schneidest du“ sprechen dich an, „man gibt“ nicht."
+          - text: "Der erste: Dort steht am Anfang gar kein „du“."
             correct: false
-            info: "Das kann man tun, muss man aber nicht."
-          - text: "Trockne die Tasse vorher mit einem Tuch ab."
+            info: "„Schäle“ spricht dich an, das ist die du-Form."
+          - text: "Der zweite: Er beginnt mit „Dann“."
             correct: false
-            info: "Ohne diesen Schritt gibt es trotzdem Tee."
-          - text: "Häng den Teebeutel noch ein zweites Mal hinein."
+            info: "„Dann“ zeigt nur die Reihenfolge."
+          - text: "Keiner: Alle sagen, was zu tun ist."
             correct: false
-            info: "Er hängt schon in der Tasse. Was fehlt dort?"
-        explanation: "Geh die Schritte in Gedanken nach: Wo klappt es nicht?"
+            info: "Vergleiche, wer in jedem Satz handelt."
+        explanation: "Bleib bei einer Form, auch wenn sie verschieden aussehen kann."
   - type: section
     id: schreiben
     title: Du leitest an

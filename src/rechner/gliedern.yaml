@@ -73,22 +73,21 @@ blocks:
         explanation: Ausschneiden und Einfügen verschiebt Text, Kopieren und Einfügen verdoppelt ihn.
       - type: single-choice
         id: gliedern-ueberschrift
-        text: |
-          Ein Text erzählt vom Sporttag: Wettlauf, Weitwurf, Siegerehrung. Welche Überschrift passt zum ganzen Text?
+        text: "Ein Text erzählt, wie die Klasse am Vormittag um die Wette lief, Bälle weit warf und am Ende Urkunden bekam. Welche Überschrift passt zum ganzen Text?"
         options:
-          - text: Der Wettlauf
+          - text: "Unser Sporttag"
+            correct: true
+            info: "Sie umfasst Laufen, Werfen und Urkunden."
+          - text: "Der Wettlauf"
             correct: false
             info: "Das ist nur ein Teil."
-          - text: Unser Sporttag
-            correct: true
-            info: "Sie umfasst alle drei Teile."
-          - text: Wettlauf und Weitwurf
+          - text: "Ein Vormittag"
             correct: false
-            info: "Die Siegerehrung fehlt."
-          - text: Die Siegerehrung
+            info: "Sagt nicht, worum es geht."
+          - text: "Urkunden für alle"
             correct: false
-            info: "Das ist nur der letzte Teil."
-        explanation: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
+            info: "Das ist nur der Schluss."
+        explanation: "Die Überschrift passt zum ganzen Text, nicht zu einem Absatz."
       - type: vue-component
         id: gliedern-feld
         component: Schreibfeld

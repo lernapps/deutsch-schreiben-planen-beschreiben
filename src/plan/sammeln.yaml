@@ -155,9 +155,9 @@ blocks:
           - text: "Nachschlagewerke darf man nicht mit nach Hause nehmen."
             correct: false
             info: "Das muss man beim Ausleihen wissen."
-          - text: "Wer ein Buch verliert, sagt es am Ausleihtisch."
+          - text: "Ein Buch darf man zwei Wochen lang behalten."
             correct: false
-            info: "Das kann beim Ausleihen wichtig werden."
+            info: "Das gehört zum Ausleihen: Man muss wissen, wann man es zurückbringt."
           - text: "Zum Ausleihen nennt man seinen Namen und die Klasse."
             correct: false
             info: "Ohne das kann man nichts ausleihen."
