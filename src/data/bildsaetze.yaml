@@ -1,0 +1,242 @@
+# Sätze zu den Merkmalen der Zeichnung (Komponente Bildsaetze). Für diese App geschrieben (CC BY 4.0). `genau` stimmt
+# mit dem Bild überein; der genaue Satz eines anderen Werts stimmt dann nicht.
+- {
+    art: tasche,
+    merkmal: farbe,
+    wert: rot,
+    genau: "Die Tasche ist rot.",
+    vage: "Die Tasche hat eine auffällige Farbe.",
+    wertet: "Die Tasche hat eine wunderschöne Farbe.",
+  }
+- {
+    art: tasche,
+    merkmal: farbe,
+    wert: blau,
+    genau: "Die Tasche ist blau.",
+    vage: "Die Tasche hat eine auffällige Farbe.",
+    wertet: "Die Tasche hat eine wunderschöne Farbe.",
+  }
+- {
+    art: tasche,
+    merkmal: farbe,
+    wert: gruen,
+    genau: "Die Tasche ist grün.",
+    vage: "Die Tasche hat eine auffällige Farbe.",
+    wertet: "Die Tasche hat eine wunderschöne Farbe.",
+  }
+- {
+    art: tasche,
+    merkmal: farbe,
+    wert: gelb,
+    genau: "Die Tasche ist gelb.",
+    vage: "Die Tasche hat eine auffällige Farbe.",
+    wertet: "Die Tasche hat eine wunderschöne Farbe.",
+  }
+- {
+    art: tasche,
+    merkmal: taschen,
+    wert: eins,
+    genau: "Vorn sitzt eine Außentasche.",
+    vage: "Vorn ist irgendetwas aufgenäht.",
+    wertet: "Vorn sind richtig praktische Fächer.",
+  }
+- {
+    art: tasche,
+    merkmal: taschen,
+    wert: zwei,
+    genau: "Vorn sitzen zwei Außentaschen.",
+    vage: "Vorn ist irgendetwas aufgenäht.",
+    wertet: "Vorn sind richtig praktische Fächer.",
+  }
+- {
+    art: tasche,
+    merkmal: taschen,
+    wert: drei,
+    genau: "Vorn sitzen drei Außentaschen.",
+    vage: "Vorn ist irgendetwas aufgenäht.",
+    wertet: "Vorn sind richtig praktische Fächer.",
+  }
+- {
+    art: tasche,
+    merkmal: anhaenger,
+    wert: stern,
+    genau: "Rechts hängt ein Stern als Anhänger.",
+    vage: "An der Seite baumelt so ein Ding.",
+    wertet: "Rechts hängt ein total süßer Anhänger.",
+  }
+- {
+    art: tasche,
+    merkmal: anhaenger,
+    wert: ball,
+    genau: "Rechts hängt ein Ball als Anhänger.",
+    vage: "An der Seite baumelt so ein Ding.",
+    wertet: "Rechts hängt ein total süßer Anhänger.",
+  }
+- {
+    art: tasche,
+    merkmal: anhaenger,
+    wert: herz,
+    genau: "Rechts hängt ein Herz als Anhänger.",
+    vage: "An der Seite baumelt so ein Ding.",
+    wertet: "Rechts hängt ein total süßer Anhänger.",
+  }
+- {
+    art: person,
+    merkmal: haare,
+    wert: braun,
+    genau: "Das Kind hat braune Haare.",
+    vage: "Das Kind hat so eine Haarfarbe.",
+    wertet: "Das Kind hat tolle Haare.",
+  }
+- {
+    art: person,
+    merkmal: haare,
+    wert: schwarz,
+    genau: "Das Kind hat schwarze Haare.",
+    vage: "Das Kind hat so eine Haarfarbe.",
+    wertet: "Das Kind hat tolle Haare.",
+  }
+- {
+    art: person,
+    merkmal: haare,
+    wert: blond,
+    genau: "Das Kind hat blonde Haare.",
+    vage: "Das Kind hat so eine Haarfarbe.",
+    wertet: "Das Kind hat tolle Haare.",
+  }
+- {
+    art: person,
+    merkmal: haare,
+    wert: rot,
+    genau: "Das Kind hat rote Haare.",
+    vage: "Das Kind hat so eine Haarfarbe.",
+    wertet: "Das Kind hat tolle Haare.",
+  }
+- {
+    art: person,
+    merkmal: jacke,
+    wert: rot,
+    genau: "Es trägt eine rote Jacke.",
+    vage: "Es trägt irgendein Oberteil.",
+    wertet: "Es trägt eine schicke Jacke.",
+  }
+- {
+    art: person,
+    merkmal: jacke,
+    wert: blau,
+    genau: "Es trägt eine blaue Jacke.",
+    vage: "Es trägt irgendein Oberteil.",
+    wertet: "Es trägt eine schicke Jacke.",
+  }
+- {
+    art: person,
+    merkmal: jacke,
+    wert: gruen,
+    genau: "Es trägt eine grüne Jacke.",
+    vage: "Es trägt irgendein Oberteil.",
+    wertet: "Es trägt eine schicke Jacke.",
+  }
+- {
+    art: person,
+    merkmal: jacke,
+    wert: gelb,
+    genau: "Es trägt eine gelbe Jacke.",
+    vage: "Es trägt irgendein Oberteil.",
+    wertet: "Es trägt eine schicke Jacke.",
+  }
+- {
+    art: person,
+    merkmal: hose,
+    wert: schwarz,
+    genau: "Seine Hose ist schwarz.",
+    vage: "Seine Hose hat eine bestimmte Farbe.",
+    wertet: "Seine Hose ist wirklich cool.",
+  }
+- {
+    art: person,
+    merkmal: hose,
+    wert: braun,
+    genau: "Seine Hose ist braun.",
+    vage: "Seine Hose hat eine bestimmte Farbe.",
+    wertet: "Seine Hose ist wirklich cool.",
+  }
+- {
+    art: person,
+    merkmal: hose,
+    wert: blau,
+    genau: "Seine Hose ist blau.",
+    vage: "Seine Hose hat eine bestimmte Farbe.",
+    wertet: "Seine Hose ist wirklich cool.",
+  }
+- {
+    art: person,
+    merkmal: hose,
+    wert: grau,
+    genau: "Seine Hose ist grau.",
+    vage: "Seine Hose hat eine bestimmte Farbe.",
+    wertet: "Seine Hose ist wirklich cool.",
+  }
+- {
+    art: person,
+    merkmal: brille,
+    wert: mit,
+    genau: "Das Kind trägt eine Brille.",
+    vage: "Im Gesicht ist etwas.",
+    wertet: "Die Brille sieht klasse aus.",
+  }
+- {
+    art: person,
+    merkmal: brille,
+    wert: ohne,
+    genau: "Das Kind trägt keine Brille.",
+    vage: "Im Gesicht fehlt vielleicht etwas.",
+    wertet: "Ohne Brille sieht es viel netter aus.",
+  }
+- {
+    art: person,
+    merkmal: kopf,
+    wert: muetze,
+    genau: "Auf dem Kopf sitzt eine graue Mütze.",
+    vage: "Auf dem Kopf ist etwas.",
+    wertet: "Die Mütze ist richtig niedlich.",
+  }
+- {
+    art: person,
+    merkmal: kopf,
+    wert: hut,
+    genau: "Auf dem Kopf sitzt ein brauner Hut.",
+    vage: "Auf dem Kopf ist etwas.",
+    wertet: "Der Hut ist total albern.",
+  }
+- {
+    art: person,
+    merkmal: kopf,
+    wert: nichts,
+    genau: "Der Kopf ist unbedeckt.",
+    vage: "Der Kopf sieht irgendwie anders aus.",
+    wertet: "Ohne Hut sieht es schöner aus.",
+  }
+- {
+    art: person,
+    merkmal: hand,
+    wert: schirm,
+    genau: "In der Hand hält es einen blauen Regenschirm.",
+    vage: "Es hat irgendwas dabei.",
+    wertet: "Es hat das beste Zubehör.",
+  }
+- {
+    art: person,
+    merkmal: hand,
+    wert: buch,
+    genau: "In der Hand hält es ein grünes Buch.",
+    vage: "Es hat irgendwas dabei.",
+    wertet: "Es hat das beste Zubehör.",
+  }
+- {
+    art: person,
+    merkmal: hand,
+    wert: ball,
+    genau: "Neben der Hand liegt ein orangefarbener Ball.",
+    vage: "Es hat irgendwas dabei.",
+    wertet: "Es hat das beste Zubehör.",
+  }

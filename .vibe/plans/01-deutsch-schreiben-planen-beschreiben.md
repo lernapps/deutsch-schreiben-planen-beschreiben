@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-schreiben-planen-beschreiben, first version
@@ -198,7 +198,7 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 - [x] Kapitel 1 und 2: ziel/passend-schreiben, plan/sammeln, plan/schreibplan; Komponente Ordnen; Kopie Schreibfahrplan.
 - [x] Kapitel 3: rechner/gliedern, rechner/formatieren mit Schreibfeld.
 - [x] Kapitel 4: Kopie Checkliste mit Mustertext und Mängelkatalog; ueberarbeiten/checkliste, ueberarbeiten/von-anderen.
-- [ ] Kapitel 5: Zeichnung und Bildsaetze; beschreiben/gegenstand, beschreiben/person.
+- [x] Kapitel 5: Zeichnung und Bildsaetze; beschreiben/gegenstand, beschreiben/person.
 - [ ] Kapitel 6: Wegkarte; anleiten/weg, anleiten/vorgang.
 - [ ] Kapitel 7: Kopie Zeitstrahl mit Modus bericht; berichten/das-brauchst-du, berichten/w-fragen, berichten/sachlich.
 - [ ] Zwei Prüfer (Kind, fachlich), dann Korrekturen, dann Fable-Prüfer nach Nachtrag 4, Korrekturen, die zwei Prüfer über geänderte Seiten.

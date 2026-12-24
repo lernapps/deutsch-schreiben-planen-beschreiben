@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Personen beschreiben
+description: Eine Person nach dem, was man sieht, sachlich und geordnet beschreiben.
+competencies: [personenbeschreibung]
+scope: |
+  Die Kinder beschreiben eine gezeichnete Person nach sichtbaren Merkmalen, sachlich und geordnet (Gesamteindruck,
+  Kopf, Kleidung, Gegenstände), ohne zu werten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer ist gemeint?
+    blocks:
+      - type: text
+        text: Auf dem Schulfest wird eine Person gesucht, die ihren Schlüssel verloren hat.
+      - type: single-choice
+        id: person-einstieg
+        text: Welche Beschreibung hilft, die Person zu finden?
+        options:
+          - text: "„Ein Kind mit kurzen braunen Haaren, roter Jacke und grauer Hose, mit einem Buch in der Hand.“"
+            correct: true
+            info: "Haare, Jacke, Hose und Buch kann man sehen."
+          - text: "„Ein wirklich sympathisches Kind, das immer nett grüßt und allen hilft, wenn es nötig ist.“"
+            correct: false
+            info: "Das kann man beim Suchen nicht sehen."
+          - text: "„Ein Kind, das gerne Bücher liest, Fußball spielt und am liebsten Pizza mit viel Käse isst.“"
+            correct: false
+            info: "Vorlieben sieht man nicht."
+          - text: "„Ein Kind, das so ungefähr aussieht wie viele andere in der Klasse, eben ganz normal.“"
+            correct: false
+            info: "Damit kann man niemanden erkennen."
+        explanation: Man beschreibt, was man sehen kann.
+  - type: section
+    id: regel
+    title: Geordnet und ohne Urteil
+    blocks:
+      - type: text
+        text: |
+          Beschreibe Personen in einer festen Reihenfolge: erst den **Gesamteindruck** (etwa: ein Kind mit roter
+          Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände**. Schreib
+          im Präsens, ohne Meinung und ohne Vermutung über den Charakter.
+      - type: table
+        caption: Meinung oder Beobachtung?
+        header: [Meinung, Beobachtung]
+        rows:
+          - ["„coole Jacke“", "„gelbe Jacke“"]
+          - ["„sieht nett aus“", "„lächelt“"]
+          - ["„hübsche Haare“", "„braune, kurze Haare“"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Schreib nur, was man sehen kann. Geh vom Kopf zu den Füßen.
+
+              Typischer Fehler: Du schreibst, was du über die Person denkst.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: person-bild
+        component: Bildsaetze
+        props:
+          saetze: { data: bildsaetze }
+          motiv: person
+          namen: { data: bildnamen }
+          texte:
+            frage: Schau dir die Zeichnung an. Wie ist jeder Satz?
+            genau: genau
+            vage: ungenau
+            wertet: wertend
+            falsch: stimmt nicht
+            meldungGenau: "„{satz}“ ist kein genauer Satz. Sagt er etwas, das du am Bild prüfen kannst, und stimmt es?"
+            meldungVage: "„{satz}“ ist nicht ungenau. Steht darin ein klares Merkmal oder eine Meinung?"
+            meldungWertet: "„{satz}“ sagt keine Meinung. Prüf, ob er zum Bild passt und genau ist."
+            meldungFalsch: "„{satz}“: Das hältst du für falsch. Schau noch einmal hin: Nennt er ein Merkmal, eine Meinung oder nichts Genaues?"
+            unbeantwortet: Gib jedem Satz eine Art. Dann kannst du prüfen.
+            bildVon: "Zeichnung mit:"
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "kopf": "genau", "haare": "genau", "hose": "wertet", "jacke": "falsch", "hand": "genau" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "kopf": "vage", "haare": "genau", "hose": "wertet", "jacke": "falsch", "hand": "genau" },
+              }
+      - type: vue-component
+        id: person-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: person-fest,person-hof
+          texte:
+            frage: Bring die Sätze in die feste Reihenfolge der Personenbeschreibung.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["h1", "h2", "h3", "h4"] }
+          rejected:
+            - { seed: 1, answer: ["h4", "h3", "h2", "h1"] }
+      - type: single-choice
+        id: person-sachlich
+        text: Welcher Satz ist eine Beobachtung?
+        options:
+          - text: "„Der Mann trägt einen braunen Hut.“"
+            correct: true
+            info: "Das kann jeder sehen."
+          - text: "„Der Mann ist sicher sehr vergesslich.“"
+            correct: false
+            info: "Das ist eine Vermutung über den Charakter."
+          - text: "„Der Mann trägt einen albernen Hut.“"
+            correct: false
+            info: "„Albern“ ist eine Meinung."
+          - text: "„Der Mann ist der netteste weit und breit.“"
+            correct: false
+            info: "Das ist ein Urteil, keine Beobachtung."
+        explanation: Eine Beobachtung kann jeder selbst prüfen.
+  - type: section
+    id: schreiben
+    title: Du beschreibst
+    blocks:
+      - type: vue-component
+        id: person-zeichnung
+        component: Zeichnung
+        props:
+          art: person
+          merkmale:
+            - { merkmal: haare, wert: schwarz }
+            - { merkmal: jacke, wert: gelb }
+            - { merkmal: hose, wert: blau }
+            - { merkmal: brille, wert: mit }
+            - { merkmal: kopf, wert: muetze }
+            - { merkmal: hand, wert: schirm }
+          beschreibung: "Zeichnung eines Kindes: schwarze Haare, Brille, graue Mütze, gelbe Jacke, blaue Hose, blauer Regenschirm."
+        nojs: |
+          Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, blauer Hose und blauem Regenschirm.
+      - type: open-task
+        id: person-eigener
+        task: |
+          Beschreibe das Kind auf der Zeichnung in vier bis sechs Sätzen, damit man es auf dem Schulfest findet.
+        answer: [text, photo]
+        points:
+          - {
+              text: "Gesamteindruck, Kopf, Kleidung, Gegenstände in dieser Reihenfolge.",
+              source: /beschreiben/person/#regel,
+            }
+          - { text: "Nur Beobachtungen, keine Meinung.", source: /beschreiben/person/#regel }
+          - { text: "Alles im Präsens.", source: /beschreiben/gegenstand/#regel }
+        solution: |
+          Gesucht wird ein Kind mit gelber Jacke. Es hat schwarze Haare, trägt eine Brille und eine graue Mütze. Zur
+          gelben Jacke trägt es eine blaue Hose. In der Hand hält es einen blauen Regenschirm.

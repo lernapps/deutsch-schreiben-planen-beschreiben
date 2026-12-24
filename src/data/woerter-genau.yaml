@@ -1,0 +1,89 @@
+# Ein ungenaues Wort durch ein treffendes ersetzen (generated gegenstand-wort). Für diese App geschrieben (CC BY 4.0).
+- {
+    satz: "Die Brotdose ist so komisch geformt (sie hat vier gerade Kanten).",
+    schwach: komisch geformt,
+    richtig: eckig,
+    w1: gestreift,
+    m1: "Streifen sind ein Muster, keine Form.",
+    w2: aus Metall,
+    m2: "Das ist ein Material, keine Form.",
+    w3: schwarz,
+    m3: "Das ist eine Farbe, keine Form.",
+  }
+- {
+    satz: "Die Kiste hat eine merkwürdige Form (sie hat lauter gerade Seiten).",
+    schwach: merkwürdige Form,
+    richtig: eckig,
+    w1: gestreift,
+    m1: "Streifen sind ein Muster.",
+    w2: aus Metall,
+    m2: "Das ist ein Material.",
+    w3: schwarz,
+    m3: "Das ist eine Farbe.",
+  }
+- {
+    satz: "Der Schal sieht irgendwie bunt aus (rot und weiß wechseln in Streifen).",
+    schwach: irgendwie bunt,
+    richtig: gestreift,
+    w1: eckig,
+    m1: "Das ist eine Form, kein Muster.",
+    w2: aus Metall,
+    m2: "Ein Schal ist nicht aus Metall.",
+    w3: schwarz,
+    m3: "Er ist rot und weiß, nicht schwarz.",
+  }
+- {
+    satz: "Das Hemd hat ein nettes Muster (lauter Linien nebeneinander).",
+    schwach: nettes Muster,
+    richtig: gestreift,
+    w1: eckig,
+    m1: "Das ist eine Form.",
+    w2: aus Metall,
+    m2: "Das ist ein Material.",
+    w3: schwarz,
+    m3: "Über die Farbe steht nichts da.",
+  }
+- {
+    satz: "Der Becher ist aus so einem Zeug (es glänzt und klirrt, wenn er fällt).",
+    schwach: so einem Zeug,
+    richtig: aus Metall,
+    w1: eckig,
+    m1: "Das ist eine Form.",
+    w2: gestreift,
+    m2: "Das ist ein Muster.",
+    w3: schwarz,
+    m3: "Es geht um das Material.",
+  }
+- {
+    satz: "Die Schere ist aus etwas Hartem (sie glänzt silbern und ist kühl).",
+    schwach: etwas Hartem,
+    richtig: aus Metall,
+    w1: eckig,
+    m1: "Das ist eine Form.",
+    w2: gestreift,
+    m2: "Das ist ein Muster.",
+    w3: schwarz,
+    m3: "Sie glänzt silbern.",
+  }
+- {
+    satz: "Der Stift hat eine düstere Farbe (so dunkel wie die Nacht).",
+    schwach: eine düstere Farbe,
+    richtig: schwarz,
+    w1: eckig,
+    m1: "Das ist eine Form.",
+    w2: gestreift,
+    m2: "Das ist ein Muster.",
+    w3: aus Metall,
+    m3: "Gefragt ist die Farbe.",
+  }
+- {
+    satz: "Die Mappe ist irgendwie dunkel (die dunkelste Farbe, die es gibt).",
+    schwach: irgendwie dunkel,
+    richtig: schwarz,
+    w1: eckig,
+    m1: "Das ist eine Form.",
+    w2: gestreift,
+    m2: "Das ist ein Muster.",
+    w3: aus Metall,
+    m3: "Gefragt ist die Farbe.",
+  }

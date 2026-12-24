@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gegenstände beschreiben
+description: Einen Gegenstand so genau beschreiben, dass man ihn wiedererkennt.
+competencies: [gegenstand-beschreiben]
+scope: |
+  Die Kinder beschreiben Gegenstände sachlich und im Präsens, vom Ganzen zu den Einzelheiten, mit treffenden
+  Adjektiven, sodass man den Gegenstand wiedererkennt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Im Fundbüro
+    blocks:
+      - type: text
+        text: Im Fundbüro liegen viele Taschen. Jonas vermisst seine.
+      - type: single-choice
+        id: gegenstand-einstieg
+        text: Mit welcher Meldung findet das Fundbüro Jonas’ Tasche am ehesten?
+        options:
+          - text: "„Meine Tasche ist blau, hat vorn zwei Taschen und rechts einen Stern als Anhänger.“"
+            correct: true
+            info: "Farbe, Anzahl und Anhänger unterscheiden sie von anderen."
+          - text: "„Meine Tasche ist sehr schön und praktisch, ich hänge an ihr und hätte sie gern wieder.“"
+            correct: false
+            info: "„Schön“ und „praktisch“ sagt jeder über seine Tasche. Das Fundbüro erkennt daran nichts."
+          - text: "„Meine Tasche liegt wahrscheinlich irgendwo in der Schule, vielleicht bei den Sachen.“"
+            correct: false
+            info: "Das sagt nichts darüber, wie sie aussieht."
+          - text: "„Meine Tasche habe ich am Montag bekommen, sie ist ein Geschenk von meiner Tante.“"
+            correct: false
+            info: "Das erzählt etwas, hilft beim Wiedererkennen aber nicht."
+        explanation: Eine Beschreibung nennt Merkmale, die man sehen kann.
+  - type: section
+    id: regel
+    title: Sachlich, genau, vom Ganzen zum Einzelnen
+    blocks:
+      - type: text
+        text: |
+          Du beschreibst **sachlich** (keine Meinung), **genau** (mit treffenden Adjektiven und Zahlen) und im
+          **Präsens** (Gegenwart). Du beginnst beim **Ganzen** und gehst zu den **Einzelheiten**.
+      - type: table
+        caption: Wertend, ungenau, genau
+        header: [So nicht, So besser]
+        rows:
+          - ["„eine tolle Farbe“", "„blau“"]
+          - ["„so ein Ding an der Seite“", "„ein Stern als Anhänger“"]
+          - ["„ein paar Fächer“", "„zwei Außentaschen“"]
+      - type: example
+        title: Vom Ganzen zum Einzelnen
+        blocks:
+          - type: text
+            text: |
+              „Die Tasche ist ein blauer Rucksack. Vorn hat sie zwei Außentaschen. Rechts hängt ein Stern.“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Erst das Ganze, dann die Teile. Schreib, was man sehen kann.
+
+              Typischer Fehler: „schön“ beschreibt nichts.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: generated
+        id: gegenstand-wort
+        given:
+          a: { pick: 1, from: { data: woerter-genau } }
+        task:
+          text: |
+            „{{a.satz}}“
+
+            Welches Wort ersetzt **{{a.schwach}}** so, dass man den Gegenstand erkennt?
+        answer:
+          value: a.richtig
+          compare: { choice: [eckig, gestreift, aus Metall, schwarz] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Lies den Hinweis in der Klammer."
+      - type: vue-component
+        id: gegenstand-bild
+        component: Bildsaetze
+        props:
+          saetze: { data: bildsaetze }
+          motiv: tasche
+          namen: { data: bildnamen }
+          texte:
+            frage: Schau dir die Zeichnung an. Wie ist jeder Satz?
+            genau: genau
+            vage: ungenau
+            wertet: wertend
+            falsch: stimmt nicht
+            meldungGenau: "„{satz}“ ist kein genauer Satz. Sagt er etwas, das du am Bild prüfen kannst, und stimmt es?"
+            meldungVage: "„{satz}“ ist nicht ungenau. Steht darin ein klares Merkmal oder eine Meinung?"
+            meldungWertet: "„{satz}“ sagt keine Meinung. Prüf, ob er zum Bild passt und genau ist."
+            meldungFalsch: "„{satz}“: Das hältst du für falsch. Schau noch einmal hin: Nennt er ein Merkmal, eine Meinung oder nichts Genaues?"
+            unbeantwortet: Gib jedem Satz eine Art. Dann kannst du prüfen.
+            bildVon: "Zeichnung mit:"
+        examples:
+          accepted:
+            - { seed: 1, answer: { "farbe": "genau", "taschen": "falsch", "anhaenger": "wertet" } }
+          rejected:
+            - { seed: 1, answer: { "farbe": "vage", "taschen": "falsch", "anhaenger": "wertet" } }
+      - type: vue-component
+        id: gegenstand-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: besch-rucksack,besch-rad,besch-lampe
+          texte:
+            frage: Bring die Sätze mit den Pfeilen in die Reihenfolge vom Ganzen zum Einzelnen.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: ["d1", "d2", "d4", "d3", "d5"] }
+          rejected:
+            - { seed: 1, answer: ["d5", "d2", "d4", "d3", "d1"] }
+      - type: single-choice
+        id: gegenstand-praesens
+        text: Welcher Satz passt in eine Beschreibung?
+        options:
+          - text: "„Die Uhr hatte ein rundes Zifferblatt aus Glas.“"
+            correct: false
+            info: "Das steht im Präteritum. Beschreibungen stehen im Präsens."
+          - text: "„Die Uhr hat ein rundes Zifferblatt aus Glas.“"
+            correct: true
+            info: "Präsens, sachlich und genau."
+          - text: "„Die Uhr wird ein rundes Zifferblatt haben.“"
+            correct: false
+            info: "Das spricht von der Zukunft."
+          - text: "„Die Uhr hat ein supercooles Zifferblatt.“"
+            correct: false
+            info: "„Supercool“ ist eine Meinung."
+        explanation: Beschreibungen stehen im Präsens und bleiben sachlich.
+  - type: section
+    id: schreiben
+    title: Du beschreibst
+    blocks:
+      - type: vue-component
+        id: gegenstand-liste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 5
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die fünfte Frage: Beschreibe ich sachlich und genau, vom Ganzen zu den Einzelheiten, im Präsens?
+      - type: vue-component
+        id: gegenstand-zeichnung
+        component: Zeichnung
+        props:
+          art: tasche
+          merkmale:
+            - { merkmal: farbe, wert: gruen }
+            - { merkmal: taschen, wert: drei }
+            - { merkmal: anhaenger, wert: herz }
+          beschreibung: "Zeichnung einer Tasche: grün, drei Außentaschen, Anhänger Herz."
+        nojs: |
+          Eine grüne Tasche mit drei Außentaschen und einem Herz als Anhänger.
+      - type: open-task
+        id: gegenstand-fundmeldung
+        task: |
+          Diese Tasche ist im Fundbüro abgegeben worden. Schreib eine Fundmeldung von drei bis fünf Sätzen, damit die
+          Besitzerin oder der Besitzer sie erkennt.
+        answer: [text, photo]
+        points:
+          - { text: "Zuerst das Ganze, dann die Einzelheiten.", source: /beschreiben/gegenstand/#regel }
+          - { text: "Farbe, Zahl der Außentaschen und Anhänger sind genannt.", source: /beschreiben/gegenstand/#regel }
+          - { text: "Sachlich, ohne Meinung, im Präsens.", source: /beschreiben/gegenstand/#regel }
+        solution: |
+          Gefunden: eine grüne Tasche mit einem Tragegriff. Vorn hat sie drei kleine Außentaschen. Rechts hängt ein
+          Anhänger in Form eines Herzens. Wer sie vermisst, meldet sich im Fundbüro.

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Beschreiben
+summary: Du beschreibst Gegenstände und Personen genau, sachlich und im Präsens.
+pages: [gegenstand, person]

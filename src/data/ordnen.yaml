@@ -75,3 +75,78 @@
         hinweis: "Was wird geordnet?",
       }
     - { id: z5, platz: 5, text: "Ich schreibe nach diesem Plan meinen Text.", hinweis: "Wonach schreibt man?" }
+# ---------- beschreiben: vom Ganzen zum Einzelnen
+- id: besch-rucksack
+  auftrag: "Du beschreibst deinen Rucksack für das Fundbüro."
+  saetze:
+    - { id: r1, platz: 1, text: "Gesucht wird ein blauer Rucksack.", hinweis: "Was ist das Ganze?" }
+    - { id: r2, platz: 2, text: "Er ist ungefähr so hoch wie ein Schulheft.", hinweis: "Wie groß ist er insgesamt?" }
+    - { id: r3, platz: 3, text: "Vorn hat er zwei Außentaschen.", hinweis: "Welche Angaben gelten für das Ganze?" }
+    - {
+        id: r4,
+        platz: 3,
+        text: "An der Seite steckt eine Trinkflasche.",
+        hinweis: "Welche Angaben gelten für das Ganze?",
+      }
+    - {
+        id: r5,
+        platz: 4,
+        text: "Am linken Reißverschluss hängt ein kleiner Stern.",
+        hinweis: "Wie klein ist diese Einzelheit?",
+      }
+- id: besch-rad
+  auftrag: "Du beschreibst ein gefundenes Fahrrad."
+  saetze:
+    - { id: d1, platz: 1, text: "Gefunden wurde ein rotes Kinderfahrrad.", hinweis: "Worum geht es überhaupt?" }
+    - {
+        id: d2,
+        platz: 2,
+        text: "Es hat zwei Räder mit schwarzen Reifen.",
+        hinweis: "Was gehört zum Rahmen und den Rädern?",
+      }
+    - { id: d3, platz: 3, text: "Am Lenker ist eine silberne Klingel befestigt.", hinweis: "Welches Teil ist kleiner?" }
+    - { id: d4, platz: 3, text: "Am Gepäckträger klemmt ein gelbes Band.", hinweis: "Welches Teil ist kleiner?" }
+    - { id: d5, platz: 4, text: "Auf der Klingel ist ein Kratzer.", hinweis: "Von welchem Teil ist der Kratzer?" }
+- id: besch-lampe
+  auftrag: "Du beschreibst deine Schreibtischlampe."
+  saetze:
+    - {
+        id: l1,
+        platz: 1,
+        text: "Es ist eine Schreibtischlampe aus Metall.",
+        hinweis: "Was ist das für ein Gegenstand?",
+      }
+    - { id: l2, platz: 2, text: "Sie ist etwa so hoch wie eine Flasche.", hinweis: "Wie groß ist das Ganze?" }
+    - { id: l3, platz: 3, text: "Unten steht ein runder Fuß.", hinweis: "Welche Teile folgen von unten nach oben?" }
+    - { id: l4, platz: 4, text: "Darüber sitzt ein Arm mit zwei Gelenken.", hinweis: "Worüber sitzt der Arm?" }
+    - { id: l5, platz: 5, text: "Am Ende des Arms hängt ein grüner Schirm.", hinweis: "Was muss es vorher geben?" }
+- id: person-fest
+  auftrag: "Du beschreibst eine gesuchte Person auf dem Schulfest."
+  saetze:
+    - {
+        id: p1,
+        platz: 1,
+        text: "Gesucht wird ein Kind mit grüner Jacke.",
+        hinweis: "Womit beginnt der Gesamteindruck?",
+      }
+    - { id: p2, platz: 2, text: "Es hat blonde Haare.", hinweis: "Was beschreibt man zuerst von oben?" }
+    - {
+        id: p3,
+        platz: 2,
+        text: "Auf der Nase sitzt eine runde Brille.",
+        hinweis: "Was beschreibt man zuerst von oben?",
+      }
+    - { id: p4, platz: 3, text: "Unter der Jacke trägt es eine schwarze Hose.", hinweis: "Kopf oder Kleidung zuerst?" }
+    - { id: p5, platz: 4, text: "In der Hand hält es ein rotes Heft.", hinweis: "Wann kommen die Gegenstände?" }
+- id: person-hof
+  auftrag: "Du beschreibst eine Person vom Pausenhof."
+  saetze:
+    - {
+        id: h1,
+        platz: 1,
+        text: "Die Frau ist groß und trägt einen blauen Mantel.",
+        hinweis: "Womit beginnt der Gesamteindruck?",
+      }
+    - { id: h2, platz: 2, text: "Ihre Haare sind kurz und grau.", hinweis: "Kopf oder Kleidung zuerst?" }
+    - { id: h3, platz: 3, text: "Sie trägt braune Stiefel.", hinweis: "Was kommt nach dem Kopf?" }
+    - { id: h4, platz: 4, text: "Am Arm hängt eine gelbe Tasche.", hinweis: "Wann kommen die Gegenstände?" }
