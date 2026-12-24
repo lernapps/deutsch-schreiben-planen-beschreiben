@@ -2,3 +2,9 @@
 title: Schreiben am Rechner
 summary: Du gliederst einen Text mit Absätzen und Überschrift und hebst sparsam hervor.
 pages: [gliedern, formatieren]
+selfAssessment:
+  pages:
+    - exercises:
+        - /rechner/gliedern/#gliedern-feld
+        - /rechner/formatieren/#formatieren-stil
+        - /rechner/formatieren/#formatieren-feld

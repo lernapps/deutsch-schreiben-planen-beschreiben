@@ -2,3 +2,9 @@
 title: Planen
 summary: Du sammelst Ideen, ordnest sie und machst daraus einen Schreibplan.
 pages: [sammeln, schreibplan]
+selfAssessment:
+  pages:
+    - exercises:
+        - /plan/sammeln/#sammeln-aeste
+        - /plan/schreibplan/#plan-ordnen
+        - /plan/schreibplan/#plan-teile

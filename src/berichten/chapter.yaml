@@ -2,3 +2,9 @@
 title: Berichten
 summary: Du berichtest sachlich, in zeitlicher Reihenfolge und im Präteritum.
 pages: [das-brauchst-du, w-fragen, sachlich]
+selfAssessment:
+  pages:
+    - exercises:
+        - /berichten/w-fragen/#w-sortieren
+        - /berichten/sachlich/#sach-form
+        - /berichten/sachlich/#sach-pruefen

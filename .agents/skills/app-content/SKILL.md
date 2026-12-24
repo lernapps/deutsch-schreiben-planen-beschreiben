@@ -80,7 +80,8 @@ deutsche Rechtschreibung (bei Schreibweisen und Zeichen), DWDS für Präteritumf
 ## Adding a chapter or round
 
 1. Ordner `src/<kapitel>/` mit `chapter.yaml`, Kapitel in `src/app.yaml`. 2. Seiten nach „Content structure“.
-3. Kartendaten in `src/data/`, Frage in `src/data/checkfragen.yaml`. 4. `npx vp build`, `npx --no -- lernapps check`,
+3. Kartendaten in `src/data/`, Frage in `src/data/checkfragen.yaml`. Dann 1 bis 3 ihrer Übungen in `selfAssessment` (`chapter.yaml`) aufnehmen, wie Skill
+`lernapps-explainer-self-assessment` sagt. 4. `npx vp build`, `npx --no -- lernapps check`,
 commit.
 
 ## Rules learned from mistakes

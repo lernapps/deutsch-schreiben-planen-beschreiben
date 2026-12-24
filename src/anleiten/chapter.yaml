@@ -2,3 +2,11 @@
 title: Anleiten
 summary: Du beschreibst Wege und Vorgänge so, dass andere sie Schritt für Schritt nachgehen können.
 pages: [weg, vorgang]
+selfAssessment:
+  pages:
+    - exercises:
+        - /anleiten/weg/#weg-karte
+        - /anleiten/weg/#weg-ordnen
+    - exercises:
+        - /anleiten/vorgang/#vorgang-ordnen
+        - /anleiten/vorgang/#vorgang-form

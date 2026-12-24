@@ -2,3 +2,11 @@
 title: Beschreiben
 summary: Du beschreibst Gegenstände und Personen genau, sachlich und im Präsens.
 pages: [gegenstand, person]
+selfAssessment:
+  pages:
+    - exercises:
+        - /beschreiben/gegenstand/#gegenstand-bild
+        - /beschreiben/gegenstand/#gegenstand-ordnen
+    - exercises:
+        - /beschreiben/person/#person-bild
+        - /beschreiben/person/#person-ordnen

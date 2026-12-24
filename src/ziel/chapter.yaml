@@ -2,3 +2,9 @@
 title: Ziel und Adressat
 summary: Vor dem Schreiben klärst du, wer liest und was er danach wissen oder tun soll.
 pages: [wer-liest, passend-schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ziel/wer-liest/#wer-liest-ziel
+        - /ziel/wer-liest/#wer-liest-sortieren
+        - /ziel/passend-schreiben/#passend-urteil
