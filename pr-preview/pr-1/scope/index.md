@@ -61,6 +61,18 @@ Adjektiven, sodass man den Gegenstand wiedererkennt.
 Die Kinder beschreiben eine gezeichnete Person nach sichtbaren Merkmalen, sachlich und geordnet (Gesamteindruck,
 Kopf, Kleidung, Gegenstände), ohne zu werten.
 
+## Anleiten
+
+### Wege beschreiben
+
+Die Kinder beschreiben einen Weg in sinnvoller Reihenfolge mit Richtungen (links, rechts, geradeaus), Orientierungs-
+punkten und Ortsangaben, aus der Laufrichtung des Gehenden.
+
+### Vorgänge beschreiben
+
+Die Kinder nennen zuerst das Material, beschreiben die Schritte in der richtigen Reihenfolge, lückenlos und in
+gleicher Form (du, man oder ich), mit Verben, die passen.
+
 ## Gehört nicht dazu
 
 - Erzählungen schreiben

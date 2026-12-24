@@ -72,6 +72,20 @@
       "competencies": [
         "personenbeschreibung"
       ]
+    },
+    {
+      "path": "anleiten/weg/",
+      "title": "Wege beschreiben",
+      "competencies": [
+        "wegbeschreibung"
+      ]
+    },
+    {
+      "path": "anleiten/vorgang/",
+      "title": "Vorgänge beschreiben",
+      "competencies": [
+        "vorgangsbeschreibung"
+      ]
     }
   ]
 }
