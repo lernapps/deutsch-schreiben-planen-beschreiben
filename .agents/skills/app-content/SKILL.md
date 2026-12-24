@@ -34,7 +34,7 @@ Reihenfolge und Zuschnitt: Issue lernapps/apps#1485 und Lernlandkarte.
 
 Sieben Kapitel = sieben Fragen der Checkliste. Seite: Abschnitte `einstieg` (erst eine Aufgabe, dann die Erklärung),
 `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Merke), `uebung` (mindestens vier Übungen, leicht nach
-schwer, mindestens eine feste Frage). Die letzte Seite eines Kapitels endet mit Abschnitt `schreiben`: `open-task`
+schwer, mindestens eine feste Frage). Die letzte Seite eines Kapitels (und manche davor) endet mit Abschnitt `schreiben`: `open-task`
 mit Checkliste und Musterlösung. Höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology
@@ -54,6 +54,10 @@ sachlich, wertend, Präsens, Präteritum (Fachausdrücke wie KMK). Kein bestimmt
   `neu: true` einen Störsatz ein, statt einen Kernsatz zu ersetzen; `offen` nennt Fragen, bei denen jedes Urteil über
   diesen Satz gilt. Kein Mangel als Wortsalat oder Signalwort: echte Kinderfehler.
 - **Schreiben**: `open-task` mit `points` und `solution`.
+  Stoff neu (nicht aus der Übung davor), Notizen ungeordnet.
+- Jede Frage der Checkliste wird in ihrem Kapitel geübt. Generierte Fragen dazu: Welcher Satz fällt aus der Form
+  (`schritte.yaml`), sachlich und Präteritum als zwei Proben (`praeteritum.yaml`), Oberbegriff, genaues Formwort,
+  Stil eines Wortes.
 - Weitere Komponenten: `Schreibfeld` (gliedern, hervorheben; `src/data/schreibfeld.yaml`), `Bildsaetze` mit
   `Zeichnung` (Sätze zur Zeichnung: genau, ungenau, wertend, stimmt nicht; `bildsaetze.yaml`, `bildnamen.yaml`),
   `Wegkarte` (falschen Satz finden; `orte.yaml`), `Zeitstrahl` (Modus `bericht`: `berichte.yaml`),
