@@ -16,18 +16,20 @@
     - { frage: leser, satz: 4, text: "Die Aula wurde letztes Jahr frisch gestrichen.", neu: true, offen: [plan] }
     - { frage: leser, satz: 5, text: "Mein Lieblingsfach ist übrigens Sport.", neu: true, offen: [plan] }
     - { frage: plan, satz: 6, text: "Das Stück dauert eine halbe Stunde.", neu: true, offen: [leser] }
-    - { frage: plan, satz: 5, text: "Schön, dass ihr diesen Brief lest!", neu: true, offen: [leser] }
+    - { frage: plan, satz: 5, text: "Hallo erst mal, liebe Großeltern!", neu: true, offen: [leser] }
     - { frage: absaetze, satz: 1, text: "Überschrift: Die Aula" }
     - { frage: absaetze, satz: 1, text: "Überschrift: Der Fuchs" }
     - {
         frage: verstaendlich,
         satz: 4,
         text: "Wir spielen das Spiel, das wir spielen, als Spiel: das Stück „Der Fuchs und die Trauben“.",
+        offen: [plan],
       }
     - {
         frage: verstaendlich,
         satz: 3,
         text: "Unsere Aufführung, zu der ihr, die ihr, wenn sie ist, kommt, ist dann da.",
+        offen: [plan, leser],
       }
 - id: ausflugbericht
   auftrag: "Die Schülerzeitung bekommt einen Bericht vom Besuch der Feuerwache."
@@ -41,13 +43,13 @@
     - "Zum Schluss wussten alle, dass die Notrufnummer 112 ist."
   maengel:
     - { frage: leser, satz: 4, text: "Meine Turnschuhe sind neu und sehr bequem.", neu: true, offen: [plan] }
-    - { frage: leser, satz: 3, text: "Hey Leute, checkt das mal, voll krass!", neu: true, offen: [verstaendlich, plan] }
+    - { frage: leser, satz: 3, text: "Hey Leute, checkt das mal, voll krass!", neu: true, offen: [plan, verstaendlich] }
     - { frage: plan, satz: 5, text: "Morgens trafen wir uns zuerst an der Schule.", neu: true, offen: [leser] }
     - { frage: plan, satz: 3, text: "Am Ende gingen wir alle wieder zur Schule zurück.", neu: true, offen: [leser] }
     - { frage: absaetze, satz: 1, text: "Überschrift: Der Wasserschlauch" }
     - { frage: absaetze, satz: 1, text: "Überschrift: Die Fahrzeughalle" }
-    - { frage: verstaendlich, satz: 4, text: "Danach durfte sie ihn uns halten lassen, weil er da war." }
-    - { frage: verstaendlich, satz: 3, text: "Zuerst zeigte sie sie ihnen, als er dort war." }
+    - { frage: verstaendlich, satz: 4, text: "Danach durfte sie ihn uns halten lassen, weil er da war.", offen: [plan] }
+    - { frage: verstaendlich, satz: 3, text: "Zuerst zeigte sie sie ihnen, als er dort war.", offen: [plan] }
 - id: klassentier
   auftrag: "Neue Kinder sollen lesen, wie die Klasse ihren Hamster versorgt."
   plan: "Anfang: Wer Krümel ist. Mitte: Futter und Wasser; Ruhe am Tag. Schluss: wer hilft."
@@ -65,14 +67,19 @@
         satz: 3,
         text: "Na, Kumpel, unser Krümel haut richtig rein!",
         neu: true,
-        offen: [verstaendlich, plan],
+        offen: [plan, verstaendlich],
       }
     - { frage: plan, satz: 3, text: "In den Ferien suchen wir jemanden, der ihn füttert.", neu: true, offen: [leser] }
     - { frage: plan, satz: 5, text: "Vorweg noch: Krümel hat braunes Fell.", neu: true, offen: [leser] }
     - { frage: absaetze, satz: 1, text: "Überschrift: Das Futter" }
     - { frage: absaetze, satz: 1, text: "Überschrift: Krümel schläft" }
-    - { frage: verstaendlich, satz: 4, text: "Am Tag schläft er, weil er am Tag schläft, darum sind wir am Tag leise." }
-    - { frage: verstaendlich, satz: 3, text: "Jeden Morgen geben wir es ihm, damit er es damit hat." }
+    - {
+        frage: verstaendlich,
+        satz: 4,
+        text: "Am Tag schläft er, weil er am Tag schläft, darum sind wir am Tag leise.",
+        offen: [plan],
+      }
+    - { frage: verstaendlich, satz: 3, text: "Jeden Morgen geben wir es ihm, damit er es damit hat.", offen: [plan] }
 - id: kuerbisbericht
   auftrag: "Die Schülerzeitung bekommt diesen Bericht vom Herbstfest."
   plan: "Anfang: wann, wer. Mitte: Ball trifft Kürbis, Kürbis rollt. Schluss: was danach geschah."
@@ -80,16 +87,38 @@
   saetze:
     - "Überschrift: Ein Kürbis rollte über den Schulhof"
     - "Am Montag um halb zehn stellte Ben einen Kürbis auf die Treppe."
-    - "Kurz darauf traf ein Ball den Kürbis."
-    - "Der Kürbis rollte die Stufen hinunter."
+    - "Kurz darauf traf ihn ein Ball."
+    - "Er rollte die Stufen hinunter."
     - "Unten fing ihn Frau Sommer auf."
   maengel:
-    - { frage: leser, satz: 4, text: "Mein Lieblingsgericht ist übrigens Kürbissuppe.", neu: true, offen: [plan] }
-    - { frage: plan, satz: 6, text: "Vor dem Unfall kaufte Ben den Kürbis auf dem Markt.", neu: true, offen: [bericht] }
+    - {
+        frage: leser,
+        satz: 4,
+        text: "Mein Lieblingsgericht ist übrigens Kürbissuppe.",
+        neu: true,
+        offen: [plan, bericht],
+      }
+    - {
+        frage: plan,
+        satz: 6,
+        text: "Vor dem Unfall kaufte Ben den Kürbis auf dem Markt.",
+        neu: true,
+        offen: [leser, bericht],
+      }
     - { frage: absaetze, satz: 1, text: "Überschrift: Die Treppe" }
-    - { frage: verstaendlich, satz: 4, text: "Er rollte sie hinunter, als er ihn getroffen hatte." }
+    - {
+        frage: verstaendlich,
+        satz: 4,
+        text: "Er rollte sie hinunter, als er ihn getroffen hatte.",
+        offen: [plan, bericht],
+      }
     - { frage: bericht, satz: 3, text: "Oh nein, plötzlich knallte ein Ball gegen den armen Kürbis!", offen: [leser] }
-    - { frage: bericht, satz: 2, text: "Am Montag um halb zehn stellt Ben einen Kürbis auf die Treppe." }
+    - {
+        frage: bericht,
+        satz: 2,
+        text: "Am Montag um halb zehn stellt Ben einen Kürbis auf die Treppe.",
+        offen: [leser],
+      }
 - id: sportbericht
   auftrag: "Die Schülerzeitung bekommt diesen Bericht vom Staffellauf."
   plan: "Anfang: wann, wo, was. Mitte: Führung, Stab, Sieger. Schluss: Urkunden."
@@ -102,17 +131,23 @@
     - "So gewann die erste Klasse."
     - "Am Ende bekamen alle Urkunden."
   maengel:
-    - { frage: leser, satz: 4, text: "Mein Onkel läuft auch gern, aber nicht hier.", neu: true, offen: [plan] }
-    - { frage: plan, satz: 7, text: "Vor dem Start stellten sich alle an der Linie auf.", neu: true, offen: [bericht] }
+    - { frage: leser, satz: 4, text: "Mein Onkel läuft auch gern, aber nicht hier.", neu: true, offen: [plan, bericht] }
+    - {
+        frage: plan,
+        satz: 7,
+        text: "Vor dem Start stellten sich alle an der Linie auf.",
+        neu: true,
+        offen: [leser, bericht],
+      }
     - { frage: absaetze, satz: 1, text: "Überschrift: Die Urkunden" }
-    - { frage: verstaendlich, satz: 3, text: "Zuerst führte sie sie vor ihr." }
+    - { frage: verstaendlich, satz: 3, text: "Zuerst führte sie sie vor ihr.", offen: [plan, bericht] }
     - {
         frage: bericht,
         satz: 4,
         text: "Stellt euch vor, da knallte doch glatt der Stab auf den Boden!",
         offen: [leser],
       }
-    - { frage: bericht, satz: 3, text: "Zuerst wird die zweite Klasse führen." }
+    - { frage: bericht, satz: 3, text: "Zuerst wird die zweite Klasse führen.", offen: [leser] }
 - id: fundmeldung
   auftrag: "Das Fundbüro bekommt diese Beschreibung eines verlorenen Schals."
   plan: "Anfang: was gesucht wird. Mitte: Farbe, Muster, Länge, Besonderheit. Schluss: wo man sich meldet."
@@ -124,10 +159,10 @@
     - "An einem Ende hat er Fransen."
     - "Wer ihn findet, meldet sich bitte in Klasse 2."
   maengel:
-    - { frage: leser, satz: 4, text: "Am Wochenende war ich im Kino.", neu: true, offen: [plan] }
+    - { frage: leser, satz: 4, text: "Am Wochenende war ich im Kino.", neu: true, offen: [beschreiben] }
     - { frage: absaetze, satz: 1, text: "Überschrift: Die Fransen" }
-    - { frage: beschreiben, satz: 3, text: "Er ist wunderschön und total gemütlich." }
-    - { frage: beschreiben, satz: 4, text: "An einem Ende hatte er Fransen." }
+    - { frage: beschreiben, satz: 3, text: "Er ist wunderschön und total gemütlich.", offen: [leser] }
+    - { frage: beschreiben, satz: 4, text: "An einem Ende hatte er Fransen.", offen: [leser] }
 - id: bastelanleitung
   auftrag: "Ein Kind soll mit dieser Anleitung Kresse säen, ohne nachzufragen."
   plan: "Anfang: Material. Mitte: Watte nass machen, Samen streuen. Schluss: ans Fenster stellen."
@@ -140,7 +175,7 @@
     - "Streu danach die Samen auf die Watte."
     - "Stell die Schale zum Schluss ans Fenster."
   maengel:
-    - { frage: leser, satz: 6, text: "Meine Katze heißt Minka.", neu: true, offen: [plan] }
+    - { frage: leser, satz: 6, text: "Meine Katze heißt Minka.", neu: true }
     - { frage: absaetze, satz: 1, text: "Überschrift: Das Fenster" }
-    - { frage: anleiten, satz: 4, text: "Mach dann das Übliche damit." }
-    - { frage: anleiten, satz: 5, text: "Nimm danach das Zeug und tu es dahin." }
+    - { frage: anleiten, satz: 4, text: "Mach dann das Übliche damit.", offen: [leser] }
+    - { frage: anleiten, satz: 5, text: "Nimm danach das Zeug und tu es dahin.", offen: [leser] }

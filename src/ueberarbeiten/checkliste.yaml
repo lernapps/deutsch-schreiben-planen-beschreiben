@@ -119,7 +119,7 @@ blocks:
             Bei welcher Frage fällt dieser Satz durch?
         answer:
           value: a.frage
-          compare: { choice: ["1: Leser und Ziel", "2: Plan", "3: Überschrift", "4: verständlich, ohne Wiederholung"] }
+          compare: { choice: [Leser und Ziel, Plan, Überschrift, "verständlich, ohne Wiederholung"] }
         mistakes:
           - { value: a.w1, message: "{{a.m1}}" }
           - { value: a.w2, message: "{{a.m2}}" }

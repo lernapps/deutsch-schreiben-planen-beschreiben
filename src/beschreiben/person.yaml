@@ -131,6 +131,7 @@ blocks:
           fragen: { data: checkfragen }
           vorlagen: { data: checktexte }
           texte: { data: meldungen }
+
         examples:
           accepted:
             - {

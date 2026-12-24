@@ -22,8 +22,8 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Der Teller hat eine nette Form (sein Rand ist überall gleich weit von der Mitte).",
-    schwach: eine nette Form,
+    satz: "Der Teller ist nett geformt (sein Rand ist überall gleich weit von der Mitte).",
+    schwach: nett geformt,
     richtig: rund,
     w1: oval,
     m1: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
@@ -55,8 +55,8 @@
     m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
   }
 - {
-    satz: "Das Schild hat so eine Form (ein Kreis, der in die Länge gezogen ist).",
-    schwach: so eine Form,
+    satz: "Das Schild ist irgendwie anders geformt (ein Kreis, der in die Länge gezogen ist).",
+    schwach: irgendwie anders geformt,
     richtig: oval,
     w1: rund,
     m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",

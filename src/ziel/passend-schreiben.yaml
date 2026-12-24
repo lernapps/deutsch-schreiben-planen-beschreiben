@@ -99,7 +99,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Bleibt jeder Satz im Brief, oder streichst du ihn?
-            falsch: "Falsche Sätze: {n}. Der erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Falsche Sätze: {n}. Der erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
 

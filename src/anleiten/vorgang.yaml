@@ -69,7 +69,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Gehört der Eintrag zum Material oder zu den Schritten?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jeden Eintrag zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Einträge
 
@@ -159,7 +159,7 @@ blocks:
         explanation: Zwischen zwei Sätzen darf kein Schritt fehlen.
       - type: single-choice
         id: vorgang-woerter
-        text: "„Schneide das Brot. ___ streichst du Butter darauf.“ Welches Wort passt in die Lücke?"
+        text: "„Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?"
         options:
           - text: "Danach"
             correct: true
@@ -169,7 +169,7 @@ blocks:
             info: "„Zuerst“ passt nur zum ersten Schritt."
           - text: "Zum Schluss"
             correct: false
-            info: "Nach dem Butterstreichen kommt noch der Belag."
+            info: "Danach kommt noch der Käse."
           - text: "Vorher"
             correct: false
             info: "Ohne Brotscheibe kann man nichts bestreichen."
@@ -183,6 +183,7 @@ blocks:
           fragen: { data: checkfragen }
           vorlagen: { data: checktexte }
           texte: { data: meldungen }
+
         examples:
           accepted:
             - {

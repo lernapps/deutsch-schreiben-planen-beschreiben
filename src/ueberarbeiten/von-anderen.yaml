@@ -78,7 +78,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Hilft jede Rückmeldung dem Schreibenden?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jeder Rückmeldung. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Rückmeldungen
 
@@ -109,7 +109,7 @@ blocks:
           - text: Sie löscht die ganze Einladung, weil Ali etwas daran ändern will.
             correct: false
             info: "Die Einladung braucht Mia noch. Nur der Vorschlag passt nicht."
-          - text: Sie schreibt den ganzen Bericht neu, so wie Ali ihn schreiben würde.
+          - text: Sie schreibt alles neu, so wie Ali es schreiben würde.
             correct: false
             info: "Es ist Mias Text. Sie wählt aus, was hilft."
         explanation: Rückmeldungen sind Vorschläge, du entscheidest.

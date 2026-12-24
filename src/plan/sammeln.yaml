@@ -110,7 +110,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Welche Idee hängt an welchem Ast? Was gehört nicht in den Text?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Gib jeder Idee ein Fach. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Ideen
 

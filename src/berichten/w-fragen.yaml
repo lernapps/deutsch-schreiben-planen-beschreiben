@@ -70,7 +70,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Welche W-Frage beantwortet die Angabe?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jede Angabe zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Angaben
 

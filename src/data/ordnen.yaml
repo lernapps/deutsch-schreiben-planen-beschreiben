@@ -97,7 +97,7 @@
     - {
         id: d3,
         platz: 3,
-        text: "Am Lenker ist eine silberne Klingel mit einem Kratzer befestigt.",
+        text: "Am Lenker ist eine silberne Klingel befestigt, die einen Kratzer hat.",
         hinweis: "Welches Teil ist kleiner?",
       }
     - { id: d4, platz: 3, text: "Am Gepäckträger klemmt ein gelbes Band.", hinweis: "Welches Teil ist kleiner?" }

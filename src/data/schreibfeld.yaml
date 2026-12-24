@@ -75,7 +75,7 @@
   auftrag: "Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Titel des Theaterstücks. Alles andere normal."
   saetze:
     - { text: "Liebe Eltern, bald ist unser toller Ausflug." }
-    - { text: "Wir fahren am 12. Mai zum Stück Der Froschkönig." }
+    - { text: "Wir sehen am 12. Mai das Stück Der Froschkönig." }
     - { text: "Treffpunkt ist um 8 Uhr am Bahnhof." }
     - { text: "Bitte geben Sie jedem Kind ein leckeres Brot mit." }
   woerter:

@@ -130,7 +130,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Wähle zu jedem Satz das Ziel.
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Wähle zu jedem Satz ein Ziel. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
 
