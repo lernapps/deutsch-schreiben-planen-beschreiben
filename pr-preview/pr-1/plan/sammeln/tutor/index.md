@@ -235,7 +235,7 @@ Nr. | a.ideen | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Vor drei Jahren bekam die Bücherei neue Regale. – Es geht zwar um die Bücherei, aber zum Ausleihen braucht man es nicht.
   - ✗ Nachschlagewerke darf man nicht mit nach Hause nehmen. – Das muss man beim Ausleihen wissen.
-  - ✗ Wer ein Buch verliert, sagt es am Ausleihtisch. – Das kann beim Ausleihen wichtig werden.
+  - ✗ Ein Buch darf man zwei Wochen lang behalten. – Das gehört zum Ausleihen: Man muss wissen, wann man es zurückbringt.
   - ✗ Zum Ausleihen nennt man seinen Namen und die Klasse. – Ohne das kann man nichts ausleihen.
 - Lösung: Vor drei Jahren bekam die Bücherei neue Regale.
 - Erklärung: Passt zum Thema heißt noch nicht: passt zum Ziel.

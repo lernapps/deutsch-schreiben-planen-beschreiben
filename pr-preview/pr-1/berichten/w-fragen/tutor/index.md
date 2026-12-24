@@ -79,11 +79,13 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 
 - Aufgabe `w-wie` (unten)
 
+- Aufgabe `w-fehlt` (unten)
+
 - Aufgabe `w-sortieren` (unten)
 
 - Aufgabe `w-bericht` (unten)
 
-- Aufgabe `w-fehlt` (unten)
+- Aufgabe `w-grenzfall` (unten)
 
 - Aufgabe `w-notizen` (unten)
 
@@ -107,6 +109,19 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 - Lösung: Herr Yilmaz – Wer?; am Montag – Wann?; vom Dach – Wo?; mit einer Leiter – Wie?
 - Erklärung: Wie fragt nach der Art, etwas zu tun.
 - Link: [../?via=tutor#w-wie](../?via=tutor#w-wie)
+
+### Aufgabe w-fehlt
+
+- Aufgabe: „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wann ist das passiert? – Keine Angabe zur Zeit.
+  - ✗ Wer hat den Kürbis hingestellt? – Ben steht da.
+  - ✗ Was geschah mit dem Kürbis? – Er rollte hinunter.
+  - ✗ Wodurch bewegte er sich? – Ein Ball traf den Kürbis.
+- Lösung: Wann ist das passiert?
+- Erklärung: Prüf jede W-Frage einzeln.
+- Link: [../?via=tutor#w-fehlt](../?via=tutor#w-fehlt)
 
 ### Aufgabe w-sortieren
 
@@ -161,8 +176,7 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 42: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - nach der zweiten Stunde - Ben aus der Klasse - um halb zehn - wegen eines Torschusses am Morgen - neben dem Fahrradständer - weil Ben ein Tor schießen wollte → Lösung: - nach der zweiten Stunde → Wann? - Ben aus der Klasse → Wer? - um halb zehn → Wann? - wegen eines Torschusses am Morgen → Warum? - neben dem Fahrradständer → Wo? - weil Ben ein Tor schießen wollte → Warum?
   - Nr. 43: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - der Hausmeister Herr Yilmaz - nach der zweiten Stunde - weil Ben ein Tor schießen wollte - neben dem Fahrradständer - wegen eines Torschusses am Morgen - weil ein Ball dagegen flog → Lösung: - der Hausmeister Herr Yilmaz → Wer? - nach der zweiten Stunde → Wann? - weil Ben ein Tor schießen wollte → Warum? - neben dem Fahrradständer → Wo? - wegen eines Torschusses am Morgen → Warum? - weil ein Ball dagegen flog → Warum?
   - Nr. 44: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - um halb zehn - auf der Treppe zum Schulhof - wegen eines Torschusses am Morgen - Ben aus der Klasse - weil Ben ein Tor schießen wollte - weil ein Ball dagegen flog → Lösung: - um halb zehn → Wann? - auf der Treppe zum Schulhof → Wo? - wegen eines Torschusses am Morgen → Warum? - Ben aus der Klasse → Wer? - weil Ben ein Tor schießen wollte → Warum? - weil ein Ball dagegen flog → Warum?
-  - Nr. 45: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - Ben aus der Klasse - der Hausmeister Herr Yilmaz - nach der zweiten Stunde - neben dem Fahrradständer - wegen eines Torschusses am Morgen - auf der Treppe zum Schulhof → Lösung: - Ben aus der Klasse → Wer? - der Hausmeister Herr Yilmaz → Wer? - nach der zweiten Stunde → Wann? - neben dem Fahrradständer → Wo? - wegen eines Torschusses am Morgen → Warum? - auf der Treppe zum Schulhof → Wo?
-- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-bericht
 
@@ -218,21 +232,20 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 41: Ein Kürbis rollte über den Schulhof. Ordne den Bericht nach der Zeit. - Um halb zehn stellte Ben den Kürbis auf die Treppe. - Nach der Pause lag er wieder im Klassenzimmer. - Unten fing ihn Frau Sommer auf. - Der Kürbis rollte die Stufen hinunter. - Kurz darauf stieß ein Ball gegen den Kürbis. → Lösung: 1. Um halb zehn stellte Ben den Kürbis auf die Treppe. 2. Kurz darauf stieß ein Ball gegen den Kürbis. 3. Der Kürbis rollte die Stufen hinunter. 4. Unten fing ihn Frau Sommer auf. 5. Nach der Pause lag er wieder im Klassenzimmer.
   - Nr. 42: Ein Kürbis rollte über den Schulhof. Ordne den Bericht nach der Zeit. - Unten fing ihn Frau Sommer auf. - Der Kürbis rollte die Stufen hinunter. - Um halb zehn stellte Ben den Kürbis auf die Treppe. - Kurz darauf stieß ein Ball gegen den Kürbis. - Nach der Pause lag er wieder im Klassenzimmer. → Lösung: 1. Um halb zehn stellte Ben den Kürbis auf die Treppe. 2. Kurz darauf stieß ein Ball gegen den Kürbis. 3. Der Kürbis rollte die Stufen hinunter. 4. Unten fing ihn Frau Sommer auf. 5. Nach der Pause lag er wieder im Klassenzimmer.
   - Nr. 43: Beim Wandertag kam ein Regenschauer. Ordne den Bericht nach der Zeit. - Gleich nach dem Frühstück liefen wir los. - Wir warteten unter einem Dach, bis der Regen aufhörte. - Kurz darauf begann es stark zu regnen. - Am Nachmittag kamen wir trocken zurück. - Gegen zehn Uhr zogen dunkle Wolken auf. → Lösung: 1. Gleich nach dem Frühstück liefen wir los. 2. Gegen zehn Uhr zogen dunkle Wolken auf. 3. Kurz darauf begann es stark zu regnen. 4. Wir warteten unter einem Dach, bis der Regen aufhörte. 5. Am Nachmittag kamen wir trocken zurück.
-  - Nr. 44: Die Klasse baute einen Turm. Ordne den Bericht nach der Zeit. - Einen Tag später malten wir den fertigen Turm bunt an. - Am Mittwoch setzten wir das Dach oben auf den Turm. - Am Tag darauf klebten wir die unteren Kartons zusammen. - Am Montag sammelten wir Kartons. - Am Freitag zeigten wir ihn den Eltern. → Lösung: 1. Am Montag sammelten wir Kartons. 2. Am Tag darauf klebten wir die unteren Kartons zusammen. 3. Am Mittwoch setzten wir das Dach oben auf den Turm. 4. Einen Tag später malten wir den fertigen Turm bunt an. 5. Am Freitag zeigten wir ihn den Eltern.
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe w-fehlt
+### Aufgabe w-grenzfall
 
-- Aufgabe: „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+- Aufgabe: Im Bericht steht: „Ben lief wegen des Gewitters ins Haus.“ Auf welche W-Frage antwortet „wegen des Gewitters“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wann ist das passiert? – Keine Angabe zur Zeit.
-  - ✗ Wer hat den Kürbis hingestellt? – Ben steht da.
-  - ✗ Was geschah mit dem Kürbis? – Er rollte hinunter.
-  - ✗ Wodurch bewegte er sich? – Ein Ball traf den Kürbis.
-- Lösung: Wann ist das passiert?
-- Erklärung: Prüf jede W-Frage einzeln.
-- Link: [../?via=tutor#w-fehlt](../?via=tutor#w-fehlt)
+  - ✓ Warum? – Das Gewitter ist der Grund, auch wenn es wie ein Zeitpunkt klingt.
+  - ✗ Wann? – Es sagt nicht, zu welcher Zeit er lief.
+  - ✗ Wo? – Ein Ort ist das Gewitter nicht.
+  - ✗ Wie? – Es sagt nicht, auf welche Art er lief.
+- Lösung: Warum?
+- Erklärung: „Wegen“ zeigt einen Grund an.
+- Link: [../?via=tutor#w-grenzfall](../?via=tutor#w-grenzfall)
 
 ### Aufgabe w-notizen
 

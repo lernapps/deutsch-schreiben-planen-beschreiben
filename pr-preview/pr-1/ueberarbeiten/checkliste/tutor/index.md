@@ -123,7 +123,7 @@ Typischer Fehler: Überarbeiten heißt nur Rechtschreibung prüfen.
 
 - Aufgabe: Jede Frage der Checkliste hat ihre eigene Probe. Welche Probe gehört zu welcher Frage?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich frage bei jedem Satz, ob mein Leser ihn braucht. – 1: Leser und Ziel; Ich lege den Plan daneben und vergleiche Punkt für Punkt. – 2: Plan; Ich prüfe, ob die Überschrift zum ganzen Text passt. – 3: Überschrift; Ich lese laut und achte, wo ich stocke. – 4: verständlich
+- Lösung: Ich frage bei jedem Satz: Braucht das die Person, an die ich schreibe? – 1: Leser und Ziel; Ich lege meine Stichworte daneben und hake ab, was im Text steht. – 2: Plan; Ich schaue, ob die erste Zeile zum ganzen Text passt. – 3: Überschrift; Ich lese laut und achte darauf, wo ich stocke. – 4: verständlich
 - Erklärung: Jede Frage hat ihren eigenen Weg. Arbeite sie nacheinander ab.
 - Link: [../?via=tutor#checkliste-wie](../?via=tutor#checkliste-wie)
 
@@ -142,11 +142,11 @@ Typischer Fehler: Überarbeiten heißt nur Rechtschreibung prüfen.
 ```
 Nr. | a.leser | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 1 | die Schülerzeitung | Warum wir losgingen, steht ganz unten, nach dem Heimweg. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Plan | Leser und Ziel | Überschrift | verständlich, ohne Wiederholung
-2 | die Eltern | Die Kuchentheke (Titel über der Einladung zum ganzen Sommerfest) | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
+2 | die Eltern | Ganz oben steht groß „Die Kuchentheke“, darunter lädt der Text zum ganzen Sommerfest ein. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
 3 | die Eltern | Mein Fahrrad hat eine neue Klingel. | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift | verständlich, ohne Wiederholung
 4 | ein neues Kind | Ben gab Ali das Buch, weil er es ihm geben wollte, als er es hatte. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift
 5 | die Schulleiterin | Na, was geht? Wir wollen die Aula. | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift | verständlich, ohne Wiederholung
-6 | die Klasse | Der Staffelstab (Titel über dem Bericht vom ganzen Sporttag) | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
+6 | die Klasse | Ganz oben steht groß „Der Staffelstab“, darunter berichtet der Text vom ganzen Sporttag. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
 7 | die Eltern | Der Ausflug war schön, und der Ausflug war lang, und der Ausflug war gut. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift
 8 | die Eltern | Nach dem Gruß: Das Fest ist übrigens in der Aula. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Plan | Leser und Ziel | Überschrift | verständlich, ohne Wiederholung
 ```
@@ -237,14 +237,14 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe checkliste-grenzfall
 
-- Aufgabe: „Gib Mehl in die Schüssel. Gib den Zucker dazu. Rühr den Zucker unter das Mehl.“ Ben findet: „Mehl“ und „Zucker“ stehen doppelt. Was rätst du?
+- Aufgabe: „Leg die Karte neben die Schachtel. Dreh die Schachtel dann um.“ Ben findet: „Schachtel“ steht doppelt, schreib „sie“. Was rätst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lass es: Mit „ihn“ oder „es“ wüsste man nicht sicher, was gemeint ist. – Wiederholen ist kein Mangel, wenn es Klarheit schafft.
-  - ✗ Ersetze jedes zweite „Zucker“ durch „ihn“ und jedes zweite „Mehl“ durch „es“, damit nichts doppelt ist. – „Rühr ihn unter es“ versteht kaum jemand.
-  - ✗ Streiche den dritten Satz, dann steht nichts mehr doppelt. – Dann fehlt ein Schritt.
-  - ✗ Schreib statt „Mehl“ beim zweiten Mal „das weiße Zeug“. – Das ist ungenau und klingt, als wäre es etwas anderes.
-- Lösung: Lass es: Mit „ihn“ oder „es“ wüsste man nicht sicher, was gemeint ist.
+  - ✓ Lass es: Bei „Dreh sie dann um“ könnte auch die Karte gemeint sein. – Wiederholen ist kein Mangel, wenn es Klarheit schafft.
+  - ✗ Schreib „sie“: Ein Wort darf nie zweimal kurz nacheinander stehen. – Dann weiß man nicht, was man umdrehen soll.
+  - ✗ Schreib beim zweiten Mal „die Kiste“: Ein anderes Wort ist besser. – Dann denkt der Leser an einen zweiten Gegenstand.
+  - ✗ Streiche den zweiten Satz, dann steht nichts mehr doppelt darin. – Dann fehlt ein Schritt.
+- Lösung: Lass es: Bei „Dreh sie dann um“ könnte auch die Karte gemeint sein.
 - Erklärung: Frage 4 heißt: verständlich. Eine Wiederholung stört nur, wenn sie nichts klärt.
 - Link: [../?via=tutor#checkliste-grenzfall](../?via=tutor#checkliste-grenzfall)
 

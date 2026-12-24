@@ -82,11 +82,13 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
 
 - Aufgabe `vorgang-ordnen` (unten)
 
+- Aufgabe `vorgang-luecke` (unten)
+
 - Aufgabe `vorgang-form` (unten)
 
 - Aufgabe `vorgang-pruefen` (unten)
 
-- Aufgabe `vorgang-luecke` (unten)
+- Aufgabe `vorgang-grenzfall` (unten)
 
 ### Du leitest an
 
@@ -98,9 +100,9 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen. – Ohne Zutaten und alle Schritte muss das Kind raten.
-  - ✗ Ein schöner Schlusssatz darüber, wie lecker der Salat am Ende wird. – Das hilft beim Nachmachen nicht.
-  - ✗ Eine lange Erklärung, warum Obstsalat für Kinder und Erwachsene gesund ist. – Das gehört nicht zur Anleitung.
-  - ✗ Ein Bild der Küche, in der Lea den Salat gemacht hat. – Das Bild zeigt nicht, was man tun muss.
+  - ✗ Nur die Zutaten am Anfang, denn die drei Schritte reichen schon aus. – Schneiden und Einfüllen fehlen.
+  - ✗ Wörter wie „zuerst“ und „dann“, mit denen das Rezept vollständig wird. – Sie zeigen die Reihenfolge, füllen aber keine Lücke.
+  - ✗ Überall „man“ statt „du“, damit jeder einzelne Schritt ganz richtig geschrieben ist. – „Du“ ist erlaubt, wenn es überall steht.
 - Lösung: Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen.
 - Erklärung: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
 - Link: [../?via=tutor#vorgang-einstieg](../?via=tutor#vorgang-einstieg)
@@ -164,9 +166,7 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
   - Nr. 35: Du schreibst eine Anleitung zum Falten eines Papierhuts. Material · Schritte - ein großes Blatt Papier - Schere (nur für den Rand) - Nimm eine Schere und schneide den Rand gerade. - Klebeband - Buntstifte zum Bemalen - Falte das Blatt in der Mitte. → Lösung: - ein großes Blatt Papier → Material - Schere (nur für den Rand) → Material - Nimm eine Schere und schneide den Rand gerade. → Schritte - Klebeband → Material - Buntstifte zum Bemalen → Material - Falte das Blatt in der Mitte. → Schritte
   - Nr. 36: Du schreibst eine Anleitung zum Falten eines Papierhuts. Material · Schritte - Knick die Ecken zur Mitte. - Falte das Blatt in der Mitte. - Nimm eine Schere und schneide den Rand gerade. - ein großes Blatt Papier - Bemale den fertigen Hut. - Buntstifte zum Bemalen → Lösung: - Knick die Ecken zur Mitte. → Schritte - Falte das Blatt in der Mitte. → Schritte - Nimm eine Schere und schneide den Rand gerade. → Schritte - ein großes Blatt Papier → Material - Bemale den fertigen Hut. → Schritte - Buntstifte zum Bemalen → Material
   - Nr. 37: Du schreibst eine Anleitung zum Falten eines Papierhuts. Material · Schritte - Buntstifte zum Bemalen - Klebeband - Nimm eine Schere und schneide den Rand gerade. - Bemale den fertigen Hut. - Knick die Ecken zur Mitte. - Falte das Blatt in der Mitte. → Lösung: - Buntstifte zum Bemalen → Material - Klebeband → Material - Nimm eine Schere und schneide den Rand gerade. → Schritte - Bemale den fertigen Hut. → Schritte - Knick die Ecken zur Mitte. → Schritte - Falte das Blatt in der Mitte. → Schritte
-  - Nr. 38: Du schreibst eine Anleitung zum Falten eines Papierhuts. Material · Schritte - Knick die Ecken zur Mitte. - Klebeband - Bemale den fertigen Hut. - Schere (nur für den Rand) - Buntstifte zum Bemalen - Falte das Blatt in der Mitte. → Lösung: - Knick die Ecken zur Mitte. → Schritte - Klebeband → Material - Bemale den fertigen Hut. → Schritte - Schere (nur für den Rand) → Material - Buntstifte zum Bemalen → Material - Falte das Blatt in der Mitte. → Schritte
-  - Nr. 39: Du schreibst eine Anleitung zum Falten eines Papierhuts. Material · Schritte - Schere (nur für den Rand) - Bemale den fertigen Hut. - Klebeband - Buntstifte zum Bemalen - ein großes Blatt Papier - Knick die Ecken zur Mitte. → Lösung: - Schere (nur für den Rand) → Material - Bemale den fertigen Hut. → Schritte - Klebeband → Material - Buntstifte zum Bemalen → Material - ein großes Blatt Papier → Material - Knick die Ecken zur Mitte. → Schritte
-- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vorgang-ordnen
 
@@ -214,8 +214,20 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
   - Nr. 35: Du erklärst, wie man ein Käsebrot macht. - Streich Butter darauf. - Leg eine Scheibe Brot auf den Teller. - Leg den Käse auf die Butter. - Belege den Käse mit Gurkenscheiben. → Lösung: 1. Leg eine Scheibe Brot auf den Teller. 2. Streich Butter darauf. 3. Leg den Käse auf die Butter. 4. Belege den Käse mit Gurkenscheiben.
   - Nr. 36: Du erklärst, wie man ein Käsebrot macht. - Leg eine Scheibe Brot auf den Teller. - Leg den Käse auf die Butter. - Streich Butter darauf. - Belege den Käse mit Gurkenscheiben. → Lösung: 1. Leg eine Scheibe Brot auf den Teller. 2. Streich Butter darauf. 3. Leg den Käse auf die Butter. 4. Belege den Käse mit Gurkenscheiben.
   - Nr. 37: Du erklärst, wie man einen Papierhut faltet. - Setz zum Schluss den Hut auf. - Klapp den unteren Rand vorn nach oben. - Klapp den unteren Rand hinten nach oben. - Falte die beiden oberen Ecken zur Mitte. - Falte ein großes Blatt einmal in der Mitte. → Lösung: 1. Falte ein großes Blatt einmal in der Mitte. 2. Falte die beiden oberen Ecken zur Mitte. 3. Klapp den unteren Rand vorn nach oben. 4. Klapp den unteren Rand hinten nach oben. 5. Setz zum Schluss den Hut auf.
-  - Nr. 38: Du erklärst, wie man einen Papierhut faltet. - Klapp den unteren Rand hinten nach oben. - Setz zum Schluss den Hut auf. - Falte ein großes Blatt einmal in der Mitte. - Falte die beiden oberen Ecken zur Mitte. - Klapp den unteren Rand vorn nach oben. → Lösung: 1. Falte ein großes Blatt einmal in der Mitte. 2. Falte die beiden oberen Ecken zur Mitte. 3. Klapp den unteren Rand hinten nach oben. 4. Klapp den unteren Rand vorn nach oben. 5. Setz zum Schluss den Hut auf.
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe vorgang-luecke
+
+- Aufgabe: „Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Gieß das kochende Wasser vorsichtig in die Tasse. – Sonst bleibt der Beutel trocken.
+  - ✗ Rühr zwei Löffel Zucker in den fertigen Tee. – Das kann man tun, muss man aber nicht.
+  - ✗ Trockne die Tasse vorher mit einem Tuch ab. – Ohne diesen Schritt gibt es trotzdem Tee.
+  - ✗ Häng den Teebeutel noch ein zweites Mal hinein. – Er hängt schon in der Tasse. Was fehlt dort?
+- Lösung: Gieß das kochende Wasser vorsichtig in die Tasse.
+- Erklärung: Geh die Schritte in Gedanken nach: Wo klappt es nicht?
+- Link: [../?via=tutor#vorgang-luecke](../?via=tutor#vorgang-luecke)
 
 ### Aufgabe vorgang-form
 
@@ -267,18 +279,18 @@ Nr. | Text | Lösung | F1 | F2 | F3
 9 | Satz 1: Überschrift: Das Fenster Satz 2: Du brauchst eine Schale, Watte, Wasser und Kressesamen. Satz 3: Leg zuerst die Watte in die Schale. Satz 4: Mach dann das Übliche damit. Satz 5: Streu danach die Samen auf die Watte. Satz 6: Stell die Schale zum Schluss ans Fenster. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 6: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 6: nicht erfüllt, Satz 4 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 6: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 6: nicht erfüllt, Satz 4
 ```
 
-### Aufgabe vorgang-luecke
+### Aufgabe vorgang-grenzfall
 
-- Aufgabe: „Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?
+- Aufgabe: „Schäle die Banane. Dann schneidest du sie in Stücke. Man gibt sie in die Schüssel.“ Welcher Satz fällt aus der Form?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gieß das kochende Wasser vorsichtig in die Tasse. – Sonst bleibt der Beutel trocken.
-  - ✗ Rühr zwei Löffel Zucker in den fertigen Tee. – Das kann man tun, muss man aber nicht.
-  - ✗ Trockne die Tasse vorher mit einem Tuch ab. – Ohne diesen Schritt gibt es trotzdem Tee.
-  - ✗ Häng den Teebeutel noch ein zweites Mal hinein. – Er hängt schon in der Tasse. Was fehlt dort?
-- Lösung: Gieß das kochende Wasser vorsichtig in die Tasse.
-- Erklärung: Geh die Schritte in Gedanken nach: Wo klappt es nicht?
-- Link: [../?via=tutor#vorgang-luecke](../?via=tutor#vorgang-luecke)
+  - ✓ Der dritte: Er wechselt von „du“ zu „man“. – „Schäle“ und „schneidest du“ sprechen dich an, „man gibt“ nicht.
+  - ✗ Der erste: Dort steht am Anfang gar kein „du“. – „Schäle“ spricht dich an, das ist die du-Form.
+  - ✗ Der zweite: Er beginnt mit „Dann“. – „Dann“ zeigt nur die Reihenfolge.
+  - ✗ Keiner: Alle sagen, was zu tun ist. – Vergleiche, wer in jedem Satz handelt.
+- Lösung: Der dritte: Er wechselt von „du“ zu „man“.
+- Erklärung: Bleib bei einer Form, auch wenn sie verschieden aussehen kann.
+- Link: [../?via=tutor#vorgang-grenzfall](../?via=tutor#vorgang-grenzfall)
 
 ### Aufgabe vorgang-eigener
 

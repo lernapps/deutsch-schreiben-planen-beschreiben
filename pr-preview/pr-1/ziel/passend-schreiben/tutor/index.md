@@ -82,13 +82,13 @@ Typischer Fehler: Du schreibst jedem gleich, so wie du sprichst.
 
 ### Übungen
 
-- Aufgabe `passend-kind` (unten)
-
 - Aufgabe `passend-urteil` (unten)
 
-- Aufgabe `passend-streichen` (unten)
-
 - Aufgabe `passend-anrede` (unten)
+
+- Aufgabe `passend-kind` (unten)
+
+- Aufgabe `passend-streichen` (unten)
 
 ### Du schreibst
 
@@ -111,19 +111,6 @@ Interaktiv: Die erste Frage der Checkliste: Weiß ich, für wen und wozu ich sch
 - Erklärung: Die Nachricht muss zur Person und zum Ziel passen.
 - Link: [../?via=tutor#passend-einstieg](../?via=tutor#passend-einstieg)
 
-### Aufgabe passend-kind
-
-- Aufgabe: Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“ – Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht.
-  - ✓ „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
-  - ✗ „Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“ – Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung.
-  - ✗ „Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“ – Er erfährt, wie lange, aber nicht, wie er putzt.
-- Lösung: „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“
-- Erklärung: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
-- Link: [../?via=tutor#passend-kind](../?via=tutor#passend-kind)
-
 ### Aufgabe passend-urteil
 
 - Aufgabe: „**Leser:** {a.leser} **Ziel:** {a.ziel} **Satz:** „{a.satz}“ Passt der Satz zu diesem Leser und Ziel?“
@@ -143,7 +130,7 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
 3 | ein Kind aus der ersten Klasse | den Weg zur Bücherei erklären | Frequentiere die Bibliothek über den westlichen Seitentrakt. | Würde ein Erstklässler „frequentiere“ verstehen? | Der Satz klingt sogar sehr förmlich. Schau auf die Wörter. | Ein Weg steht da. Schau auf die Wörter. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu schwer zu verstehen | passt | zu locker | es fehlt etwas
 4 | ein neues Kind in der Klasse | die Pausenregel erklären | Die Pausenaufsicht sanktioniert das Verlassen des Areals. | Versteht ein neues Kind „sanktioniert“ und „Areal“? | Der Satz klingt sehr amtlich, nicht locker. | Zuerst müsste das Kind die Wörter verstehen. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu schwer zu verstehen | passt | zu locker | es fehlt etwas
 5 | die Bäckerin Frau Otto | Brötchen bestellen | Könnten Sie uns bitte 30 Brötchen liefern? | Wann und wohin sollen die Brötchen kommen? | „Bitte“ und „Sie“ sind höflich. | Die Wörter sind leicht. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
-6 | der Hausmeister Herr Yilmaz | um Hilfe beim Aufbau bitten | Los, helfen Sie mal mit den Bänken, ist ja wohl nicht so schwer. | Würdest du Herrn Yilmaz so um Hilfe bitten? | Schau zuerst, wie der Satz klingt: nicht wie eine Bitte. | Die Wörter sind leicht. Der Ton stimmt nicht. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
+6 | der Hausmeister Herr Yilmaz | um Hilfe beim Aufbau bitten | Los, helfen Sie mal am Freitag um acht in der Aula mit den Bänken, ist ja wohl nicht so schwer. | Würdest du Herrn Yilmaz so um Hilfe bitten? | Tag, Zeit und Ort stehen da. Schau, wie der Satz klingt. | Die Wörter sind leicht. Der Ton stimmt nicht. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
 7 | ein Kind aus der ersten Klasse | den Weg zur Bücherei erklären | Geh die Treppe hoch. Dann die erste Tür links. | Kurze Sätze mit „du“ sind für ein Kind genau richtig. | Treppe, Tür und Richtung stehen da. | Treppe, Tür, links: Das kennt ein Erstklässler. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | passt | zu locker | es fehlt etwas | zu schwer zu verstehen
 8 | die Eltern | über den Ausflug informieren | Leute, der Bus kommt um fünf, checkt das mal. | „Leute“ und „checkt das mal“ sagt man nicht zu Eltern. | Die Uhrzeit steht da. Schau zuerst auf den Ton. | Die Wörter sind leicht, nur zu locker. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
 9 | die Eltern | zum Fest einladen | Am Samstag um 15 Uhr feiern wir in der Aula ein Fest, kommen Sie vorbei! | „Kommen Sie vorbei“ ist eine freundliche Einladung. | Tag, Uhrzeit, Ort und Bitte stehen da. | Alle Wörter sind bekannt. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | passt | zu locker | es fehlt etwas | zu schwer zu verstehen
@@ -152,6 +139,32 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
 12 | die Eltern | zum Fest einladen | Wir feiern ein Fest und würden uns freuen. | Würdest du wissen, wann und wo du hinkommen sollst? | Der Ton ist freundlich. Such nach den Angaben, die fehlen. | Jedes Wort ist leicht. Aber der Leser kann nichts tun. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
 13 | der Hausmeister Herr Yilmaz | um Hilfe beim Aufbau bitten | Können Sie uns beim Aufbau helfen? | Höflich ist der Satz. Aber wann und wo soll er helfen? | „Können Sie“ ist höflich genug. | Jedes Wort ist leicht. Dem Leser fehlen Angaben. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
 ```
+
+### Aufgabe passend-anrede
+
+- Aufgabe: Du schreibst an die Bäckerin, Frau Otto, ob sie für das Klassenfest Brötchen liefern kann. Welcher Satz ist richtig geschrieben und höflich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Können sie uns am Freitag dreißig Brötchen liefern?“ – Die Anrede „Sie“ schreibt man groß.
+  - ✗ „Kannst du uns am Freitag dreißig Brötchen liefern?“ – Frau Otto ist eine erwachsene Person, die du nicht gut kennst. Du sagst „Sie“.
+  - ✓ „Können Sie uns am Freitag dreißig Brötchen liefern?“ – „Sie“ groß, höflich, und sie weiß, was, wann und wie viel.
+  - ✗ „Ich möchte, dass Sie uns am Freitag dreißig Brötchen liefern.“ – Das klingt fordernd. Eine Bitte als Frage ist höflicher.
+- Lösung: „Können Sie uns am Freitag dreißig Brötchen liefern?“
+- Erklärung: An eine erwachsene Person, die du nicht gut kennst, schreibst du „Sie“, großgeschrieben, und du bittest höflich.
+- Link: [../?via=tutor#passend-anrede](../?via=tutor#passend-anrede)
+
+### Aufgabe passend-kind
+
+- Aufgabe: Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“ – Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht.
+  - ✓ „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
+  - ✗ „Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“ – Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung.
+  - ✗ „Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“ – Er erfährt, wie lange, aber nicht, wie er putzt.
+- Lösung: „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“
+- Erklärung: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
+- Link: [../?via=tutor#passend-kind](../?via=tutor#passend-kind)
 
 ### Aufgabe passend-streichen
 
@@ -218,19 +231,6 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
   - Nr. 54: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Die Aula wurde 1998 gebaut. - Am Samstag um 15 Uhr ist unser Klassenfest. - Gestern habe ich in Mathe eine Zwei geschrieben. - Kommst du? Sag mir bis Donnerstag Bescheid. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. - Liebe Oma, → Lösung: - Die Aula wurde 1998 gebaut. → streichen - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Gestern habe ich in Mathe eine Zwei geschrieben. → streichen - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt - Liebe Oma, → bleibt
   - Nr. 55: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Am Samstag um 15 Uhr ist unser Klassenfest. - Liebe Oma, - Kommst du? Sag mir bis Donnerstag Bescheid. - Mein Zimmer habe ich immer noch nicht aufgeräumt. - Es findet in der Aula der Schule statt. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → Lösung: - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Liebe Oma, → bleibt - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Mein Zimmer habe ich immer noch nicht aufgeräumt. → streichen - Es findet in der Aula der Schule statt. → bleibt - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt
 - Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe passend-anrede
-
-- Aufgabe: Du schreibst an die Bäckerin, Frau Otto, ob sie für das Klassenfest Brötchen liefern kann. Welcher Satz ist richtig geschrieben und höflich?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Können sie uns am Freitag dreißig Brötchen liefern?“ – Die Anrede „Sie“ schreibt man groß.
-  - ✗ „Kannst du uns am Freitag dreißig Brötchen liefern?“ – Frau Otto ist eine erwachsene Person, die du nicht gut kennst. Du sagst „Sie“.
-  - ✓ „Können Sie uns am Freitag dreißig Brötchen liefern?“ – „Sie“ groß, höflich, und sie weiß, was, wann und wie viel.
-  - ✗ „Ich möchte, dass Sie uns am Freitag dreißig Brötchen liefern.“ – Das klingt fordernd. Eine Bitte als Frage ist höflicher.
-- Lösung: „Können Sie uns am Freitag dreißig Brötchen liefern?“
-- Erklärung: An eine erwachsene Person, die du nicht gut kennst, schreibst du „Sie“, großgeschrieben, und du bittest höflich.
-- Link: [../?via=tutor#passend-anrede](../?via=tutor#passend-anrede)
 
 ### Aufgabe passend-bitte
 

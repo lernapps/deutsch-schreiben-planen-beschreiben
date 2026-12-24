@@ -113,13 +113,13 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
 
 ### Aufgabe gliedern-ueberschrift
 
-- Aufgabe: Ein Text erzählt vom Sporttag: Wettlauf, Weitwurf, Siegerehrung. Welche Überschrift passt zum ganzen Text?
+- Aufgabe: Ein Text erzählt, wie die Klasse am Vormittag um die Wette lief, Bälle weit warf und am Ende Urkunden bekam. Welche Überschrift passt zum ganzen Text?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Unser Sporttag – Sie umfasst Laufen, Werfen und Urkunden.
   - ✗ Der Wettlauf – Das ist nur ein Teil.
-  - ✓ Unser Sporttag – Sie umfasst alle drei Teile.
-  - ✗ Wettlauf und Weitwurf – Die Siegerehrung fehlt.
-  - ✗ Die Siegerehrung – Das ist nur der letzte Teil.
+  - ✗ Ein Vormittag – Sagt nicht, worum es geht.
+  - ✗ Urkunden für alle – Das ist nur der Schluss.
 - Lösung: Unser Sporttag
 - Erklärung: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
 - Link: [../?via=tutor#gliedern-ueberschrift](../?via=tutor#gliedern-ueberschrift)

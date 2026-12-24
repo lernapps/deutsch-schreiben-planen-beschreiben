@@ -98,9 +98,9 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Fol
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil so viel hervorgehoben ist, dass nichts mehr auffällt. – Hervorheben wirkt nur, wenn es selten ist.
-  - ✗ Weil die Uhrzeit mit Ziffern statt mit Wörtern geschrieben ist. – Ziffern findet man sogar schneller.
-  - ✗ Weil auf dem Aushang noch ein Bild von der Aula fehlt. – Ein Bild ändert nichts am überladenen Text.
-  - ✗ Weil der Satz mit einem Ausrufezeichen endet statt mit einem Punkt. – Das Zeichen stört nicht. Sieh dir die Hervorhebungen an.
+  - ✗ Weil fett und kursiv gemischt sind. Alles sollte fett sein. – Was überall fett ist, fällt nirgends auf.
+  - ✗ Weil Tag, Uhrzeit und Ort hervorgehoben sind statt normal. – Genau diese Angaben sucht der Leser.
+  - ✗ Weil der Aushang nur aus einem Satz besteht statt aus vielen. – Mehr Text macht das Suchen schwerer.
 - Lösung: Weil so viel hervorgehoben ist, dass nichts mehr auffällt.
 - Erklärung: Was überall fett ist, fällt nirgends auf.
 - Link: [../?via=tutor#formatieren-einstieg](../?via=tutor#formatieren-einstieg)
@@ -181,7 +181,7 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Überschrift und Absätze zeigen, was zusammengehört. Quelle: [/rechner/gliedern/#regel](../../../rechner/gliedern/#regel)
-  - P2 (Inhalt) Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen) (auf Papier in Anführungszeichen). Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
+  - P2 (Inhalt) Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen). Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
   - P3 (Inhalt) Die Einladung sagt den Nachbarn, was sie tun sollen. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
 - Musterantwort: **Einladung zum Sommerfest** Liebe Nachbarn, wir laden Sie herzlich ein! Das Fest ist am **Samstag, 6. Juni**, ab **14 Uhr** auf dem **Schulhof**. Wir spielen *Der Fuchs und die Trauben*. Bitte bringen Sie einen Kuchen mit.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

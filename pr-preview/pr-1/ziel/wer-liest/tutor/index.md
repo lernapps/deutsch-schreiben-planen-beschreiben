@@ -113,7 +113,7 @@ Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein 
   - ✗ „Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Die Ferien beginnen am Freitag. Unsere Lehrerin ist Frau Sommer.“ – Alle Angaben stimmen, aber die Bitte fehlt. Die Eltern wissen nicht, dass sie etwas tun sollen.
   - ✗ „Liebe Kinder, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer von euch nimmt ihn? Sagt bis Freitag Frau Sommer Bescheid.“ – Falscher Adressat: Ob Krümel kommen darf, entscheiden die Eltern. An sie muss die Nachricht gehen.
   - ✓ „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“ – Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden.
-  - ✗ „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Er frisst Körner, schläft am Tag und rennt nachts in seinem Rad.“ – Die Eltern erfahren viel über Krümel, aber nicht, was sie tun sollen.
+  - ✗ „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Er frisst Körner, schläft am Tag und rennt nachts in seinem Rad.“ – Und was sollen die Eltern tun?
 - Lösung: „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“
 - Erklärung: Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du vorher weißt, wer liest und was danach passieren soll.
 - Link: [../?via=tutor#wer-liest-kruemel](../?via=tutor#wer-liest-kruemel)
@@ -200,13 +200,13 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 
 ### Aufgabe wer-liest-fehler
 
-- Aufgabe: Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“. Was muss Herr Yilmaz noch wissen?
+- Aufgabe: Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“. Was muss Herr Yilmaz unbedingt noch wissen, damit er die Bitte erfüllen kann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Welches Tor Tim meint und bis wann es offen sein soll. – Ohne beides kann er die Bitte nicht erfüllen.
-  - ✗ Warum Tim ihn so höflich mit „Sie“ anschreibt. – Das Siezen passt schon. Was braucht er, um zu handeln?
-  - ✗ Dass Tim den Zettel ganz allein geschrieben hat. – Das hilft ihm beim Aufschließen nicht.
-  - ✗ Wie Tim selbst gern von Herrn Yilmaz angesprochen werden möchte. – Es geht darum, was Herr Yilmaz tun soll.
+  - ✗ In welche Klasse Tim geht und wer seine Lehrerin ist. – Damit kann er nicht aufschließen.
+  - ✗ Dass Tim sich schon jetzt herzlich für die Mühe bedankt. – Höflich, aber welches Tor?
+  - ✗ Dass Tim die Bitte selbst geschrieben und unterschrieben hat. – Der Name steht da. Es fehlt, was er tun soll.
 - Lösung: Welches Tor Tim meint und bis wann es offen sein soll.
 - Erklärung: Frag: Kann der Leser mit diesem Text handeln?
 - Link: [../?via=tutor#wer-liest-fehler](../?via=tutor#wer-liest-fehler)

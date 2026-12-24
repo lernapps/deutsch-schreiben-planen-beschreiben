@@ -101,9 +101,9 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Plan, in dem die Ideen in der Reihenfolge des Tages stehen. – Mit dem Plan weiß er, was zuerst kommt und was zusammengehört.
-  - ✗ Ein größeres Blatt, auf dem alle Sätze nebeneinander stehen. – Mehr Platz ändert nichts an der Reihenfolge.
-  - ✗ Ein neues Wort für „Spur“, damit es nicht zweimal vorkommt. – Das verbessert ein Wort. Der Text springt trotzdem.
-  - ✗ Ein längerer erster Satz, der alles auf einmal erzählt. – Ein langer Satz ordnet nichts. Der Leser verliert erst recht den Faden.
+  - ✗ Wörter wie „zuerst“ und „dann“ am Anfang von jedem Satz. – Die Sätze stünden trotzdem in der falschen Reihenfolge.
+  - ✗ Eine Mindmap, in der alle seine Ideen zum Ausflug gesammelt sind. – Sie sammelt, legt aber keine Reihenfolge fest.
+  - ✗ Mehr Absätze, sodass jeder Satz für sich allein steht. – Absätze ordnen nichts um.
 - Lösung: Ein Plan, in dem die Ideen in der Reihenfolge des Tages stehen.
 - Erklärung: Ein Plan hält die Reihenfolge fest, bevor du Sätze schreibst.
 - Link: [../?via=tutor#plan-einstieg](../?via=tutor#plan-einstieg)
@@ -226,15 +226,15 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
 
 ### Aufgabe plan-grenzfall
 
-- Aufgabe: Unter „Schluss“ steht in deinem Plan „Picknick“. Gepicknickt habt ihr aber mittags, mitten auf der Wanderung. Was tust du?
+- Aufgabe: Du stellst in der Schülerzeitung euren neuen Klassenraum vor: Leseecke, Pflanzenregal, Tafelwand. Nichts davon geschah nacheinander. Wie ordnest du die Mitte deines Plans?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich schiebe „Picknick“ in die Mitte, an seine Stelle im Tag. – Der Plan folgt dem Tag, und das Picknick gehört zur Mitte.
-  - ✗ Ich lasse es am Schluss, weil Essen ein gutes Ende ist. – Dann stimmt die Reihenfolge des Tages nicht mehr.
-  - ✗ Ich streiche es, weil Essen nicht zum Wandern gehört. – Es gehört zum Tag. Nur die Stelle ist falsch.
-  - ✗ Ich schreibe es an den Anfang, damit man es nicht vergisst. – Am Anfang steht, wer, wann und wohin.
-- Lösung: Ich schiebe „Picknick“ in die Mitte, an seine Stelle im Tag.
-- Erklärung: Prüf den Plan vor dem Schreiben: Stimmt jede Stelle?
+  - ✓ Nach dem Raum: einmal hindurch, von der Tür bis zum Fenster. – Ohne Zeitfolge hilft eine andere Ordnung, die der Leser nachgehen kann.
+  - ✗ In der Reihenfolge, in der mir die Dinge gerade eingefallen sind. – Das ist deine Reihenfolge, nicht die des Lesers.
+  - ✗ Gar nicht: Ohne Zeitfolge braucht die Mitte keine Ordnung. – Dann springt der Text.
+  - ✗ Das Schönste an den Anfang und den ganzen Rest an den Schluss. – Am Anfang steht, worum es geht, und die Mitte wäre leer.
+- Lösung: Nach dem Raum: einmal hindurch, von der Tür bis zum Fenster.
+- Erklärung: Ein Plan ordnet auch Dinge, die nicht nacheinander geschehen.
 - Link: [../?via=tutor#plan-grenzfall](../?via=tutor#plan-grenzfall)
 
 ### Aufgabe plan-eigener
