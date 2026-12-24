@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Berichten
+summary: Du berichtest sachlich, in zeitlicher Reihenfolge und im Präteritum.
+pages: [das-brauchst-du, w-fragen, sachlich]

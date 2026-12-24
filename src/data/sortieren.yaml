@@ -300,3 +300,69 @@
       text: "Schere (nur für den Rand)"
       hinweis: "Ist es etwas, das man braucht, oder etwas, das man tut?"
       grenzfall: "klingt nach Schneiden, ist aber nur das Werkzeug, das man vorher holt."
+# ---------- berichten/w-fragen
+- id: w-fragen
+  auftrag: "Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu."
+  faecher:
+    - { id: wer, name: Wer? }
+    - { id: wann, name: Wann? }
+    - { id: wo, name: Wo? }
+    - { id: warum, name: Warum? }
+  karten:
+    - {
+        id: wf1,
+        fach: wer,
+        text: "Ben aus der Klasse",
+        hinweis: "Nennt die Angabe eine Person, eine Zeit, einen Ort oder einen Grund?",
+      }
+    - { id: wf2, fach: wer, text: "die Hausmeisterin", hinweis: "Ist das eine Person?" }
+    - { id: wf3, fach: wann, text: "um halb zehn", hinweis: "Antwortet die Angabe auf die Zeit?" }
+    - { id: wf4, fach: wann, text: "nach der zweiten Stunde", hinweis: "Antwortet die Angabe auf die Zeit?" }
+    - { id: wf5, fach: wo, text: "auf der Treppe zum Schulhof", hinweis: "Nennt die Angabe eine Stelle?" }
+    - { id: wf6, fach: wo, text: "neben dem Fahrradständer", hinweis: "Nennt die Angabe eine Stelle?" }
+    - { id: wf7, fach: warum, text: "weil ein Ball dagegen flog", hinweis: "Nennt die Angabe eine Ursache?" }
+    - { id: wf8, fach: warum, text: "weil die Stufe schief ist", hinweis: "Nennt die Angabe eine Ursache?" }
+    - id: wf9
+      fach: warum
+      text: "wegen des starken Windes am Morgen"
+      hinweis: "Ist die Zeit hier das Wichtigste oder der Grund?"
+      grenzfall: "nennt den Morgen, gibt aber den Grund an."
+# ---------- berichten/sachlich
+- id: sachlich
+  auftrag: "Die Schülerzeitung berichtet vom Staffellauf. Welche Sätze passen in den Bericht?"
+  faecher:
+    - { id: ja, name: passt in den Bericht }
+    - { id: nein, name: passt nicht }
+  karten:
+    - {
+        id: sb1,
+        fach: ja,
+        text: "Um 11 Uhr startete der Lauf in der Turnhalle.",
+        hinweis: "Ist der Satz sachlich und im Präteritum?",
+      }
+    - {
+        id: sb2,
+        fach: ja,
+        text: "Klasse 2 führte nach zwei Runden.",
+        hinweis: "Ist der Satz sachlich und im Präteritum?",
+      }
+    - { id: sb3, fach: ja, text: "Der Staffelstab fiel zu Boden.", hinweis: "Ist der Satz sachlich und im Präteritum?" }
+    - { id: sb4, fach: ja, text: "Zum Schluss erhielten alle eine Urkunde.", hinweis: "Sagt der Satz, was geschah?" }
+    - {
+        id: sb5,
+        fach: nein,
+        text: "Das war der spannendste Lauf aller Zeiten!",
+        hinweis: "Sagt der Satz, was geschah, oder wie jemand es fand?",
+      }
+    - {
+        id: sb6,
+        fach: nein,
+        text: "Stell dir vor, dann fiel auch noch der Stab!",
+        hinweis: "Spricht der Satz die Leser zum Mitfiebern an?",
+      }
+    - { id: sb7, fach: nein, text: "Klasse 1 läuft und läuft und gewinnt.", hinweis: "In welcher Zeit steht der Satz?" }
+    - id: sb8
+      fach: nein
+      text: "Leider verlor Klasse 2 den Lauf."
+      hinweis: "Steht in dem Satz nur, was geschah?"
+      grenzfall: "klingt sachlich, aber „leider“ bewertet, wie jemand das fand."

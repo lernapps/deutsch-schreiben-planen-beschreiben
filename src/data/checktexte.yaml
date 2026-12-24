@@ -66,3 +66,43 @@
         text: "Er schläft und er schläft, weil er schläft am Tag, und darum schlafen wir leise.",
       }
     - { frage: verstaendlich, satz: 3, text: "Körner ihm Wasser geben jeden wir Morgen frisches." }
+- id: kuerbisbericht
+  auftrag: "Die Schülerzeitung bekommt diesen Bericht vom Herbstfest."
+  plan: "Anfang: wann, wer. Mitte: Ball, Kürbis, Treppe. Schluss: was danach geschah."
+  fragen: [leser, plan, absaetze, verstaendlich, beschreiben, bericht]
+  saetze:
+    - "Überschrift: Ein Kürbis rollte über den Schulhof"
+    - "Am Montag um halb zehn stellte Ben einen Kürbis auf die Treppe."
+    - "Kurz darauf traf ein Ball den Kürbis."
+    - "Der Kürbis rollte die Stufen hinunter."
+    - "Unten fing ihn Frau Sommer auf."
+  maengel:
+    - { frage: leser, satz: 4, text: "Mein Lieblingsgericht ist übrigens Kürbissuppe." }
+    - {
+        frage: plan,
+        satz: 5,
+        text: "Vorher hatte Ben den Kürbis noch auf dem Markt gekauft, was ich jetzt erst erwähne.",
+      }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Die Suppe" }
+    - { frage: verstaendlich, satz: 4, text: "Der Kürbis, der die Stufen, die der Kürbis hinunter, rollte der Kürbis." }
+    - { frage: beschreiben, satz: 4, text: "Der total süße, riesige Kürbis rollte die Stufen hinunter." }
+    - { frage: bericht, satz: 3, text: "Oh nein, plötzlich knallt ein Ball gegen den armen Kürbis!" }
+    - { frage: bericht, satz: 2, text: "Ben stellt einen Kürbis auf die Treppe." }
+- id: sportbericht
+  auftrag: "Die Schülerzeitung bekommt diesen Bericht vom Staffellauf."
+  plan: "Anfang: wann, wo, was. Mitte: Führung, Stab, Sieger. Schluss: Urkunden."
+  fragen: [leser, plan, absaetze, verstaendlich, beschreiben, bericht]
+  saetze:
+    - "Überschrift: Staffellauf in der Turnhalle"
+    - "Am Freitag um 11 Uhr fand der Staffellauf statt."
+    - "Zuerst führte die zweite Klasse."
+    - "Dann fiel ihr der Staffelstab zu Boden."
+    - "Am Ende bekamen alle Urkunden."
+  maengel:
+    - { frage: leser, satz: 4, text: "Mein Onkel läuft auch gern, aber nicht hier." }
+    - { frage: plan, satz: 5, text: "Ach ja, der Lauf begann übrigens erst, nachdem er vorbei war." }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Ein Onkel" }
+    - { frage: verstaendlich, satz: 3, text: "Die zweite, die führte, die Klasse, zweite führte." }
+    - { frage: beschreiben, satz: 3, text: "Die unglaublich tolle zweite Klasse führte sensationell." }
+    - { frage: bericht, satz: 4, text: "Stell dir vor, da knallt doch plötzlich der Stab auf den Boden!" }
+    - { frage: bericht, satz: 3, text: "Zuerst wird die zweite Klasse führen." }

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-schreiben-planen-beschreiben, first version
@@ -200,7 +200,7 @@ Jedes Kapitel endet mit einer offenen Aufgabe mit Checkliste und Musterlösung.
 - [x] Kapitel 4: Kopie Checkliste mit Mustertext und Mängelkatalog; ueberarbeiten/checkliste, ueberarbeiten/von-anderen.
 - [x] Kapitel 5: Zeichnung und Bildsaetze; beschreiben/gegenstand, beschreiben/person.
 - [x] Kapitel 6: Wegkarte; anleiten/weg, anleiten/vorgang.
-- [ ] Kapitel 7: Kopie Zeitstrahl mit Modus bericht; berichten/das-brauchst-du, berichten/w-fragen, berichten/sachlich.
+- [x] Kapitel 7: Kopie Zeitstrahl mit Modus bericht; berichten/das-brauchst-du, berichten/w-fragen, berichten/sachlich.
 - [ ] Zwei Prüfer (Kind, fachlich), dann Korrekturen, dann Fable-Prüfer nach Nachtrag 4, Korrekturen, die zwei Prüfer über geänderte Seiten.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

@@ -1,0 +1,121 @@
+# Zeitform eines Satzes und ob er in einen Bericht passt (generated sach-form). Für diese App geschrieben (CC BY 4.0).
+- {
+    satz: "Die Klasse ging zum Sportplatz.",
+    richtig: "Präteritum, passt",
+    w1: "Präsens, passt nicht",
+    m1: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Der Ball rollte ins Gras.",
+    richtig: "Präteritum, passt",
+    w1: "Präsens, passt nicht",
+    m1: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Mia sah den Fuchs.",
+    richtig: "Präteritum, passt",
+    w1: "Präsens, passt nicht",
+    m1: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Herr Yilmaz rief die Klasse.",
+    richtig: "Präteritum, passt",
+    w1: "Präsens, passt nicht",
+    m1: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Die Klasse geht zum Sportplatz.",
+    richtig: "Präsens, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Der Kürbis rollt die Stufen hinunter.",
+    richtig: "Präsens, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Wir sehen den Regenbogen.",
+    richtig: "Präsens, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Perfekt, passt nicht",
+    m2: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Ben hat um Hilfe gerufen.",
+    richtig: "Perfekt, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Präsens, passt nicht",
+    m2: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Der Ball ist ins Gras gerollt.",
+    richtig: "Perfekt, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Präsens, passt nicht",
+    m2: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Mia hat den Fuchs gesehen.",
+    richtig: "Perfekt, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Präsens, passt nicht",
+    m2: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w3: "Zukunft, passt nicht",
+    m3: "Die Zukunft erkennt man an „wird“ oder „werden“ mit Infinitiv. Ist das hier so?",
+  }
+- {
+    satz: "Die Klasse wird zum Sportplatz gehen.",
+    richtig: "Zukunft, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Präsens, passt nicht",
+    m2: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w3: "Perfekt, passt nicht",
+    m3: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+  }
+- {
+    satz: "Der Lauf wird um 11 Uhr beginnen.",
+    richtig: "Zukunft, passt nicht",
+    w1: "Präteritum, passt",
+    m1: "Die Verbform erzählt nicht von früher im Präteritum. Sieh sie dir noch einmal an.",
+    w2: "Präsens, passt nicht",
+    m2: "Präsens sagt, was jetzt geschieht. Such in der Verbform nach der Zeit.",
+    w3: "Perfekt, passt nicht",
+    m3: "Perfekt hat zwei Teile mit „haben“ oder „sein“ und einem Partizip. Ist das hier so?",
+  }

@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Präsens und Präteritum auf dem Zeitstrahl wiederholen.
+recap: deutsch/tempus-praesens-praeteritum
+scope: |
+  Wiederholung: Die Kinder erkennen Präsens und Präteritum und ordnen Sätze auf dem Zeitstrahl ein.
+blocks:
+  - type: section
+    id: regel
+    title: Jetzt oder vorher?
+    blocks:
+      - type: text
+        text: |
+          Das **Präsens** sagt, was jetzt ist oder immer gilt: „Ich laufe.“ Das **Präteritum** erzählt, was vorher war:
+          „Ich lief.“ In einem Bericht stehen die Verben im Präteritum.
+      - type: table
+        caption: Zwei Zeitformen
+        header: [Präsens, Präteritum]
+        rows:
+          - [er geht, er ging]
+          - [sie sieht, sie sah]
+          - [wir spielen, wir spielten]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: recap-strahl
+        component: Zeitstrahl
+        props:
+          modus: platz
+          plaetze: [vergangen, jetzt]
+          zeitformen: [praesens, praeteritum]
+          plaene: [zeit-ohne, zeit-akk]
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: zeitmeldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: "jetzt" }
+          rejected:
+            - { seed: 1, answer: "vergangen" }
+      - type: single-choice
+        id: recap-form
+        text: Welcher Satz steht im Präteritum?
+        options:
+          - text: "„Der Ball rollte auf die Straße.“"
+            correct: true
+            info: "„Rollte“ sagt, dass es vorher geschah."
+          - text: "„Der Ball rollt auf die Straße.“"
+            correct: false
+            info: "„Rollt“ ist Präsens: Es geschieht jetzt."
+          - text: "„Der Ball wird auf die Straße rollen.“"
+            correct: false
+            info: "Das ist Zukunft."
+          - text: "„Der Ball, rollen auf die Straße!“"
+            correct: false
+            info: "Hier steht kein gebeugtes Verb."
+        explanation: Das Präteritum erzählt von etwas, das vorher war.

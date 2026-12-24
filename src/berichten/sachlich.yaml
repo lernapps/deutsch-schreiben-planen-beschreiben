@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sachlich im Präteritum
+description: Einen Bericht sachlich und im Präteritum schreiben und prüfen.
+competencies: [bericht]
+scope: |
+  Die Kinder schreiben Berichte sachlich und im Präteritum, ohne Spannungsmittel und wörtliche Rede, und prüfen sie mit
+  der Checkliste.
+blocks:
+  - type: section
+    id: einstieg
+    title: Spannend oder sachlich?
+    blocks:
+      - type: text
+        text: Zwei Kinder schreiben über den Kürbis. Nur ein Text gehört in die Schülerzeitung als Bericht.
+      - type: single-choice
+        id: sach-einstieg
+        text: Welcher Text ist ein Bericht?
+        options:
+          - text: "„Um halb zehn stieß ein Ball den Kürbis an. Er rollte die Treppe hinunter.“"
+            correct: true
+            info: "Zeit, Ursache, Ablauf, ohne Gefühle."
+          - text: "„Plötzlich – oh nein! – flog ein Ball heran, und der arme Kürbis purzelte los.“"
+            correct: false
+            info: "Ausrufe und „armer Kürbis“ erzählen spannend."
+          - text: "„Stell dir vor, wie ich mich erschrocken habe, als der Kürbis losrollte!“"
+            correct: false
+            info: "Gefühle und „stell dir vor“ gehören nicht in einen Bericht."
+          - text: "„Ein Ball wird den Kürbis anstoßen und er rollt dann hinunter.“"
+            correct: false
+            info: "Das steht in der Zukunft, nicht im Präteritum."
+        explanation: Ein Bericht ist sachlich, in der Zeitfolge und im Präteritum.
+  - type: section
+    id: regel
+    title: Sachlich und im Präteritum
+    blocks:
+      - type: text
+        text: |
+          Ein Bericht ist **sachlich**: keine Ausrufe, keine Gefühle, keine Spannung. Er steht im **Präteritum**. Wer
+          etwas gesagt hat, schreibst du als Angabe: „Frau Sommer rief die Klasse.“
+      - type: table
+        caption: Erzählend oder sachlich
+        header: [Erzählend, Sachlich]
+        rows:
+          - ["„Oh nein, was für ein Schreck!“", "„Der Kürbis fiel hin.“"]
+          - ["„Plötzlich krachte es wie verrückt!“", "„Um halb zehn fiel der Kürbis.“"]
+          - ["„‚Halt!‘, schrie Ben.“", "„Ben rief die Lehrerin.“"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Sachlich, in der Zeitfolge, im Präteritum.
+
+              Typischer Fehler: Du schreibst wie eine spannende Geschichte.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: sach-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: sachlich
+          anzahl: 6
+          texte:
+            karte: Passt jeder Satz in einen Bericht?
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Sätze
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "sb2": "ja", "sb5": "nein", "sb8": "nein", "sb3": "ja", "sb7": "nein", "sb6": "nein" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "sb2": "nein", "sb5": "nein", "sb8": "nein", "sb3": "ja", "sb7": "nein", "sb6": "nein" },
+              }
+      - type: generated
+        id: sach-form
+        given:
+          a: { pick: 1, from: { data: praeteritum } }
+        task:
+          text: |
+            „{{a.satz}}“
+
+            In welcher Zeitform steht der Satz, und passt er so in einen Bericht?
+        answer:
+          value: a.richtig
+          compare:
+            { choice: ["Präteritum, passt", "Präsens, passt nicht", "Perfekt, passt nicht", "Zukunft, passt nicht"] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Sieh dir die Verbform an: ein Teil oder zwei Teile, mit „wird“?"
+      - type: vue-component
+        id: sach-pruefen
+        component: Checkliste
+        props:
+          bisKapitel: 7
+          auswahl: kuerbisbericht,sportbericht
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "plan": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "verstaendlich": { "urteil": "erfuellt" },
+                    "beschreiben": { "urteil": "erfuellt" },
+                    "bericht": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "plan": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "verstaendlich": { "urteil": "erfuellt" },
+                    "beschreiben": { "urteil": "erfuellt" },
+                    "bericht": { "urteil": "erfuellt" },
+                  },
+              }
+  - type: section
+    id: schreiben
+    title: Du berichtest
+    blocks:
+      - type: vue-component
+        id: sach-liste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 7
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die siebte Frage: Beantwortet mein Bericht die W-Fragen, sachlich, in zeitlicher Reihenfolge und im Präteritum?
+      - type: open-task
+        id: sach-bericht
+        task: |
+          Stell dir vor, du hast dir für die Schülerzeitung diese Notizen gemacht: *Freitag, 11 Uhr · Turnhalle ·
+          Staffellauf der Klassen · Klasse 2 führt · Staffelstab fällt · Klasse 1 gewinnt · Urkunden*. Schreib daraus
+          einen Bericht von fünf bis sieben Sätzen.
+        answer: [text, photo]
+        points:
+          - { text: "Die W-Fragen wer, was, wann und wo sind beantwortet.", source: /berichten/w-fragen/#regel }
+          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
+          - { text: "Sachlich und im Präteritum.", source: /berichten/sachlich/#regel }
+        solution: |
+          Am Freitag um 11 Uhr fand in der Turnhalle der Staffellauf der Klassen statt. Zuerst führte die zweite
+          Klasse. Dann fiel ihr der Staffelstab aus der Hand. So gewann die erste Klasse. Am Ende bekamen alle
+          Urkunden.

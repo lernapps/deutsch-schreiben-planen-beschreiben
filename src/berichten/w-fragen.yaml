@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: W-Fragen und Reihenfolge
+description: Ein Bericht beantwortet die W-Fragen und folgt der Zeit.
+competencies: [bericht]
+scope: |
+  Die Kinder beantworten in einem Bericht die W-Fragen (wer, was, wann, wo, wie, warum) und ordnen das Geschehen
+  in zeitlicher Folge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Kürbis rollt
+    blocks:
+      - type: text
+        text: |
+          Beim Herbstfest ist ein Kürbis über den Schulhof gerollt. Frau Sommer möchte wissen, was passiert ist.
+      - type: single-choice
+        id: w-einstieg
+        text: Welche Angabe braucht Frau Sommer am wenigsten?
+        options:
+          - text: Wann der Kürbis losgerollt ist.
+            correct: false
+            info: "Das gehört zum Ablauf."
+          - text: Wo er lag und wohin er rollte.
+            correct: false
+            info: "Ohne den Ort weiß sie nicht, was passiert ist."
+          - text: Wie sehr Ben den Kürbis mag.
+            correct: true
+            info: "Die Vorliebe gehört nicht zum Geschehen."
+          - text: Wer ihn angestoßen hat.
+            correct: false
+            info: "Das gehört zu „wer“."
+        explanation: Ein Bericht beantwortet die W-Fragen und lässt Unwichtiges weg.
+  - type: section
+    id: regel
+    title: Die W-Fragen
+    blocks:
+      - type: text
+        text: |
+          Ein **Bericht** sagt genau, was geschehen ist. Er beantwortet die **W-Fragen**: **Wer?** **Was?** **Wann?**
+          **Wo?** **Wie?** **Warum?** Dann folgt er der **Zeit**: zuerst, was zuerst geschah.
+      - type: table
+        caption: Die W-Fragen zum Kürbis
+        header: [W-Frage, Antwort]
+        rowHeaders: true
+        rows:
+          - [Wer, Ben]
+          - [Was, "Der Kürbis rollte die Treppe hinunter."]
+          - [Wann, um halb zehn]
+          - [Wo, auf dem Schulhof]
+          - [Wie, "schnell, Stufe für Stufe"]
+          - [Warum, "Ein Ball stieß ihn an."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              W-Fragen klären, dann nach der Zeit ordnen.
+
+              Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: w-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: w-fragen
+          anzahl: 6
+          texte:
+            karte: Welche W-Frage beantwortet die Angabe?
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Ordne jede Angabe zu. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Angaben
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "wf6": "wo", "wf8": "warum", "wf4": "wann", "wf3": "wann", "wf2": "wer", "wf9": "warum" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "wf6": "warum", "wf8": "warum", "wf4": "wann", "wf3": "wann", "wf2": "wer", "wf9": "warum" },
+              }
+      - type: vue-component
+        id: w-bericht
+        component: Zeitstrahl
+        props:
+          modus: bericht
+          plaetze: [vergangen]
+          zeitformen: [praeteritum]
+          plaene: [zeit-akk]
+          berichte: { data: berichte }
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: zeitmeldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: "k1,k2,k3,k4,k5" }
+          rejected:
+            - { seed: 1, answer: "k5,k3,k4,k1,k2" }
+      - type: single-choice
+        id: w-fehlt
+        text: |
+          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Er rollte hinunter.“ Welche W-Frage bleibt offen?
+        options:
+          - text: Wann ist das passiert?
+            correct: true
+            info: "Keine Angabe zur Zeit."
+          - text: Wer hat den Kürbis hingestellt?
+            correct: false
+            info: "Ben steht da."
+          - text: Was geschah mit dem Kürbis?
+            correct: false
+            info: "Er rollte hinunter."
+          - text: Wodurch bewegte er sich?
+            correct: false
+            info: "Ein Ball traf ihn."
+        explanation: Prüf jede W-Frage einzeln.
+      - type: open-task
+        id: w-notizen
+        task: |
+          Stell dir vor, du hast dir diese Notizen gemacht: *Mittwoch · große Pause · Schulhof · Fußball in die
+          Regenrinne · Herr Yilmaz · Leiter · Ball wieder da*. Schreib in Stichworten die Antworten auf die W-Fragen und
+          ordne die Geschehnisse nach der Zeit.
+        answer: [text, photo]
+        points:
+          - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
+          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
+        solution: |
+          **Wer:** Herr Yilmaz und die Kinder · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
+          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da.
