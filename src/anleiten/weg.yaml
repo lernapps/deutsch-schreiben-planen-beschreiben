@@ -1,0 +1,161 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wege beschreiben
+description: Einen Weg mit Richtungen und Orten so beschreiben, dass jemand ihn findet.
+competencies: [wegbeschreibung]
+scope: |
+  Die Kinder beschreiben einen Weg in sinnvoller Reihenfolge mit Richtungen (links, rechts, geradeaus), Orientierungs-
+  punkten und Ortsangaben, aus der Laufrichtung des Gehenden.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie kommt Ali zum Fest?
+    blocks:
+      - type: text
+        text: Ali ist neu in der Stadt und sucht die Geburtstagsfeier.
+      - type: single-choice
+        id: weg-einstieg
+        text: Welche Wegbeschreibung hilft Ali am meisten?
+        options:
+          - text: "„Geh geradeaus bis zur Kirche und bieg dort links ab. Das Haus mit dem roten Tor ist es.“"
+            correct: true
+            info: "Richtung, Ort und Ziel stehen da, in der Reihenfolge, in der Ali sie braucht."
+          - text: "„Geh einfach dahin, wo wir immer sind. Du kennst dich ja hier schon ein bisschen aus.“"
+            correct: false
+            info: "Ali ist neu und kennt nichts."
+          - text: "„Vorbei an ein paar Häusern, irgendwann abbiegen und dann noch ein Stück weitergehen.“"
+            correct: false
+            info: "Ali weiß nicht, wo er abbiegen soll."
+          - text: "„Geh geradeaus bis zur Kirche und bieg dort ab. Das Haus mit dem roten Tor ist es dann.“"
+            correct: false
+            info: "Fast alles da, nur nicht, ob links oder rechts."
+        explanation: Eine Wegbeschreibung nennt Richtungen und Orte in der richtigen Reihenfolge.
+  - type: section
+    id: regel
+    title: Richtung und Ort
+    blocks:
+      - type: text
+        text: |
+          Sag immer, **wohin** (links, rechts, geradeaus) und **woran** man es erkennt (ein Ort, an dem man steht oder
+          vorbeikommt). Links und rechts gelten aus der Sicht der Person, die geht.
+      - type: example
+        title: Vom Start zum Ziel
+        blocks:
+          - type: text
+            text: |
+              „Geh geradeaus bis zum Brunnen. Bieg dort rechts ab. Geh bis zur Schule. Gleich danach steht dein Ziel
+              auf der linken Seite.“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Satz, ein Schritt. Nenne Orte, die man sehen kann. Denk dich in die Person hinein: Sie schaut in die
+              Richtung, in die sie geht.
+
+              Typischer Fehler: links und rechts von oben auf den Plan gesehen.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: weg-ort
+        text: "Welcher Satz hilft jemandem, der die Stadt nicht kennt, am besten?"
+        options:
+          - text: "„Bieg beim gelben Briefkasten links ab.“"
+            correct: true
+            info: "Richtung und ein Ort, den man sehen kann."
+          - text: "„Bieg da hinten irgendwo links ab.“"
+            correct: false
+            info: "Woran erkennt man die Stelle?"
+          - text: "„Bieg bei Oma Ernas Lieblingsplatz links ab.“"
+            correct: false
+            info: "Den Platz kennt nur, wer Oma Erna kennt."
+          - text: "„Bieg nach einer Weile links ab.“"
+            correct: false
+            info: "Wie lang ist eine Weile?"
+        explanation: "Nenne Orte, die man sehen kann."
+      - type: vue-component
+        id: weg-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: weg-fest,weg-bus
+          texte:
+            frage: Bring die Sätze mit den Pfeilen in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - { seed: 1, answer: ["wb1", "wb2", "wb3", "wb4", "wb5"] }
+          rejected:
+            - { seed: 1, answer: ["wb5", "wb2", "wb4", "wb3", "wb1"] }
+      - type: vue-component
+        id: weg-karte
+        component: Wegkarte
+        props:
+          orte: { data: orte }
+          texte:
+            frage: Der Weg ist eingezeichnet. Er beginnt am Start und geht zuerst nach oben. Welcher Satz passt nicht zum Weg?
+            start: Start
+            geh: Geh geradeaus
+            links: links
+            rechts: rechts
+            abbiegen: "Bieg dort {richtung} ab."
+            ziel: "Geh geradeaus. Am Ende ist {ort}."
+            meldung: "Satz {n} passt zum Weg. Geh den Weg mit dem Finger nach und denk dich in die Person hinein: Wohin schaust du?"
+            unbeantwortet: Wähle den Satz, der nicht passt. Dann kannst du prüfen.
+            karte: "Stadtplan mit Straßen: {orte}"
+
+        examples:
+          accepted:
+            - { seed: 1, answer: 4 }
+          rejected:
+            - { seed: 1, answer: 5 }
+      - type: single-choice
+        id: weg-drehung
+        text: |
+          Dein Freund geht auf dem Plan von oben nach unten. Er soll an der nächsten Kreuzung dorthin, wo auf dem Plan
+          rechts ist. Was sagst du?
+        options:
+          - text: "„Bieg dort links ab.“"
+            correct: true
+            info: "Wer nach unten geht, hat die rechte Seite des Plans zu seiner Linken."
+          - text: "„Bieg dort rechts ab.“"
+            correct: false
+            info: "Stell dich mit dem Gesicht nach unten: Welche Hand zeigt dann nach rechts auf dem Plan?"
+          - text: "„Geh dort geradeaus.“"
+            correct: false
+            info: "Geradeaus führt weiter nach unten."
+          - text: "„Bieg dort nach unten ab.“"
+            correct: false
+            info: "Nach unten geht er schon. Er braucht links oder rechts."
+        explanation: Die Richtung gilt aus der Laufrichtung, nicht aus der Sicht auf den Plan.
+  - type: section
+    id: schreiben
+    title: Du beschreibst einen Weg
+    blocks:
+      - type: vue-component
+        id: weg-liste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 6
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die sechste Frage: Kann jemand meinen Weg oder Vorgang Schritt für Schritt nachgehen, ohne zu fragen?
+      - type: open-task
+        id: weg-eigener
+        task: |
+          Beschreibe einem neuen Kind den Weg von eurem Klassenzimmer zur Turnhalle oder von deiner Haustür zur
+          nächsten Haltestelle. Schreib vier bis sechs Sätze.
+        answer: [text, photo]
+        points:
+          - { text: "Jeder Schritt nennt eine Richtung oder einen Ort.", source: /anleiten/weg/#regel }
+          - { text: "Die Sätze stehen in der Reihenfolge des Weges.", source: /anleiten/weg/#regel }
+          - { text: "Wer den Ort nicht kennt, findet ihn.", source: /ziel/wer-liest/#regel }
+        solution: |
+          Verlass das Klassenzimmer und geh nach rechts bis zur Treppe. Geh die Treppe hinunter ins Erdgeschoss. Bieg
+          dort links ab und geh an der Bücherei vorbei. Die Turnhalle ist die große Tür am Ende des Gangs.

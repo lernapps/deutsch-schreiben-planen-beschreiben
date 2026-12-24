@@ -1,0 +1,90 @@
+# Ein Satz mit Mangel und die Frage, an der er durchfällt (generated checkliste-frage). Für diese App geschrieben
+# (CC BY 4.0). Vier Fragen, je zwei Sätze.
+- {
+    leser: die Schulleiterin,
+    satz: "Na, was geht? Wir wollen die Aula.",
+    frage: "Leser und Ziel",
+    w1: "Plan",
+    m1: "Frag: Steht der Satz an der richtigen Stelle im Text?",
+    w2: "Überschrift",
+    m2: "Frag: Sagt die Überschrift, worum es im ganzen Text geht?",
+    w3: "verständlich, ohne Wiederholung",
+    m3: "Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft?",
+  }
+- {
+    leser: die Eltern,
+    satz: "Mein Fahrrad hat eine neue Klingel.",
+    frage: "Leser und Ziel",
+    w1: "Plan",
+    m1: "Frag: Steht der Satz an der richtigen Stelle im Text?",
+    w2: "Überschrift",
+    m2: "Frag: Sagt die Überschrift, worum es im ganzen Text geht?",
+    w3: "verständlich, ohne Wiederholung",
+    m3: "Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft?",
+  }
+- {
+    leser: die Schülerzeitung,
+    satz: "Warum wir losgingen, steht ganz unten, nach dem Heimweg.",
+    frage: "Plan",
+    w1: "Leser und Ziel",
+    m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
+    w2: "Überschrift",
+    m2: "Frag: Sagt die Überschrift, worum es im ganzen Text geht?",
+    w3: "verständlich, ohne Wiederholung",
+    m3: "Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft?",
+  }
+- {
+    leser: die Eltern,
+    satz: "Nach dem Gruß: Das Fest ist übrigens in der Aula.",
+    frage: "Plan",
+    w1: "Leser und Ziel",
+    m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
+    w2: "Überschrift",
+    m2: "Frag: Sagt die Überschrift, worum es im ganzen Text geht?",
+    w3: "verständlich, ohne Wiederholung",
+    m3: "Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft?",
+  }
+- {
+    leser: die Eltern,
+    satz: "Ganz oben steht groß „Die Kuchentheke“, darunter lädt der Text zum ganzen Sommerfest ein.",
+    frage: "Überschrift",
+    w1: "Leser und Ziel",
+    m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
+    w2: "Plan",
+    m2: "Frag: Steht der Satz an der richtigen Stelle im Text?",
+    w3: "verständlich, ohne Wiederholung",
+    m3: "Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft?",
+  }
+- {
+    leser: die Klasse,
+    satz: "Ganz oben steht groß „Der Staffelstab“, darunter berichtet der Text vom ganzen Sporttag.",
+    frage: "Überschrift",
+    w1: "Leser und Ziel",
+    m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
+    w2: "Plan",
+    m2: "Frag: Steht der Satz an der richtigen Stelle im Text?",
+    w3: "verständlich, ohne Wiederholung",
+    m3: "Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft?",
+  }
+- {
+    leser: ein neues Kind,
+    satz: "Ben gab Ali das Buch, weil er es ihm geben wollte, als er es hatte.",
+    frage: "verständlich, ohne Wiederholung",
+    w1: "Leser und Ziel",
+    m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
+    w2: "Plan",
+    m2: "Frag: Steht der Satz an der richtigen Stelle im Text?",
+    w3: "Überschrift",
+    m3: "Frag: Sagt die Überschrift, worum es im ganzen Text geht?",
+  }
+- {
+    leser: die Eltern,
+    satz: "Der Ausflug war schön, und der Ausflug war lang, und der Ausflug war gut.",
+    frage: "verständlich, ohne Wiederholung",
+    w1: "Leser und Ziel",
+    m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
+    w2: "Plan",
+    m2: "Frag: Steht der Satz an der richtigen Stelle im Text?",
+    w3: "Überschrift",
+    m3: "Frag: Sagt die Überschrift, worum es im ganzen Text geht?",
+  }

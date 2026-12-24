@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gliedern
+description: Einen Text mit Absätzen und Überschrift übersichtlich machen.
+competencies: [textverarbeitung]
+scope: |
+  Die Kinder gliedern einen Text in Absätze nach Gedanken, wählen eine passende Überschrift und kennen die Befehle zum
+  Ausschneiden, Kopieren, Einfügen und Rückgängigmachen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Block ohne Pause
+    blocks:
+      - type: text
+        text: |
+          Ben tippt: „Wir backen Bananenbrot für Riesen. Man braucht 100 Bananen. Zuerst zerdrückst du sie. Dann kommt das
+          Mehl dazu. Der Ofen muss so groß wie ein Schulbus sein. Guten Appetit!“
+      - type: single-choice
+        id: gliedern-einstieg
+        text: "Was macht Bens Text am schnellsten übersichtlich?"
+        options:
+          - text: "Eine Überschrift und für jeden Gedanken einen neuen Absatz."
+            correct: true
+            info: "So sieht man, worum es geht und was zusammengehört."
+          - text: "Jeden Satz in eine eigene Zeile, mit etwas Abstand dazwischen."
+            correct: false
+            info: "Dann sieht man nicht, was zusammengehört."
+          - text: "Die wichtigsten Wörter in jedem Satz fett hervorheben."
+            correct: false
+            info: "Das ordnet den Text nicht."
+          - text: "Eine größere Schrift und breitere Ränder an beiden Seiten."
+            correct: false
+            info: "Lesbarer vielleicht, aber nicht geordnet."
+        explanation: "Überschrift und Absätze zeigen den Aufbau."
+  - type: section
+    id: regel
+    title: Neuer Gedanke, neuer Absatz
+    blocks:
+      - type: text
+        text: |
+          Station 3 ist das **Schreiben**: Aus jedem Stichwort deines Plans wird ein Satz oder mehrere. Am Rechner gliederst du mit zwei Mitteln: Die **Überschrift** sagt, worum es geht. Ein **Absatz** hält
+          zusammen, was zu einem Gedanken gehört.
+
+          So teilst du Bens Text: erst die Zutaten, dann die Schritte, am Ende den Gruß.
+      - type: table
+        caption: Befehle, die du in jedem Textprogramm findest
+        header: [Du willst, Befehl]
+        rowHeaders: true
+        rows:
+          - [einen Satz an eine andere Stelle setzen, "Ausschneiden, dann Einfügen"]
+          - [einen Satz ein zweites Mal nutzen, "Kopieren, dann Einfügen"]
+          - [etwas wegnehmen, "Löschen"]
+          - [den letzten Schritt ungeschehen machen, "Rückgängig"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Neuer Gedanke, neuer Absatz. Die Überschrift passt zum ganzen Text.
+
+              Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zusammengehört.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: gliedern-befehl
+        text: Welcher Befehl passt zu jedem Wunsch?
+        pairs:
+          - { left: "Du hast den Gruß ganz oben getippt, er gehört ans Ende.", right: "Ausschneiden, dann Einfügen" }
+          - { left: "Die Grußzeile brauchst du auch in einem zweiten Brief.", right: "Kopieren, dann Einfügen" }
+          - { left: Ein überflüssiger Satz soll weg., right: Löschen }
+          - { left: Du hast versehentlich etwas gelöscht., right: Rückgängig }
+        explanation: Ausschneiden und Einfügen verschiebt Text, Kopieren und Einfügen verdoppelt ihn.
+      - type: single-choice
+        id: gliedern-ueberschrift
+        text: "Ein Text erzählt, wie die Klasse am Vormittag um die Wette lief, Bälle weit warf und am Ende Urkunden bekam. Welche Überschrift passt zum ganzen Text?"
+        options:
+          - text: "Unser Sporttag"
+            correct: true
+            info: "Sie umfasst Laufen, Werfen und Urkunden."
+          - text: "Der Wettlauf"
+            correct: false
+            info: "Das ist nur ein Teil."
+          - text: "Ein Vormittag"
+            correct: false
+            info: "Sagt nicht, worum es geht."
+          - text: "Urkunden für alle"
+            correct: false
+            info: "Das ist nur der Schluss."
+        explanation: "Die Überschrift passt zum ganzen Text, nicht zu einem Absatz."
+      - type: vue-component
+        id: gliedern-feld
+        component: Schreibfeld
+        props:
+          blaetter: { data: schreibfeld }
+          auswahl: ausflug,fest,hamster
+          texte:
+            ueberschrift: Überschrift wählen
+            absatz: Absatz vor diesem Satz setzen
+            keinAbsatz: Absatz vor diesem Satz entfernen
+            fett: fett
+            kursiv: kursiv
+            normal: normal
+            werkzeug: Werkzeug
+            rueckgaengig: Rückgängig
+            zuViel: "Vor diesem Satz braucht es keinen Absatz, er gehört noch zum Gedanken davor: {satz}"
+            zuWenig: "Es fehlt noch ein Absatz. Lies Satz für Satz: Wo beginnt etwas Neues?"
+            stil: "„{wort}“: {hinweis}"
+            unbeantwortet: Setz die Absätze und wähle eine Überschrift. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - { seed: 1, answer: { "absaetze": [1, 3, 5], "ueberschrift": 0, "stile": {} } }
+          rejected:
+            - { seed: 1, answer: { "absaetze": [3, 5], "ueberschrift": 0, "stile": {} } }
+      - type: single-choice
+        id: gliedern-zuviel
+        text: "„Wir kochten Nudeln. Dazu gab es Soße aus Tomaten. Nach dem Essen spielten wir Fangen.“ Wo beginnt ein neuer Absatz?"
+        options:
+          - text: "Vor „Nach dem Essen“, denn dort beginnt etwas Neues."
+            correct: true
+            info: "Kochen und Soße gehören zusammen, das Spielen nicht."
+          - text: "Vor „Dazu“, denn jeder Satz bekommt seinen Absatz."
+            correct: false
+            info: "Die Soße gehört noch zum Essen."
+          - text: "Vor „Dazu“ und vor „Nach“, dann sind es drei."
+            correct: false
+            info: "Nicht jeder Satz ist ein neuer Gedanke."
+          - text: "Nirgends, denn alles geschah am selben Tag."
+            correct: false
+            info: "Essen und Spielen sind zwei Gedanken."
+        explanation: "Neuer Gedanke, neuer Absatz, nicht neuer Satz."
+  - type: section
+    id: schreiben
+    title: Du bist dran
+    blocks:
+      - type: open-task
+        id: gliedern-eigener
+        task: "Stell dir vor, du hast diese Notizen für einen Zettel an die neue Klasse: *Aquarium · Fische füttern · einmal am Tag · Montags Wasser prüfen · nicht an die Scheibe klopfen*. Schreib den Zettel mit Überschrift und zwei Absätzen."
+        answer: [text, photo]
+        points:
+          - { text: "Die Überschrift sagt, worum es geht.", source: /rechner/gliedern/#regel }
+          - { text: "Jeder Absatz hält zusammen, was zu einem Gedanken gehört.", source: /rechner/gliedern/#regel }
+        solution: "**Unsere Fische**\n\nWir füttern die Fische einmal am Tag. Montags prüfen wir das Wasser.\n\nBitte klopft nicht an die Scheibe."

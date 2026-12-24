@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Formatieren und bearbeiten
+description: Sparsam hervorheben und einen Text am Rechner überarbeiten.
+competencies: [textverarbeitung]
+scope: |
+  Die Kinder heben nur das Wichtige fett oder kursiv hervor und räumen überladene Texte auf. Sie probieren Befehle in
+  einem Textprogramm selbst aus.
+blocks:
+  - type: section
+    id: einstieg
+    title: Alles schreit
+    blocks:
+      - type: text
+        text: |
+          Mias Aushang: „**KOMMT** **ALLE** *am* **Freitag** *um* **15 Uhr** **in** **die** *Aula*!“
+      - type: single-choice
+        id: formatieren-einstieg
+        text: "Warum findet der Leser auf Mias Aushang nichts schnell?"
+        options:
+          - text: "Weil so viel hervorgehoben ist, dass nichts mehr auffällt."
+            correct: true
+            info: "Hervorheben wirkt nur, wenn es selten ist."
+          - text: "Weil fett und kursiv gemischt sind. Alles sollte fett sein."
+            correct: false
+            info: "Was überall fett ist, fällt nirgends auf."
+          - text: "Weil Tag, Uhrzeit und Ort hervorgehoben sind statt normal."
+            correct: false
+            info: "Genau diese Angaben sucht der Leser."
+          - text: "Weil der Aushang nur aus einem Satz besteht statt aus vielen."
+            correct: false
+            info: "Mehr Text macht das Suchen schwerer."
+        explanation: "Was überall fett ist, fällt nirgends auf."
+  - type: section
+    id: regel
+    title: Weniger ist mehr
+    blocks:
+      - type: text
+        text: |
+          **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
+          für Titel von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
+      - type: example
+        title: Vorher und nachher
+        blocks:
+          - type: text
+            text: |
+              Vorher: „**Kommt** **alle** **am** **Freitag** **in** **die** **Aula**!“
+
+              Nachher: „Kommt alle am **Freitag** in die **Aula**!“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Hebe nur das hervor, was der Leser suchen wird.
+
+              Typischer Fehler: Mehr Fett und mehr Schriftarten machen den Text „schöner“.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: generated
+        id: formatieren-stil
+        given:
+          a: { pick: 1, from: { data: hervorheben } }
+        task:
+          text: |
+            Auf einem Zettel an die Eltern steht: „{{a.satz}}“
+
+            Wie schreibst du „{{a.wort}}“?
+        answer:
+          value: a.stil
+          compare: { choice: [fett, kursiv, normal] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+        hint: Sucht der Leser das Wort, ist es ein Titel, oder ist es nur ein Füllwort?
+      - type: single-choice
+        id: formatieren-schrift
+        text: "Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?"
+        options:
+          - text: "Nimm eine Schrift und hebe nur das Gesuchte fett hervor."
+            correct: true
+            info: "So findet der Leser Tag, Uhrzeit und Ort."
+          - text: "Nimm zwei Schriften: eine für den Gruß, eine für den Rest."
+            correct: false
+            info: "Auch die zweite Schrift hilft niemandem beim Finden."
+          - text: "Schreib lieber alles fett, dann braucht es nur eine Schrift."
+            correct: false
+            info: "Was überall fett ist, fällt nirgends auf."
+          - text: "Schreib jede Zeile kursiv, das wirkt besonders festlich."
+            correct: false
+            info: "Kursiv ist für Titel."
+        explanation: "Eine Schrift reicht."
+      - type: ordering
+        id: formatieren-verschieben
+        text: Der Satz mit der Uhrzeit steht zu weit unten. Bring die Schritte zum Verschieben ohne Neutippen in die richtige Reihenfolge.
+        items:
+          - Den Satz markieren.
+          - Den Satz ausschneiden.
+          - An die neue Stelle klicken.
+          - Den Satz einfügen.
+        explanation: Ausschneiden nimmt den Satz mit, Einfügen setzt ihn an der neuen Stelle wieder ein.
+      - type: vue-component
+        id: formatieren-feld
+        component: Schreibfeld
+        props:
+          blaetter: { data: schreibfeld }
+          auswahl: stil-fest,stil-ausflug
+          texte:
+            ueberschrift: Überschrift wählen
+            absatz: Absatz vor diesem Satz setzen
+            keinAbsatz: Absatz vor diesem Satz entfernen
+            fett: fett
+            kursiv: kursiv
+            normal: normal
+            werkzeug: Stil wählen, dann ein umrandetes Wort antippen
+            rueckgaengig: Rückgängig
+            zuViel: "{satz}"
+            zuWenig: ""
+            stil: "„{wort}“ stimmt noch nicht. {hinweis}"
+            unbeantwortet: Ändere die Wörter, die nicht passen. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "absaetze": [],
+                    "ueberschrift": -1,
+                    "stile": { "0": "normal", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "absaetze": [],
+                    "ueberschrift": -1,
+                    "stile": { "0": "fett", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
+                  },
+              }
+      - type: single-choice
+        id: formatieren-grenzfall
+        text: "Auf einem Zettel ist noch nichts fett. Der Treffpunkt wurde geändert: statt am Bahnhof jetzt am Rathaus. Was hebst du hervor?"
+        options:
+          - text: "Nur „am Rathaus“, denn das muss jeder sofort sehen."
+            correct: true
+            info: "Fett zeigt das, was der Leser sucht und nicht verpassen darf."
+          - text: "Den ganzen Satz über den Treffpunkt und den Gruß."
+            correct: false
+            info: "Je mehr fett ist, desto weniger fällt auf."
+          - text: "„Bahnhof“ und „Rathaus“, denn beides sind Orte."
+            correct: false
+            info: "Wer nur die fetten Wörter liest, geht vielleicht zum Bahnhof."
+          - text: "Nichts, denn fett sind nur Tage und Uhrzeiten."
+            correct: false
+            info: "Auch ein Ort kann die gesuchte Angabe sein."
+        explanation: "Frag: Was muss mein Leser finden?"
+  - type: section
+    id: schreiben
+    title: Probier es im Programm
+    blocks:
+      - type: text
+        text: Die dritte Frage der Checkliste prüft Überschrift und Absätze.
+      - type: vue-component
+        id: formatieren-checkliste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 3
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Folgt mein Text meinem Plan? 3. Zeigen
+          Überschrift und Absätze meinen Plan?
+      - type: open-task
+        id: formatieren-programm
+        task: |
+          Stell dir vor, du hast dir für eine Einladung an die Nachbarn diese Notizen gemacht: *Sommerfest ·
+          Samstag, 6. Juni · ab 14 Uhr · Schulhof · Kuchen mitbringen · Theaterstück „Der Fuchs und die Trauben“*.
+          Schreib die Einladung in einem Textprogramm (oder auf Papier). Gib ihr eine Überschrift, gliedere sie in
+          Absätze und hebe sparsam hervor. Verschiebe dabei einen Satz mit Ausschneiden und Einfügen.
+        answer: [text, photo]
+        points:
+          - { text: "Überschrift und Absätze zeigen, was zusammengehört.", source: /rechner/gliedern/#regel }
+          - {
+              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen).",
+              source: /rechner/formatieren/#regel,
+            }
+          - { text: "Die Einladung sagt den Nachbarn, was sie tun sollen.", source: /ziel/wer-liest/#regel }
+        solution: |
+          **Einladung zum Sommerfest**
+
+          Liebe Nachbarn, wir laden Sie herzlich ein!
+
+          Das Fest ist am **Samstag, 6. Juni**, ab **14 Uhr** auf dem **Schulhof**. Wir spielen *Der Fuchs und die
+          Trauben*.
+
+          Bitte bringen Sie einen Kuchen mit.

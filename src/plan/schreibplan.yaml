@@ -1,0 +1,220 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Schreibplan
+description: Ideen in eine Reihenfolge mit Anfang, Mitte und Schluss bringen.
+competencies: [schreibplan]
+scope: |
+  Die Kinder bringen die Ideen in eine Reihenfolge und halten sie in einem Schreibplan mit Anfang, Mitte und Schluss in
+  Stichworten fest. Sie folgen dem Plan beim Schreiben.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Text springt hin und her
+    blocks:
+      - type: text
+        text: |
+          Anton hat geschrieben: „Wir haben eine Fuchsspur gesehen. Am Abend waren wir zu Hause. Morgens fuhren wir mit
+          dem Bus los. Die Spur führte zum Bach. Im Bus haben wir gesungen.“
+      - type: single-choice
+        id: plan-einstieg
+        text: "Was hätte Anton vor dem Schreiben helfen können?"
+        options:
+          - text: "Ein Plan, in dem die Ideen in der Reihenfolge des Tages stehen."
+            correct: true
+            info: "Mit dem Plan weiß er, was zuerst kommt und was zusammengehört."
+          - text: "Wörter wie „zuerst“ und „dann“ am Anfang von jedem Satz."
+            correct: false
+            info: "Die Sätze stünden trotzdem in der falschen Reihenfolge."
+          - text: "Eine Mindmap, in der alle seine Ideen zum Ausflug gesammelt sind."
+            correct: false
+            info: "Sie sammelt, legt aber keine Reihenfolge fest."
+          - text: "Mehr Absätze, sodass jeder Satz für sich allein steht."
+            correct: false
+            info: "Absätze ordnen nichts um."
+        explanation: "Ein Plan hält die Reihenfolge fest, bevor du Sätze schreibst."
+  - type: section
+    id: regel
+    title: Anfang, Mitte, Schluss
+    blocks:
+      - type: text
+        text: |
+          Nach dem Sammeln ordnest du die Ideen. Dein **Schreibplan** hat drei Teile. Du schreibst nur Stichworte, noch
+          keine ganzen Sätze.
+      - type: definition
+        term: Schreibplan
+        explanation: Ein Schreibplan hält in Stichworten fest, was du in welcher Reihenfolge schreibst.
+      - type: table
+        caption: Der Plan für den Ausflug in den Wald
+        header: [Teil, Was steht darin, Stichworte]
+        rowHeaders: true
+        rows:
+          - [Anfang, "wer, wann, wohin", "Klasse, Dienstag, Waldausflug"]
+          - [Mitte, "das Wichtigste, der Reihe nach", "Busfahrt – Fuchsspur – Picknick"]
+          - [Schluss, "wie es endet", "Rückfahrt, Fazit"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ordne nach der Zeit oder nach Gruppen. Schreib dann deinen Text Punkt für Punkt nach dem Plan.
+
+              Typischer Fehler: Du schreibst ganze Sätze in den Plan und hast damit schon den Text geschrieben.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: plan-stichwort
+        text: "Welcher Eintrag passt gut in einen Schreibplan?"
+        options:
+          - text: "Auf der Rückfahrt sangen wir im Bus ein Lied."
+            correct: false
+            info: "Das ist schon ein fertiger Satz. Im Plan stehen Stichworte."
+          - text: "Rückfahrt: müde, Lied im Bus"
+            correct: true
+            info: "Kurz, und du weißt, was du erzählen willst."
+          - text: "Die Rückfahrt und alles, was da war"
+            correct: false
+            info: "Damit weißt du beim Schreiben nicht, was kommt."
+          - text: "Rückfahrt: schön, toll, super"
+            correct: false
+            info: "Das sind Meinungen. Was ist geschehen?"
+        explanation: "Im Plan stehen Stichworte, die sagen, was passiert."
+      - type: vue-component
+        id: plan-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: plan-wald,plan-fest,plan-tier
+          texte:
+            frage: Bring die Punkte mit den Pfeilen in die Reihenfolge des Plans.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Punkte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - { seed: 1, answer: ["f1", "f2", "f3", "f4", "f5"] }
+          rejected:
+            - { seed: 1, answer: ["f5", "f2", "f4", "f3", "f1"] }
+      - type: vue-component
+        id: plan-teile
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: plan-teile
+          anzahl: 6
+          texte:
+            karte: In welchen Teil des Plans gehört das Stichwort?
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            unbeantwortet: Ordne jedes Stichwort einem Teil zu. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Stichworte
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "pt5": "mitte",
+                    "pt2": "anfang",
+                    "pt7": "schluss",
+                    "pt8": "anfang",
+                    "pt6": "schluss",
+                    "pt3": "mitte",
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "pt5": "anfang",
+                    "pt2": "anfang",
+                    "pt7": "schluss",
+                    "pt8": "anfang",
+                    "pt6": "schluss",
+                    "pt3": "mitte",
+                  },
+              }
+      - type: vue-component
+        id: plan-fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station gehört jeder Schritt? Tippe zuerst eine Karte an, dann eine Station.
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "An Station {ziel} liegt jetzt: {karte}"
+            zurueck: "Wieder bei den Schritten: {karte}"
+            falsch: "Frag dich, wann du diesen Schritt machst: vor dem Planen, beim Planen, beim Schreiben oder beim Prüfen? Er passt nicht zu Station {gewaehltNr}, {gewaehltName}: {karte}"
+            unbeantwortet: Leg jeden Schritt an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - { seed: 1, answer: { "st-k7": 4, "st-k4": 2, "st-k8": 3, "st-k1": 1, "st-k6": 3 } }
+          rejected:
+            - { seed: 1, answer: { "st-k7": 1, "st-k4": 2, "st-k8": 3, "st-k1": 1, "st-k6": 3 } }
+      - type: single-choice
+        id: plan-grenzfall
+        text: "Du stellst in der Schülerzeitung euren neuen Klassenraum vor: Leseecke, Pflanzenregal, Tafelwand. Nichts davon geschah nacheinander. Wie ordnest du die Mitte deines Plans?"
+        options:
+          - text: "Nach dem Raum: einmal hindurch, von der Tür bis zum Fenster."
+            correct: true
+            info: "Ohne Zeitfolge hilft eine andere Ordnung, die der Leser nachgehen kann."
+          - text: "In der Reihenfolge, in der mir die Dinge gerade eingefallen sind."
+            correct: false
+            info: "Das ist deine Reihenfolge, nicht die des Lesers."
+          - text: "Gar nicht: Ohne Zeitfolge braucht die Mitte keine Ordnung."
+            correct: false
+            info: "Dann springt der Text."
+          - text: "Das Schönste an den Anfang und den ganzen Rest an den Schluss."
+            correct: false
+            info: "Am Anfang steht, worum es geht, und die Mitte wäre leer."
+        explanation: "Ein Plan ordnet auch Dinge, die nicht nacheinander geschehen."
+  - type: section
+    id: schreiben
+    title: Du planst
+    blocks:
+      - type: text
+        text: Die zweite Frage der Checkliste prüft, ob dein Text deinem Plan folgt.
+      - type: vue-component
+        id: plan-checkliste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 2
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu? 2. Folgt mein Text meinem Plan, mit Anfang, Mitte und Schluss?
+      - type: open-task
+        id: plan-eigener
+        task: |
+          Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Stell dir vor, du hast dir diese
+          Notizen gemacht: *Picknick · neue Jacke · zurück um 14 Uhr · Regenschauer · Treffpunkt Schule, 8 Uhr ·
+          Unterstand · Wanderweg am Bach*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die
+          Eltern nicht brauchen.
+        answer: [text, photo]
+        points:
+          - { text: "Der Plan hat Anfang, Mitte und Schluss.", source: /plan/schreibplan/#regel }
+          - { text: "Die Punkte stehen in einer sinnvollen Reihenfolge.", source: /plan/schreibplan/#regel }
+          - { text: "Was nicht zum Ziel passt, ist gestrichen.", source: /plan/sammeln/#regel }
+          - { text: "Der Plan hat Stichworte, keine ganzen Sätze.", kind: form }
+        solution: |
+          **Anfang:** Wandertag, 8 Uhr, Treffpunkt Schule
+
+          **Mitte:** Weg am Bach – Regenschauer – Unterstand – Picknick
+
+          **Schluss:** 14 Uhr zurück
+
+          *Gestrichen:* die neue Jacke. Sie sagt den Eltern nichts über den Wandertag.

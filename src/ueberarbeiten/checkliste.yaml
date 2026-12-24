@@ -1,0 +1,206 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mit der Checkliste prüfen
+description: Einen Text Frage für Frage prüfen und verbessern.
+competencies: [texte-ueberarbeiten]
+scope: |
+  Die Kinder prüfen Texte Frage für Frage mit der Checkliste, zeigen die Stelle, die nicht passt, und wählen eine
+  bessere Fassung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Fertig geschrieben ist nicht fertig
+    blocks:
+      - type: text
+        text: |
+          Jonas hat die Einladung an die Großeltern geschrieben: „Hallo Leute, am Freitag ist Theater. Kommt. Theater
+          Theater, wird gut.“
+      - type: single-choice
+        id: checkliste-einstieg
+        text: Was sollte Jonas als Nächstes tun?
+        options:
+          - text: Den Text mit Fragen prüfen, eine nach der anderen, und verbessern.
+            correct: true
+            info: "Mit Fragen findest du Stellen, die du beim Schreiben übersehen hast."
+          - text: Den Text abschicken, weil alle Wörter richtig geschrieben sind.
+            correct: false
+            info: "Überarbeiten ist mehr als Rechtschreibung: Passt der Text zum Leser und zum Ziel?"
+          - text: Alles löschen und noch einmal ganz von vorn anfangen, ohne Plan.
+            correct: false
+            info: "Meistens reicht es, einzelne Stellen zu ändern."
+          - text: Den Text so lange lesen, bis er ihm selbst gut gefällt.
+            correct: false
+            info: "Was dir gefällt, versteht der Leser nicht unbedingt."
+        explanation: Überarbeiten heißt, gezielt mit Fragen zu prüfen.
+  - type: section
+    id: regel
+    title: Frage für Frage
+    blocks:
+      - type: text
+        text: |
+          Station 4 ist das **Überarbeiten**. Lies deinen Text mehrmals, jedes Mal nur mit **einer** Frage der
+          Checkliste. Findest du etwas, änderst du die Stelle und liest sie noch einmal.
+      - type: vue-component
+        id: fahrplan-station-4
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Die Klasse spielt Theater.
+            adressat: die Großeltern
+            schreibform: Einladung
+          station: 4
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+        nojs: |
+          Station 4 ist das Überarbeiten: Erfüllt mein Text jede Frage der Checkliste?
+      - type: vue-component
+        id: ueberarbeiten-liste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 4
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Folgt mein Text meinem Plan? 3. Zeigen
+          Überschrift und Absätze meinen Plan? 4. Ist jeder Satz verständlich, und klingt kein Wort zu oft?
+      - type: example
+        title: Ein Wort, das zu oft klingt
+        blocks:
+          - type: text
+            text: |
+              „Der Hamster ist klein. Der Hamster frisst. Der Hamster schläft.“
+
+              Besser: „Unser Hamster ist klein. Er frisst gern, und am Tag schläft er.“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Eine Frage nach der anderen. Such zu jedem Mangel die Stelle.
+
+              Typischer Fehler: Überarbeiten heißt nur Rechtschreibung prüfen.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: checkliste-wort
+        text: |
+          „Wir haben einen Turm gebaut. Der Turm ist hoch. Der Turm hat ein Dach.“ Welche Fassung ist besser?
+        options:
+          - text: "„Wir haben einen Turm gebaut. Er ist hoch und hat ein Dach.“"
+            correct: true
+            info: "Das Wort klingt nicht mehr dreimal, und der Sinn bleibt."
+          - text: "„Wir haben einen Turm gebaut. Es ist hoch und er hat ein Dach.“"
+            correct: false
+            info: "„Es“ und „er“ meinen beide den Turm. Nur eines passt zu „der Turm“."
+          - text: "„Wir haben ihn gebaut. Er ist hoch. Er hat ein Dach.“"
+            correct: false
+            info: "Jetzt weiß niemand, wer „ihn“ ist, und „er“ klingt zweimal."
+          - text: "„Wir haben einen hohen Turm gebaut, der Turm ist ein Turm mit Dach.“"
+            correct: false
+            info: "Ein langer Satz, und „Turm“ steht dreimal darin."
+        explanation: Ein Pronomen wie „er“ oder ein anderes passendes Wort ersetzt Wiederholungen.
+      - type: matching
+        id: checkliste-wie
+        text: Jede Frage der Checkliste hat ihre eigene Probe. Welche Probe gehört zu welcher Frage?
+        pairs:
+          - {
+              left: "Ich frage bei jedem Satz: Braucht das die Person, an die ich schreibe?",
+              right: "1: Leser und Ziel",
+            }
+          - { left: "Ich lege meine Stichworte daneben und hake ab, was im Text steht.", right: "2: Plan" }
+          - { left: "Ich schaue, ob die erste Zeile zum ganzen Text passt.", right: "3: Überschrift" }
+          - { left: "Ich lese laut und achte darauf, wo ich stocke.", right: "4: verständlich" }
+        explanation: Jede Frage hat ihren eigenen Weg. Arbeite sie nacheinander ab.
+      - type: generated
+        id: checkliste-frage
+        given:
+          a: { pick: 1, from: { data: mangelsaetze } }
+        task:
+          text: |
+            In einem Text an **{{a.leser}}** steht: „{{a.satz}}“
+
+            Bei welcher Frage fällt dieser Satz durch?
+        answer:
+          value: a.frage
+          compare: { choice: [Leser und Ziel, Plan, Überschrift, "verständlich, ohne Wiederholung"] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Frag: Passt er zum Leser? Steht er an der richtigen Stelle? Ist es eine Überschrift? Verstehe ich ihn, und klingt nichts doppelt?"
+      - type: vue-component
+        id: checkliste-pruefen
+        component: Checkliste
+        props:
+          bisKapitel: 4
+          auswahl: einladung,ausflugbericht,klassentier
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte }
+          texte: { data: meldungen }
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "plan": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "verstaendlich": { "urteil": "nicht-erfuellt", "stelle": 4 },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "plan": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "verstaendlich": { "urteil": "erfuellt" },
+                  },
+              }
+      - type: single-choice
+        id: checkliste-grenzfall
+        text: "„Leg die Karte neben die Schachtel. Dreh die Schachtel dann um.“ Ben findet: „Schachtel“ steht doppelt, schreib „sie“. Was rätst du?"
+        options:
+          - text: "Lass es: Bei „Dreh sie dann um“ könnte auch die Karte gemeint sein."
+            correct: true
+            info: "Wiederholen ist kein Mangel, wenn es Klarheit schafft."
+          - text: "Schreib „sie“: Ein Wort darf nie zweimal kurz nacheinander stehen."
+            correct: false
+            info: "Dann weiß man nicht, was man umdrehen soll."
+          - text: "Schreib beim zweiten Mal „die Kiste“: Ein anderes Wort ist besser."
+            correct: false
+            info: "Dann denkt der Leser an einen zweiten Gegenstand."
+          - text: "Streiche den zweiten Satz, dann steht nichts mehr doppelt darin."
+            correct: false
+            info: "Dann fehlt ein Schritt."
+        explanation: "Frage 4 heißt: verständlich. Eine Wiederholung stört nur, wenn sie nichts klärt."
+  - type: section
+    id: schreiben
+    title: Du prüfst
+    blocks:
+      - type: open-task
+        id: checkliste-eigener
+        task: |
+          Stell dir vor, du hast diesen Zettel an deinen Nachbarn geschrieben: „Hey, die Katze, die Katze hat Hunger,
+          die Katze. Mach mal. Tschüss.“ Überarbeite ihn mit den ersten vier Fragen der Checkliste.
+        answer: [text, photo]
+        points:
+          - { text: "Der Leser weiß, was er tun soll und wann.", source: /ziel/wer-liest/#regel }
+          - { text: "Anrede und Wörter passen zum Nachbarn.", source: /ziel/passend-schreiben/#regel }
+          - { text: "Kein Wort klingt zu oft, jeder Satz ist verständlich.", source: /ueberarbeiten/checkliste/#regel }
+        solution: |
+          Lieber Herr Baum, ich bin bis Sonntag nicht da. Könnten Sie bitte morgens und abends unsere Katze füttern?
+          Das Futter steht im Flur. Vielen Dank! Ihre Nachbarin Lea

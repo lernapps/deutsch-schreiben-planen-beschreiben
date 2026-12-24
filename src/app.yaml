@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/schreiben
+title: Schreiben planen, beschreiben, berichten
+intro: |
+  Schreiben ist ein Weg mit vier Stationen: **Ziel und Adressat**, **Plan**, **Schreiben** und **Überarbeiten**. Du lernst
+  diesen Weg und gehst ihn dann mit Beschreibungen, Anleitungen und Berichten.
+
+  Nach und nach wächst eine Checkliste. Mit ihren Fragen prüfst du deine Texte.
+languages: [de]
+chapters: [ziel, plan, rechner, ueberarbeiten, beschreiben, anleiten, berichten]
+scope:
+  out: [Erzählungen schreiben, Zeichensetzung, Bildbeschreibung, sachlicher Brief]
+tutor:
+  rules: |
+    Die App übt das Schreiben mit dem Schreibfahrplan: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten. Hilf dem
+    Kind, selbst zu entscheiden: Frage nach Leser und Ziel, statt den Satz vorzugeben. Schreib nie den Text des Kindes.
+    Die Frage „Wer liest das?“ und „Was soll der Leser danach wissen oder tun?“ helfen beim Entscheiden.

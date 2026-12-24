@@ -1,0 +1,193 @@
+# Sätze zum Ordnen (Komponente Ordnen). Für diese App geschrieben (CC BY 4.0). `platz`: Sätze mit gleicher Zahl dürfen
+# tauschen. `hinweis`: eine Frage, wenn der Satz zu früh steht, ohne die Lösung zu nennen.
+
+# ---------- plan/schreibplan: Ein Plan in der Reihenfolge Anfang, Mitte, Schluss
+- id: plan-wald
+  auftrag: "Das ist der Schreibplan für den Bericht über den Waldausflug. Die Punkte sind durcheinander."
+  saetze:
+    - { id: w1, platz: 1, text: "Wann und wohin die Klasse ging.", hinweis: "Was muss der Leser zuerst wissen?" }
+    - { id: w2, platz: 2, text: "Der Weg mit dem Bus zum Wald.", hinweis: "Was war davor?" }
+    - { id: w3, platz: 3, text: "Die Suche nach Tierspuren.", hinweis: "Wann konnte die Klasse im Wald suchen?" }
+    - { id: w4, platz: 4, text: "Das Picknick nach der Suche.", hinweis: "Lies, wann das Picknick war." }
+    - { id: w5, platz: 5, text: "Wie die Klasse heimkam und was sie mitnahm.", hinweis: "Womit endet ein Text?" }
+- id: plan-fest
+  auftrag: "Das ist der Schreibplan für die Einladung zum Klassenfest. Die Punkte sind durcheinander."
+  saetze:
+    - { id: f1, platz: 1, text: "Anrede und wer einlädt.", hinweis: "Womit beginnt eine Einladung?" }
+    - { id: f2, platz: 2, text: "Datum, Uhrzeit und Ort.", hinweis: "Was muss davor schon stehen?" }
+    - { id: f3, platz: 2, text: "Was es beim Fest gibt.", hinweis: "Was muss davor schon stehen?" }
+    - {
+        id: f4,
+        platz: 3,
+        text: "Bitte um Antwort bis Freitag.",
+        hinweis: "Antworten kann man erst, wenn man alles weiß.",
+      }
+    - { id: f5, platz: 4, text: "Grüße und Namen.", hinweis: "Was steht ganz am Ende?" }
+- id: plan-tier
+  auftrag: "Das ist der Schreibplan für einen Text über das Klassentier für die Schülerzeitung. Die Punkte sind durcheinander."
+  saetze:
+    - {
+        id: t1,
+        platz: 1,
+        text: "Unser Klassentier ist ein Hamster namens Krümel.",
+        hinweis: "Was muss der Leser zuerst wissen, um den Rest zu verstehen?",
+      }
+    - { id: t2, platz: 2, text: "Wie Krümel aussieht.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t3, platz: 2, text: "Was Krümel frisst und wann er schläft.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t4, platz: 2, text: "Wer ihn in den Ferien füttert.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t5, platz: 3, text: "Warum die Klasse ihn gern hat.", hinweis: "Womit rundet man einen Text ab?" }
+# ---------- plan/sammeln: der Weg vom Thema zum Plan
+- id: weg-zum-plan
+  auftrag: "Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor?"
+  saetze:
+    - {
+        id: z1,
+        platz: 1,
+        text: "Ich kläre, wer den Text liest und wozu.",
+        hinweis: "Was entscheidet, welche Ideen passen?",
+      }
+    - {
+        id: z2,
+        platz: 2,
+        text: "Ich sammle in der Mindmap alle Ideen zum Zoo.",
+        hinweis: "Was musst du wissen, bevor du Ideen sammelst?",
+      }
+    - {
+        id: z3,
+        platz: 3,
+        text: "Ich streiche Ideen, die nicht zum Ziel passen.",
+        hinweis: "Was kann man erst streichen?",
+      }
+    - {
+        id: z4,
+        platz: 4,
+        text: "Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss.",
+        hinweis: "Was wird geordnet?",
+      }
+    - { id: z5, platz: 5, text: "Ich schreibe nach diesem Plan meinen Text.", hinweis: "Wonach schreibt man?" }
+# ---------- beschreiben: vom Ganzen zum Einzelnen
+- id: besch-rucksack
+  auftrag: "Du beschreibst deinen Rucksack für das Fundbüro."
+  saetze:
+    - { id: r1, platz: 1, text: "Gesucht wird ein blauer Rucksack.", hinweis: "Was ist das Ganze?" }
+    - { id: r2, platz: 2, text: "Er ist ungefähr so hoch wie ein Schulheft.", hinweis: "Wie groß ist er insgesamt?" }
+    - { id: r3, platz: 3, text: "Vorn hat er zwei Außentaschen.", hinweis: "Welche Angaben gelten für das Ganze?" }
+    - {
+        id: r4,
+        platz: 3,
+        text: "An der Seite steckt eine Trinkflasche.",
+        hinweis: "Welche Angaben gelten für das Ganze?",
+      }
+    - {
+        id: r5,
+        platz: 3,
+        text: "Am linken Reißverschluss hängt ein kleiner Stern.",
+        hinweis: "Wie klein ist diese Einzelheit?",
+      }
+- id: besch-rad
+  auftrag: "Du beschreibst ein gefundenes Fahrrad."
+  saetze:
+    - { id: d1, platz: 1, text: "Gefunden wurde ein rotes Kinderfahrrad.", hinweis: "Worum geht es überhaupt?" }
+    - {
+        id: d2,
+        platz: 2,
+        text: "Es hat zwei Räder mit schwarzen Reifen.",
+        hinweis: "Was gehört zum Rahmen und den Rädern?",
+      }
+    - {
+        id: d3,
+        platz: 3,
+        text: "Am Lenker ist eine silberne Klingel befestigt, die einen Kratzer hat.",
+        hinweis: "Welches Teil ist kleiner?",
+      }
+    - { id: d4, platz: 3, text: "Am Gepäckträger klemmt ein gelbes Band.", hinweis: "Welches Teil ist kleiner?" }
+- id: besch-lampe
+  auftrag: "Du beschreibst deine Schreibtischlampe."
+  saetze:
+    - {
+        id: l1,
+        platz: 1,
+        text: "Es ist eine Schreibtischlampe aus Metall.",
+        hinweis: "Was ist das für ein Gegenstand?",
+      }
+    - { id: l2, platz: 2, text: "Sie ist etwa so hoch wie eine Flasche.", hinweis: "Wie groß ist das Ganze?" }
+    - { id: l3, platz: 3, text: "Unten steht ein runder Fuß.", hinweis: "Welche Teile folgen von unten nach oben?" }
+    - { id: l4, platz: 4, text: "Darüber sitzt ein Arm mit zwei Gelenken.", hinweis: "Worüber sitzt der Arm?" }
+    - { id: l5, platz: 5, text: "Am Ende des Arms hängt ein grüner Schirm.", hinweis: "Was muss es vorher geben?" }
+- id: person-fest
+  auftrag: "Du beschreibst eine gesuchte Person auf dem Schulfest."
+  saetze:
+    - {
+        id: p1,
+        platz: 1,
+        text: "Gesucht wird ein Kind mit grüner Jacke.",
+        hinweis: "Womit beginnt der Gesamteindruck?",
+      }
+    - { id: p2, platz: 2, text: "Es hat blonde Haare.", hinweis: "Was beschreibt man zuerst von oben?" }
+    - {
+        id: p3,
+        platz: 2,
+        text: "Auf der Nase sitzt eine runde Brille.",
+        hinweis: "Was beschreibt man zuerst von oben?",
+      }
+    - { id: p4, platz: 3, text: "Dazu trägt es eine schwarze Hose.", hinweis: "Kopf oder Kleidung zuerst?" }
+    - { id: p5, platz: 4, text: "In der Hand hält es ein rotes Heft.", hinweis: "Wann kommen die Gegenstände?" }
+- id: person-hof
+  auftrag: "Du beschreibst eine Person vom Pausenhof."
+  saetze:
+    - {
+        id: h1,
+        platz: 1,
+        text: "Die Frau ist groß und trägt einen blauen Mantel.",
+        hinweis: "Womit beginnt der Gesamteindruck?",
+      }
+    - { id: h2, platz: 2, text: "Ihre Haare sind kurz und grau.", hinweis: "Kopf oder Kleidung zuerst?" }
+    - { id: h3, platz: 3, text: "Sie trägt braune Stiefel.", hinweis: "Was kommt nach dem Kopf?" }
+    - { id: h4, platz: 4, text: "Am Arm hängt eine gelbe Tasche.", hinweis: "Wann kommen die Gegenstände?" }
+# ---------- anleiten
+- id: weg-fest
+  auftrag: "Du erklärst deinem Cousin den Weg zur Feier. Er steht am Bahnhof."
+  saetze:
+    - { id: wf1, platz: 1, text: "Geh aus dem Bahnhof und bieg links ab.", hinweis: "Wo beginnt der Weg?" }
+    - {
+        id: wf2,
+        platz: 2,
+        text: "Geh an der Bäckerei vorbei bis zum Brunnen.",
+        hinweis: "Von wo aus kommt man zur Bäckerei?",
+      }
+    - {
+        id: wf3,
+        platz: 3,
+        text: "Am Brunnen biegst du rechts in die Gartenstraße.",
+        hinweis: "Wann ist man am Brunnen?",
+      }
+    - { id: wf4, platz: 4, text: "Dort ist es das dritte Haus auf der linken Seite.", hinweis: "Wo ist „dort“?" }
+    - { id: wf5, platz: 5, text: "Klingel dann bei Familie Sommer.", hinweis: "Wann klingelt man?" }
+- id: weg-bus
+  auftrag: "Du erklärst, wie man von der Schule zum Schwimmbad kommt."
+  saetze:
+    - { id: wb1, platz: 1, text: "Geh vom Schultor zur Haltestelle Lindenplatz.", hinweis: "Wo beginnt der Weg?" }
+    - { id: wb2, platz: 2, text: "Steig dort in den Bus der Linie 5.", hinweis: "Wo ist „dort“?" }
+    - { id: wb3, platz: 3, text: "Fahr vier Haltestellen bis zum Stadtpark.", hinweis: "Womit fährt man?" }
+    - { id: wb4, platz: 4, text: "Steig aus und geh durch das Parktor.", hinweis: "Wann steigt man aus?" }
+    - { id: wb5, platz: 5, text: "Hinter dem Tor siehst du das Schwimmbad.", hinweis: "Hinter welchem Tor?" }
+- id: brot
+  auftrag: "Du erklärst, wie man ein Käsebrot macht."
+  saetze:
+    - { id: br1, platz: 1, text: "Leg eine Scheibe Brot auf den Teller.", hinweis: "Womit fängt man an?" }
+    - { id: br2, platz: 2, text: "Streich Butter darauf.", hinweis: "Worauf?" }
+    - { id: br3, platz: 3, text: "Leg den Käse auf die Butter.", hinweis: "Welche Schicht ist schon da?" }
+    - { id: br4, platz: 4, text: "Belege den Käse mit Gurkenscheiben.", hinweis: "Wo liegt der Käse dann schon?" }
+- id: drachen
+  auftrag: "Du erklärst, wie man einen Papierhut faltet."
+  saetze:
+    - { id: hu1, platz: 1, text: "Falte ein großes Blatt einmal in der Mitte.", hinweis: "Womit beginnt man?" }
+    - {
+        id: hu2,
+        platz: 2,
+        text: "Falte die beiden oberen Ecken zur Mitte.",
+        hinweis: "Was hat man nach dem ersten Falten?",
+      }
+    - { id: hu3, platz: 3, text: "Klapp den unteren Rand vorn nach oben.", hinweis: "Wann sind die Ecken dran?" }
+    - { id: hu4, platz: 3, text: "Klapp den unteren Rand hinten nach oben.", hinweis: "Wann sind die Ecken dran?" }
+    - { id: hu5, platz: 4, text: "Setz zum Schluss den Hut auf.", hinweis: "Was geht erst, wenn alles gefaltet ist?" }

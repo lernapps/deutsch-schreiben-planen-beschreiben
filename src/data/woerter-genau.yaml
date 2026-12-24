@@ -1,0 +1,89 @@
+# Ein ungenaues Wort durch ein treffendes ersetzen (generated gegenstand-wort). Für diese App geschrieben (CC BY 4.0).
+- {
+    satz: "Die Brotdose ist so komisch geformt (wie ein Ziegelstein).",
+    schwach: so komisch geformt,
+    richtig: eckig,
+    w1: rund,
+    m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",
+    w2: oval,
+    m2: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
+    w3: spitz,
+    m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
+  }
+- {
+    satz: "Die Kiste ist merkwürdig geformt (wie ein Schuhkarton).",
+    schwach: merkwürdig geformt,
+    richtig: eckig,
+    w1: rund,
+    m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",
+    w2: oval,
+    m2: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
+    w3: spitz,
+    m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
+  }
+- {
+    satz: "Der Teller ist nett geformt (wie eine Münze).",
+    schwach: nett geformt,
+    richtig: rund,
+    w1: oval,
+    m1: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
+    w2: eckig,
+    m2: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
+    w3: spitz,
+    m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
+  }
+- {
+    satz: "Der Deckel ist irgendwie geformt (wie bei einem Rad).",
+    schwach: irgendwie geformt,
+    richtig: rund,
+    w1: oval,
+    m1: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
+    w2: eckig,
+    m2: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
+    w3: spitz,
+    m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
+  }
+- {
+    satz: "Der Spiegel ist besonders geformt (wie ein Ei).",
+    schwach: besonders geformt,
+    richtig: oval,
+    w1: rund,
+    m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",
+    w2: eckig,
+    m2: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
+    w3: spitz,
+    m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
+  }
+- {
+    satz: "Das Schild ist irgendwie anders geformt (wie die Laufbahn auf dem Sportplatz).",
+    schwach: irgendwie anders geformt,
+    richtig: oval,
+    w1: rund,
+    m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",
+    w2: eckig,
+    m2: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
+    w3: spitz,
+    m3: "Spitz heißt: Es läuft vorn schmal zusammen und kann piksen.",
+  }
+- {
+    satz: "Der Stift ist vorn so komisch (wie eine Nadel).",
+    schwach: so komisch,
+    richtig: spitz,
+    w1: rund,
+    m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",
+    w2: oval,
+    m2: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
+    w3: eckig,
+    m3: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
+  }
+- {
+    satz: "Der Hut ist oben merkwürdig (wie das untere Ende einer Schultüte).",
+    schwach: merkwürdig,
+    richtig: spitz,
+    w1: rund,
+    m1: "Rund heißt: überall gleich weit von der Mitte, wie ein Rad.",
+    w2: oval,
+    m2: "Oval heißt: rund, aber länger als breit, wie ein Ei.",
+    w3: eckig,
+    m3: "Eckig heißt: mit Ecken und Kanten, wie ein Würfel.",
+  }

@@ -1,0 +1,25 @@
+# Berichte für den Zeitstrahl, Modus bericht. Für diese App geschrieben (CC BY 4.0). `rang`: die Folge in der Zeit.
+- id: kuerbis
+  auftrag: "Ein Kürbis rollte über den Schulhof. Ordne den Bericht nach der Zeit."
+  saetze:
+    - { id: k1, rang: 1, text: "Um halb zehn stellte Ben den Kürbis auf die Treppe." }
+    - { id: k2, rang: 2, text: "Kurz darauf stieß ein Ball gegen den Kürbis." }
+    - { id: k3, rang: 3, text: "Der Kürbis rollte die Stufen hinunter." }
+    - { id: k4, rang: 4, text: "Unten fing ihn Frau Sommer auf." }
+    - { id: k5, rang: 5, text: "Nach der Pause lag er wieder im Klassenzimmer." }
+- id: turm
+  auftrag: "Die Klasse baute einen Turm. Ordne den Bericht nach der Zeit."
+  saetze:
+    - { id: t1, rang: 1, text: "Am Montag sammelten wir Kartons." }
+    - { id: t2, rang: 2, text: "Am Tag darauf klebten wir die unteren Kartons zusammen." }
+    - { id: t3, rang: 3, text: "Am Mittwoch setzten wir das Dach oben auf den Turm." }
+    - { id: t4, rang: 4, text: "Einen Tag später malten wir den fertigen Turm bunt an." }
+    - { id: t5, rang: 5, text: "Am Freitag zeigten wir ihn den Eltern." }
+- id: regen
+  auftrag: "Beim Wandertag kam ein Regenschauer. Ordne den Bericht nach der Zeit."
+  saetze:
+    - { id: r1, rang: 1, text: "Gleich nach dem Frühstück liefen wir los." }
+    - { id: r2, rang: 2, text: "Gegen zehn Uhr zogen dunkle Wolken auf." }
+    - { id: r3, rang: 3, text: "Kurz darauf begann es stark zu regnen." }
+    - { id: r4, rang: 4, text: "Wir warteten unter einem Dach, bis der Regen aufhörte." }
+    - { id: r5, rang: 5, text: "Am Nachmittag kamen wir trocken zurück." }

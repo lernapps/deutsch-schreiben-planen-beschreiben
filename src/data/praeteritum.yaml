@@ -1,0 +1,121 @@
+# Präteritum und sachlich: zwei Proben für einen Satz im Bericht (generated sach-form). Für diese App geschrieben (CC BY 4.0).
+- {
+    satz: "Die Klasse ging zum Sportplatz.",
+    richtig: "Präteritum und sachlich",
+    w1: "Präteritum, aber nicht sachlich",
+    m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Sachlich, aber nicht Präteritum",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Der Ball rollte ins Gras.",
+    richtig: "Präteritum und sachlich",
+    w1: "Präteritum, aber nicht sachlich",
+    m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Sachlich, aber nicht Präteritum",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Mia sah den Fuchs.",
+    richtig: "Präteritum und sachlich",
+    w1: "Präteritum, aber nicht sachlich",
+    m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Sachlich, aber nicht Präteritum",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Leider fiel der Stab zu Boden.",
+    richtig: "Präteritum, aber nicht sachlich",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Sachlich, aber nicht Präteritum",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+  }
+- {
+    satz: "Der arme Kürbis purzelte wie verrückt los!",
+    richtig: "Präteritum, aber nicht sachlich",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Sachlich, aber nicht Präteritum",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+  }
+- {
+    satz: "Die tolle zweite Klasse gewann.",
+    richtig: "Präteritum, aber nicht sachlich",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Sachlich, aber nicht Präteritum",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+  }
+- {
+    satz: "Die Klasse geht zum Sportplatz.",
+    richtig: "Sachlich, aber nicht Präteritum",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w2: "Präteritum, aber nicht sachlich",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Ben hat um Hilfe gerufen.",
+    richtig: "Sachlich, aber nicht Präteritum",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w2: "Präteritum, aber nicht sachlich",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Der Lauf wird um 11 Uhr beginnen.",
+    richtig: "Sachlich, aber nicht Präteritum",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w2: "Präteritum, aber nicht sachlich",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w3: "Weder sachlich noch Präteritum",
+    m3: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Oh nein, der arme Kürbis rollt davon!",
+    richtig: "Weder sachlich noch Präteritum",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Präteritum, aber nicht sachlich",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w3: "Sachlich, aber nicht Präteritum",
+    m3: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Wahnsinn, was für ein toller Lauf das wird!",
+    richtig: "Weder sachlich noch Präteritum",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Präteritum, aber nicht sachlich",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w3: "Sachlich, aber nicht Präteritum",
+    m3: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }
+- {
+    satz: "Stell dir vor, der Ball ist voll weggeflogen!",
+    richtig: "Weder sachlich noch Präteritum",
+    w1: "Präteritum und sachlich",
+    m1: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+    w2: "Präteritum, aber nicht sachlich",
+    m2: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
+    w3: "Sachlich, aber nicht Präteritum",
+    m3: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
+  }

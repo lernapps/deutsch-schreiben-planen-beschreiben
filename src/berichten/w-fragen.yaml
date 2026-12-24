@@ -1,0 +1,167 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: W-Fragen und Reihenfolge
+description: Ein Bericht beantwortet die W-Fragen und folgt der Zeit.
+competencies: [bericht]
+scope: |
+  Die Kinder beantworten in einem Bericht die W-Fragen (wer, was, wann, wo, wie, warum) und ordnen das Geschehen
+  in zeitlicher Folge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Kürbis rollt
+    blocks:
+      - type: text
+        text: |
+          Beim Herbstfest ist ein Kürbis über den Schulhof gerollt. Frau Sommer möchte wissen, was passiert ist.
+      - type: single-choice
+        id: w-einstieg
+        text: Welche Angabe braucht Frau Sommer am wenigsten?
+        options:
+          - text: Wann der Kürbis losgerollt ist.
+            correct: false
+            info: "Das gehört zum Ablauf."
+          - text: Wo er lag und wohin er rollte.
+            correct: false
+            info: "Ohne den Ort weiß sie nicht, was passiert ist."
+          - text: Welche Farbe der Kürbis hatte.
+            correct: true
+            info: "Die Farbe ändert nichts daran, was geschehen ist."
+          - text: Wodurch er ins Rollen kam.
+            correct: false
+            info: "Die Ursache gehört zum „Warum“."
+        explanation: Ein Bericht beantwortet die W-Fragen und lässt Unwichtiges weg.
+  - type: section
+    id: regel
+    title: Die W-Fragen
+    blocks:
+      - type: text
+        text: |
+          Ein **Bericht** sagt genau, was geschehen ist. Er beantwortet die **W-Fragen**: **Wer?** **Was?** **Wann?**
+          **Wo?** **Wie?** **Warum?** Dann folgt er der **Zeit**: zuerst, was zuerst geschah.
+      - type: table
+        caption: Die W-Fragen zum Kürbis
+        header: [W-Frage, Antwort]
+        rowHeaders: true
+        rows:
+          - [Wer, Ben]
+          - [Was, "Der Kürbis rollte die Treppe hinunter."]
+          - [Wann, um halb zehn]
+          - [Wo, auf dem Schulhof]
+          - [Wie, "schnell, Stufe für Stufe"]
+          - [Warum, "Ein Ball stieß ihn an."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              W-Fragen klären, dann nach der Zeit ordnen.
+
+              Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: w-wie
+        text: "„Am Montag holte Herr Yilmaz den Ball mit einer Leiter vom Dach.“ Auf welche W-Frage antwortet jeder Teil?"
+        pairs:
+          - { left: "Herr Yilmaz", right: "Wer?" }
+          - { left: "am Montag", right: "Wann?" }
+          - { left: "vom Dach", right: "Wo?" }
+          - { left: "mit einer Leiter", right: "Wie?" }
+        explanation: Wie fragt nach der Art, etwas zu tun.
+      - type: single-choice
+        id: w-fehlt
+        text: |
+          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+        options:
+          - text: Wann ist das passiert?
+            correct: true
+            info: "Keine Angabe zur Zeit."
+          - text: Wer hat den Kürbis hingestellt?
+            correct: false
+            info: "Ben steht da."
+          - text: Was geschah mit dem Kürbis?
+            correct: false
+            info: "Er rollte hinunter."
+          - text: Wodurch bewegte er sich?
+            correct: false
+            info: "Ein Ball traf den Kürbis."
+        explanation: Prüf jede W-Frage einzeln.
+      - type: vue-component
+        id: w-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: w-fragen
+          anzahl: 6
+          texte:
+            karte: Welche W-Frage beantwortet die Angabe?
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            unbeantwortet: Ordne jede Angabe zu. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Angaben
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "wf6": "wo", "wf8": "warum", "wf4": "wann", "wf3": "wann", "wf2": "wer", "wf9": "warum" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "wf6": "warum", "wf8": "warum", "wf4": "wann", "wf3": "wann", "wf2": "wer", "wf9": "warum" },
+              }
+      - type: vue-component
+        id: w-bericht
+        component: Zeitstrahl
+        props:
+          modus: bericht
+          plaetze: [vergangen]
+          zeitformen: [praeteritum]
+          plaene: [zeit-akk]
+          berichte: { data: berichte }
+          zeitangaben: { data: zeitangaben }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: zeitmeldungen }
+        examples:
+          accepted:
+            - { seed: 1, answer: "k1,k2,k3,k4,k5" }
+          rejected:
+            - { seed: 1, answer: "k5,k3,k4,k1,k2" }
+      - type: single-choice
+        id: w-grenzfall
+        text: "Im Bericht steht: „Ben lief wegen des Gewitters ins Haus.“ Auf welche W-Frage antwortet „wegen des Gewitters“?"
+        options:
+          - text: "Warum?"
+            correct: true
+            info: "Das Gewitter ist der Grund, auch wenn es wie ein Zeitpunkt klingt."
+          - text: "Wann?"
+            correct: false
+            info: "Es sagt nicht, zu welcher Zeit er lief."
+          - text: "Wo?"
+            correct: false
+            info: "Ein Ort ist das Gewitter nicht."
+          - text: "Wie?"
+            correct: false
+            info: "Es sagt nicht, auf welche Art er lief."
+        explanation: "„Wegen“ zeigt einen Grund an."
+      - type: open-task
+        id: w-notizen
+        task: |
+          Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz ·
+          Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den
+          Notizen) und ordne die Geschehnisse nach der Zeit.
+        answer: [text, photo]
+        points:
+          - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
+          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
+        solution: |
+          **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
+          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.

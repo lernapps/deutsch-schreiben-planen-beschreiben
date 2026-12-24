@@ -1,0 +1,180 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ideen sammeln und ordnen
+description: Ideen in einer Mindmap sammeln, nach Oberbegriffen ordnen und Fremdes streichen.
+competencies: [schreibplan]
+scope: |
+  Die Kinder sammeln Ideen zu einem Thema in einer Mindmap, ordnen sie Ästen mit Oberbegriffen zu und streichen Ideen,
+  die nicht zum Thema oder Ziel passen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Zettel voller Ideen
+    blocks:
+      - type: text
+        text: |
+          Anton will über den Waldausflug der Klasse schreiben. Auf seinem Zettel stehen: *Bus, Brote, Fuchsspur,
+          Fußballergebnis, Fernglas, Regen*.
+      - type: single-choice
+        id: sammeln-einstieg
+        text: Was hilft Anton am meisten, bevor er schreibt?
+        options:
+          - text: Er schreibt alle sechs Wörter der Reihe nach in seine Sätze.
+            correct: false
+            info: "Dann springt der Text hin und her, und das Fußballergebnis steht mitten im Wald."
+          - text: Er ordnet die Wörter in Gruppen und streicht, was nicht passt.
+            correct: true
+            info: "So sieht er, was zusammengehört und was nicht zum Ausflug passt."
+          - text: Er schreibt nur über das erste Wort und lässt die anderen weg.
+            correct: false
+            info: "Dann fehlt dem Leser vieles, was zum Ausflug gehört."
+          - text: Er beginnt sofort und überlegt sich die Reihenfolge beim Schreiben.
+            correct: false
+            info: "Beim Schreiben fällt das Ordnen schwer: Du denkst an Sätze und Ideen zugleich."
+        explanation: Ordnen und Streichen macht aus einem Zettel voller Wörter einen Plan.
+  - type: section
+    id: regel
+    title: Die zweite Station
+    blocks:
+      - type: text
+        text: |
+          Station 2 des Schreibfahrplans ist der **Plan**. Er beginnt mit dem Sammeln: Du schreibst alles auf, was dir zum
+          Thema einfällt. Danach ordnest du.
+      - type: vue-component
+        id: fahrplan-station-2
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Die Klasse hat einen Ausflug in den Wald gemacht.
+            adressat: die Leserinnen und Leser der Schülerzeitung
+            schreibform: Bericht
+          station: 2
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+        nojs: |
+          Station 2 ist der Plan: Welche Ideen brauche ich, und in welcher Reihenfolge?
+      - type: definition
+        term: Mindmap
+        explanation: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen. Bei einem Cluster schreibst du Einfälle rund um das Thema und verbindest, was zusammengehört, noch ohne Oberbegriffe.
+      - type: table
+        caption: Die Mindmap zum Waldausflug als Liste
+        header: [Ast (Oberbegriff), Ideen daran]
+        rowHeaders: true
+        rows:
+          - [Weg, "Bus, Treffpunkt, Ankunft"]
+          - [Erlebnisse, "Fuchsspur, Fernglas, Regen"]
+          - [Essen, "Brote, Apfelsaft"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Erst sammeln, dann ordnen. Ein **Oberbegriff** fasst Ideen zusammen. Was nicht zum Thema und zum Ziel passt,
+              streichst du.
+
+              Typischer Fehler: Alles, was dir einfällt, gehört hinein.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: generated
+        id: sammeln-oberbegriff
+        given:
+          a: { pick: 1, from: { data: oberbegriffe } }
+        task:
+          text: |
+            **Ideen an einem Ast:** {{a.ideen}}
+
+            Welcher Oberbegriff passt?
+        answer:
+          value: a.ast
+          compare: { choice: [Weg und Anreise, Essen und Trinken, Kleidung und Gepäck, Erlebnisse] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: Such, was alle drei Ideen gemeinsam haben.
+      - type: vue-component
+        id: sammeln-aeste
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: zoo-aeste
+          anzahl: 6
+          texte:
+            karte: Welche Idee hängt an welchem Ast? Was gehört nicht in den Text?
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            unbeantwortet: Gib jeder Idee ein Fach. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Ideen
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "za6": "essen", "za4": "tiere", "za8": "nicht", "za3": "tiere", "za2": "weg", "za9": "tiere" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  { "za6": "tiere", "za4": "tiere", "za8": "nicht", "za3": "tiere", "za2": "weg", "za9": "tiere" },
+              }
+      - type: vue-component
+        id: sammeln-weg
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: weg-zum-plan
+          texte:
+            frage: Bring die Schritte mit den Pfeilen in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Schritte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - { seed: 1, answer: ["z1", "z2", "z3", "z4", "z5"] }
+          rejected:
+            - { seed: 1, answer: ["z5", "z2", "z4", "z3", "z1"] }
+      - type: single-choice
+        id: sammeln-streichen
+        text: "Du schreibst für neue Kinder, wie man in eurer Schulbücherei ein Buch ausleiht. Welche Idee streichst du?"
+        options:
+          - text: "Vor drei Jahren bekam die Bücherei neue Regale."
+            correct: true
+            info: "Es geht zwar um die Bücherei, aber zum Ausleihen braucht man es nicht."
+          - text: "Nachschlagewerke darf man nicht mit nach Hause nehmen."
+            correct: false
+            info: "Das muss man beim Ausleihen wissen."
+          - text: "Ein Buch darf man zwei Wochen lang behalten."
+            correct: false
+            info: "Das gehört zum Ausleihen: Man muss wissen, wann man es zurückbringt."
+          - text: "Zum Ausleihen nennt man seinen Namen und die Klasse."
+            correct: false
+            info: "Ohne das kann man nichts ausleihen."
+        explanation: "Passt zum Thema heißt noch nicht: passt zum Ziel."
+  - type: section
+    id: schreiben
+    title: Du sammelst
+    blocks:
+      - type: open-task
+        id: sammeln-eigene
+        task: |
+          Die Klasse plant ein Sommerfest. Sammle auf Papier mindestens acht Ideen als Cluster oder Mindmap. Ordne sie
+          dann drei Ästen mit Oberbegriffen zu.
+        answer: [text, photo]
+        points:
+          - { text: "Das Thema steht in der Mitte.", source: /plan/sammeln/#regel }
+          - { text: "Jeder Ast hat einen Oberbegriff, unter den seine Ideen passen.", source: /plan/sammeln/#regel }
+          - { text: "Was nicht zum Fest passt, ist gestrichen.", source: /plan/sammeln/#regel }
+        solution: |
+          **Essen:** Kuchen, Obst, Saft · **Spiele:** Sackhüpfen, Torwand · **Aufbau:** Tische, Schirme, Schilder

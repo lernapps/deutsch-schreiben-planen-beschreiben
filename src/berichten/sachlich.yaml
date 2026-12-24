@@ -1,0 +1,201 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sachlich im Präteritum
+description: Einen Bericht sachlich und im Präteritum schreiben und prüfen.
+competencies: [bericht]
+scope: |
+  Die Kinder schreiben Berichte sachlich und im Präteritum, ohne Spannungsmittel und wörtliche Rede, und prüfen sie mit
+  der Checkliste.
+blocks:
+  - type: section
+    id: einstieg
+    title: Spannend oder sachlich?
+    blocks:
+      - type: text
+        text: Vier Texte erzählen vom Kürbis. Nur einer gehört als Bericht in die Schülerzeitung.
+      - type: single-choice
+        id: sach-einstieg
+        text: Welcher Text ist ein Bericht?
+        options:
+          - text: "„Um halb zehn stieß ein Ball den Kürbis an. Der Kürbis rollte die Treppe hinunter.“"
+            correct: true
+            info: "Zeit, Ursache, Ablauf, ohne Gefühle."
+          - text: "„Plötzlich – oh nein! – flog ein Ball heran, und der arme Kürbis purzelte los.“"
+            correct: false
+            info: "Ausrufe und „armer Kürbis“ erzählen spannend."
+          - text: "„Stell dir vor, wie sehr ich mich erschrocken habe, als der große Kürbis plötzlich losrollte!“"
+            correct: false
+            info: "Gefühle und „stell dir vor“ gehören nicht in einen Bericht."
+          - text: "„Ein Ball wird den Kürbis anstoßen und er rollt dann hinunter.“"
+            correct: false
+            info: "Das steht in der Zukunft, nicht im Präteritum."
+        explanation: Ein Bericht ist sachlich, in der Zeitfolge und im Präteritum.
+  - type: section
+    id: regel
+    title: Sachlich und im Präteritum
+    blocks:
+      - type: text
+        text: |
+          Ein Bericht ist **sachlich**: keine Ausrufe, keine Gefühle, keine Spannung. Er steht im **Präteritum**. Was
+          jemand gesagt hat, gibst du ohne wörtliche Rede wieder: „Frau Sommer rief die Klasse.“
+      - type: table
+        caption: Erzählend oder sachlich
+        header: [Erzählend, Sachlich]
+        rows:
+          - ["„Oh nein, was für ein Schreck!“", "„Der Kürbis fiel hin.“"]
+          - ["„Plötzlich krachte es wie verrückt!“", "„Um halb zehn fiel der Kürbis.“"]
+          - ["„‚Halt!‘, schrie Ben.“", "„Ben rief, dass alle stehen bleiben sollten.“"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Sachlich, in der Zeitfolge, im Präteritum.
+
+              Typischer Fehler: Du schreibst wie eine spannende Geschichte.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: sach-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: sachlich
+          anzahl: 6
+          texte:
+            karte: Passt jeder Satz in einen Bericht?
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Sätze
+
+        examples:
+          accepted:
+            - { seed: 1, answer: { "sb1": "ja", "sb10": "ja", "sb2": "ja", "sb4": "ja", "sb8": "nein", "sb7": "nein" } }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "sb1": "nein", "sb10": "ja", "sb2": "ja", "sb4": "ja", "sb8": "nein", "sb7": "nein" },
+              }
+      - type: generated
+        id: sach-form
+        given:
+          a: { pick: 1, from: { data: praeteritum } }
+        task:
+          text: |
+            „{{a.satz}}“
+
+            Ist der Satz sachlich, und steht er im Präteritum?
+        answer:
+          value: a.richtig
+          compare:
+            {
+              choice:
+                [
+                  "Präteritum und sachlich",
+                  "Präteritum, aber nicht sachlich",
+                  "Sachlich, aber nicht Präteritum",
+                  "Weder sachlich noch Präteritum",
+                ],
+            }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Mach zwei Proben: erst die Verbform, dann der Ton."
+      - type: single-choice
+        id: sach-rede
+        text: "Frau Sommer hat „Schneller!“ gerufen. Wie steht das im Bericht?"
+        options:
+          - text: "„Frau Sommer feuerte die Klasse an.“"
+            correct: true
+            info: "Ohne wörtliche Rede, sachlich und im Präteritum."
+          - text: "„Frau Sommer rief: ‚Schneller, schneller!‘“"
+            correct: false
+            info: "Das ist wörtliche Rede. Gib wieder, was sie tat."
+          - text: "„Frau Sommer feuert die Klasse an.“"
+            correct: false
+            info: "Prüf die Zeitform."
+          - text: "„Die liebe Frau Sommer half uns toll.“"
+            correct: false
+            info: "Das ist eine Meinung, und der Ruf fehlt."
+        explanation: "Im Bericht gibst du Gesagtes ohne wörtliche Rede wieder."
+      - type: vue-component
+        id: sach-pruefen
+        component: Checkliste
+        props:
+          bisKapitel: 7
+          auswahl: kuerbisbericht,sportbericht
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte }
+          texte: { data: meldungen }
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "plan": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "verstaendlich": { "urteil": "erfuellt" },
+                    "bericht": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "plan": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "verstaendlich": { "urteil": "erfuellt" },
+                    "bericht": { "urteil": "erfuellt" },
+                  },
+              }
+      - type: single-choice
+        id: sach-grenzfall
+        text: "„Der Ball flog leider gegen die Scheibe.“ Der Satz steht im Präteritum. Kann er so in den Bericht?"
+        options:
+          - text: "Nein, „leider“ sagt, wie ich es finde. Ich streiche es."
+            correct: true
+            info: "Ein einziges Wort kann wertend sein."
+          - text: "Ja, denn ohne Ausrufezeichen ist ein Satz sachlich."
+            correct: false
+            info: "Auch ein ruhiger Satz kann eine Meinung enthalten."
+          - text: "Ja, denn „leider“ gehört zu dem, was an diesem Tag wirklich geschehen ist."
+            correct: false
+            info: "Geschehen ist nur, dass der Ball flog."
+          - text: "Nein, „flog“ muss zu „ist geflogen“ werden."
+            correct: false
+            info: "„Flog“ ist richtig: Präteritum."
+        explanation: "Sachlich heißt: kein Wort, das deine Meinung zeigt."
+  - type: section
+    id: schreiben
+    title: Du berichtest
+    blocks:
+      - type: vue-component
+        id: sach-liste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 7
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die siebte Frage: Beantwortet mein Bericht die W-Fragen, sachlich, in zeitlicher Reihenfolge und im Präteritum?
+      - type: open-task
+        id: sach-bericht
+        task: |
+          Stell dir vor, du hast dir für die Schülerzeitung diese Notizen gemacht: *Ali gewinnt · Bücherei · Jury aus drei
+          Kindern · Dienstag, 10 Uhr · Urkunde · sechs Kinder lesen vor · Vorlesewettbewerb*. Schreib daraus einen Bericht
+          von fünf bis sieben Sätzen.
+        answer: [text, photo]
+        points:
+          - { text: "Die W-Fragen wer, was, wann und wo sind beantwortet.", source: /berichten/w-fragen/#regel }
+          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
+          - { text: "Sachlich und im Präteritum.", source: /berichten/sachlich/#regel }
+        solution: |
+          Am Dienstag um 10 Uhr fand in der Bücherei der Vorlesewettbewerb statt. Sechs Kinder lasen vor. Eine Jury aus
+          drei Kindern hörte zu. Am Ende gewann Ali. Er erhielt eine Urkunde.

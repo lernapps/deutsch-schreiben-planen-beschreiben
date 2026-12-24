@@ -1,0 +1,240 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vorgänge beschreiben
+description: Material und Schritte so beschreiben, dass jemand den Vorgang nachmachen kann.
+competencies: [vorgangsbeschreibung]
+scope: |
+  Die Kinder nennen zuerst das Material, beschreiben die Schritte in der richtigen Reihenfolge, lückenlos und in
+  gleicher Form (du, man oder ich) und nutzen Wörter für die Reihenfolge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das Rezept, das nicht gelingt
+    blocks:
+      - type: text
+        text: |
+          Lea schreibt ein Rezept für Obstsalat: „Schäle die Banane. Stell die Schüssel auf den Tisch. Rühr alles um.“
+      - type: single-choice
+        id: vorgang-einstieg
+        text: Was fehlt, damit ein anderes Kind den Salat machen kann?
+        options:
+          - text: Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen.
+            correct: true
+            info: "Ohne Zutaten und alle Schritte muss das Kind raten."
+          - text: Nur die Zutaten am Anfang, denn die drei Schritte reichen schon aus.
+            correct: false
+            info: "Schneiden und Einfüllen fehlen."
+          - text: Wörter wie „zuerst“ und „dann“, mit denen das Rezept vollständig wird.
+            correct: false
+            info: "Sie zeigen die Reihenfolge, füllen aber keine Lücke."
+          - text: Überall „man“ statt „du“, damit jeder einzelne Schritt ganz richtig geschrieben ist.
+            correct: false
+            info: "„Du“ ist erlaubt, wenn es überall steht."
+        explanation: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
+  - type: section
+    id: regel
+    title: Material, dann Schritte
+    blocks:
+      - type: text
+        text: |
+          Zuerst steht das **Material** (oder die Zutaten). Dann folgen die **Schritte**, einer nach dem anderen, ohne
+          Lücke. Bleib bei einer Form: **du** („Schäle …“), **man** („Man schält …“) oder **ich** („Ich schäle …“).
+          Wörter wie **zuerst**, **dann**, **danach** und **zum Schluss** zeigen die Reihenfolge.
+      - type: example
+        title: Obstsalat, gut beschrieben
+        blocks:
+          - type: text
+            text: |
+              Zutaten: eine Banane, ein Apfel, etwas Saft.
+
+              Schäle zuerst die Banane. Schneide dann Banane und Apfel in Stücke. Gib alles in eine Schüssel. Gieß zum
+              Schluss den Saft darüber und rühr um.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Erst Material, dann Schritte. Alles in einer Form.
+
+              Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder lässt einen Schritt aus.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: vorgang-woerter
+        text: "„Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?"
+        options:
+          - text: "Danach"
+            correct: true
+            info: "Es sagt: Dieser Schritt kommt als nächster."
+          - text: "Zuerst"
+            correct: false
+            info: "„Zuerst“ passt nur zum ersten Schritt."
+          - text: "Zum Schluss"
+            correct: false
+            info: "Danach kommt noch der Käse."
+          - text: "Vorher"
+            correct: false
+            info: "Ohne Brotscheibe kann man nichts bestreichen."
+        explanation: "Wörter wie zuerst, dann und danach zeigen die Reihenfolge."
+      - type: vue-component
+        id: vorgang-teile
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: papierhut
+          anzahl: 6
+          texte:
+            karte: Gehört der Eintrag zum Material oder zu den Schritten?
+            falsch: "Noch nicht richtig: {n}. Die erste davon: „{karte}“. Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Eintrag zu. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Einträge
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "ph2": "material",
+                    "ph5": "schritte",
+                    "ph8": "material",
+                    "ph7": "schritte",
+                    "ph3": "material",
+                    "ph6": "schritte",
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "ph2": "schritte",
+                    "ph5": "schritte",
+                    "ph8": "material",
+                    "ph7": "schritte",
+                    "ph3": "material",
+                    "ph6": "schritte",
+                  },
+              }
+      - type: vue-component
+        id: vorgang-ordnen
+        component: Ordnen
+        props:
+          runden: { data: ordnen }
+          auswahl: brot,drachen
+          texte:
+            frage: Bring die Schritte in die richtige Reihenfolge.
+            hoch: Nach oben
+            runter: Nach unten
+            falsch: "„{karte}“ steht zu früh. {hinweis}"
+            unbeantwortet: Verschieb die Schritte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
+        examples:
+          accepted:
+            - { seed: 1, answer: ["hu1", "hu2", "hu4", "hu3", "hu5"] }
+          rejected:
+            - { seed: 1, answer: ["hu5", "hu2", "hu4", "hu3", "hu1"] }
+      - type: single-choice
+        id: vorgang-luecke
+        text: "„Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?"
+        options:
+          - text: "Gieß das kochende Wasser vorsichtig in die Tasse."
+            correct: true
+            info: "Sonst bleibt der Beutel trocken."
+          - text: "Rühr zwei Löffel Zucker in den fertigen Tee."
+            correct: false
+            info: "Das kann man tun, muss man aber nicht."
+          - text: "Trockne die Tasse vorher mit einem Tuch ab."
+            correct: false
+            info: "Ohne diesen Schritt gibt es trotzdem Tee."
+          - text: "Häng den Teebeutel noch ein zweites Mal hinein."
+            correct: false
+            info: "Er hängt schon in der Tasse. Was fehlt dort?"
+        explanation: "Geh die Schritte in Gedanken nach: Wo klappt es nicht?"
+      - type: generated
+        id: vorgang-form
+        given:
+          a: { pick: 1, from: { data: schritte } }
+        task:
+          text: |
+            1. {{a.s1}}
+            2. {{a.s2}}
+            3. {{a.s3}}
+            4. {{a.s4}}
+
+            Welcher Satz fällt aus der Form?
+        answer:
+          value: a.richtig
+          compare: { choice: [Satz 1, Satz 2, Satz 3, Satz 4] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Frag bei jedem Satz: du, man oder ich?"
+      - type: vue-component
+        id: vorgang-pruefen
+        component: Checkliste
+        props:
+          bisKapitel: 7
+          auswahl: bastelanleitung
+          fragen: { data: checkfragen }
+          vorlagen: { data: checktexte }
+          texte: { data: meldungen }
+
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "anleiten": { "urteil": "nicht-erfuellt", "stelle": 4 },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "leser": { "urteil": "erfuellt" },
+                    "absaetze": { "urteil": "erfuellt" },
+                    "anleiten": { "urteil": "erfuellt" },
+                  },
+              }
+      - type: single-choice
+        id: vorgang-grenzfall
+        text: "„Schäle die Banane. Dann schneidest du sie in Stücke. Man gibt sie in die Schüssel.“ Welcher Satz fällt aus der Form?"
+        options:
+          - text: "Der dritte: Er wechselt von „du“ zu „man“."
+            correct: true
+            info: "„Schäle“ und „schneidest du“ sprechen dich an, „man gibt“ nicht."
+          - text: "Der erste: Dort steht am Anfang gar kein „du“."
+            correct: false
+            info: "„Schäle“ spricht dich an, das ist die du-Form."
+          - text: "Der zweite: Er beginnt mit „Dann“."
+            correct: false
+            info: "„Dann“ zeigt nur die Reihenfolge."
+          - text: "Keiner: Alle sagen, was zu tun ist."
+            correct: false
+            info: "Vergleiche, wer in jedem Satz handelt."
+        explanation: "Bleib bei einer Form, auch wenn sie verschieden aussehen kann."
+  - type: section
+    id: schreiben
+    title: Du leitest an
+    blocks:
+      - type: open-task
+        id: vorgang-eigener
+        task: |
+          Beschreibe einem Kind, wie man eine Blumenzwiebel einpflanzt. Stell dir vor, du hast diese Notizen gemacht:
+          *Zwiebel mit der Spitze nach oben · Topf · gießen · Gießkanne · Erde auffüllen · Zwiebel · etwas Erde in den
+          Topf · Lieblingsfarbe Gelb*. Eine Notiz gehört nicht dazu.
+        answer: [text, photo]
+        points:
+          - { text: "Zuerst das Material, dann die Schritte.", source: /anleiten/vorgang/#regel }
+          - { text: "Kein Schritt fehlt, die Reihenfolge stimmt.", source: /anleiten/vorgang/#regel }
+          - { text: "Alles in einer Form (du, man oder ich).", source: /anleiten/vorgang/#regel }
+        solution: |
+          Material: ein Topf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann die
+          Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.

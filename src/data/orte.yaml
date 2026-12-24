@@ -1,0 +1,9 @@
+# Orte auf dem Stadtplan (Komponente Wegkarte). Für diese App geschrieben (CC BY 4.0).
+- { id: baecker, name: Bäcker, bis: "bis zum Bäcker", der: "der Bäcker" }
+- { id: brunnen, name: Brunnen, bis: "bis zum Brunnen", der: "der Brunnen" }
+- { id: schule, name: Schule, bis: "bis zur Schule", der: "die Schule" }
+- { id: kirche, name: Kirche, bis: "bis zur Kirche", der: "die Kirche" }
+- { id: kiosk, name: Kiosk, bis: "bis zum Kiosk", der: "der Kiosk" }
+- { id: park, name: Park, bis: "bis zum Park", der: "der Park" }
+- { id: post, name: Post, bis: "bis zur Post", der: "die Post" }
+- { id: turm, name: Turm, bis: "bis zum Turm", der: "der Turm" }

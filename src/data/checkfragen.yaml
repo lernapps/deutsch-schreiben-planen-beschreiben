@@ -1,0 +1,37 @@
+# Die Schreib-Checkliste (K-02, E10, lernapps/apps#1485): eine Frage je Kapitel. Felder: id, nr (Nummer in der Liste),
+# kapitel (ab diesem Kapitel gilt die Frage), text (Ja-Nein-Frage), hinweis (woran man den Mangel erkennt).
+- id: leser
+  nr: 1
+  kapitel: 1
+  text: Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu?
+  hinweis: Such Sätze, die dein Leser nicht braucht, und Wörter, die nicht zu ihm passen.
+- id: plan
+  nr: 2
+  kapitel: 2
+  text: Folgt mein Text meinem Plan, mit Anfang, Mitte und Schluss?
+  hinweis: Vergleiche Text und Plan Punkt für Punkt. Springt der Text hin und her?
+- id: absaetze
+  nr: 3
+  kapitel: 3
+  text: Zeigen Überschrift und Absätze meinen Plan?
+  hinweis: Die Überschrift sagt, worum es im ganzen Text geht. Hat der Text Absätze, gehört zu jedem Punkt des Plans einer.
+- id: verstaendlich
+  nr: 4
+  kapitel: 4
+  text: Ist jeder Satz verständlich, und klingt kein Wort zu oft?
+  hinweis: Lies laut. Wo stockst du? Wo hörst du dasselbe Wort dreimal?
+- id: beschreiben
+  nr: 5
+  kapitel: 5
+  text: "Beim Beschreiben: Bin ich sachlich und genau, vom Ganzen zu den Einzelheiten, im Präsens?"
+  hinweis: Wörter wie schön oder toll sagen deine Meinung. Der Leser sieht davon nichts.
+- id: anleiten
+  nr: 6
+  kapitel: 6
+  text: Kann jemand meinen Weg oder Vorgang Schritt für Schritt nachgehen, ohne zu fragen?
+  hinweis: Geh den Text selbst durch, als kenntest du nichts. Wo musst du raten?
+- id: bericht
+  nr: 7
+  kapitel: 7
+  text: Beantwortet mein Bericht die W-Fragen, sachlich, in zeitlicher Reihenfolge und im Präteritum?
+  hinweis: "Wer, was, wann, wo, wie und warum? Steht etwas in der falschen Zeitform?"
