@@ -100,10 +100,10 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
 
 ### Aufgabe anderen-arten
 
-- Aufgabe: Was ist es, Lob, Frage oder Vorschlag? Ordne jedem Satz seine Art zu.
+- Aufgabe: Lob, Frage oder Vorschlag? Achte darauf, was der Satz will, nicht nur auf das Satzzeichen.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Dein Schluss fasst alles gut zusammen.“ – Lob; „Wer ist mit ‚sie‘ im zweiten Satz gemeint?“ – Frage; „Nenne am Anfang auch den Tag.“ – Vorschlag
-- Erklärung: Lob sagt, was gelungen ist, die Frage zeigt Unklares, der Vorschlag sagt, was zu ändern ist.
+- Lösung: „Lass den Schluss genau so, er fasst alles zusammen.“ – Lob; „Wen du mit ‚sie‘ meinst, habe ich nicht verstanden.“ – Frage; „Könntest du am Anfang noch den Tag nennen?“ – Vorschlag
+- Erklärung: Lob sagt, was gelungen ist. Eine Frage zeigt Unklares, auch ohne Fragezeichen. Ein Vorschlag sagt, was zu ändern ist, auch als Frage.
 - Link: [../?via=tutor#anderen-arten](../?via=tutor#anderen-arten)
 
 ### Aufgabe anderen-hilfreich
@@ -169,20 +169,19 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
   - Nr. 52: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Toll gemacht! - Satz 2: Wann kamt ihr an? - Der Text ist super, super, super. - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. - Irgendwie passt das nicht. - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → Lösung: - Toll gemacht! → hilft nicht - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Der Text ist super, super, super. → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern - Irgendwie passt das nicht. → hilft nicht - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → hilft beim Verbessern
   - Nr. 53: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Der Text ist super, super, super. - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. - Toll gemacht! - Satz 2: Wann kamt ihr an? - Du schreibst immer langweilig. → Lösung: - Der Text ist super, super, super. → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → hilft beim Verbessern - Toll gemacht! → hilft nicht - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Du schreibst immer langweilig. → hilft nicht
   - Nr. 54: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Irgendwie passt das nicht. - Der Text ist super, super, super. - Ich finde deinen Text irgendwie ganz anders als meinen, und meiner gefällt mir ehrlich gesagt besser. - Satz 2: Wann kamt ihr an? - Toll gemacht! - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → Lösung: - Irgendwie passt das nicht. → hilft nicht - Der Text ist super, super, super. → hilft nicht - Ich finde deinen Text irgendwie ganz anders als meinen, und meiner gefällt mir ehrlich gesagt besser. → hilft nicht - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Toll gemacht! → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern
-  - Nr. 55: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Satz 2: Wann kamt ihr an? - Irgendwie passt das nicht. - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. - Der Text ist super, super, super. - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. - Gut, dass du den Elefanten mit dem Rüssel beschreibst. Das sehe ich vor mir. → Lösung: - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Irgendwie passt das nicht. → hilft nicht - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → hilft beim Verbessern - Der Text ist super, super, super. → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern - Gut, dass du den Elefanten mit dem Rüssel beschreibst. Das sehe ich vor mir. → hilft beim Verbessern
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe anderen-nutzen
 
-- Aufgabe: Mia lädt die Großeltern zum Theaterstück ein. Ali schlägt vor: „Schreib noch, was es gestern in der Mensa gab.“ Was tut Mia?
+- Aufgabe: Mia lädt die Großeltern zum Theaterstück ein. Ali schlägt vor: „Lass die Uhrzeit weg, dein Text ist zu lang.“ Was tut Mia?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie übernimmt den Vorschlag nicht, weil die Großeltern das für den Besuch nicht brauchen. – Vorschläge prüfst du selbst: Passt er zum Ziel und Leser?
-  - ✗ Sie übernimmt den Vorschlag, weil Ali ihn freundlich gemeint hat. – Ein netter Ton macht einen Vorschlag nicht passend.
-  - ✗ Sie löscht die ganze Einladung, weil Ali etwas daran ändern will. – Die Einladung braucht Mia noch. Nur der Vorschlag passt nicht.
-  - ✗ Sie schreibt alles neu, so wie Ali es schreiben würde. – Es ist Mias Text. Sie wählt aus, was hilft.
-- Lösung: Sie übernimmt den Vorschlag nicht, weil die Großeltern das für den Besuch nicht brauchen.
-- Erklärung: Rückmeldungen sind Vorschläge, du entscheidest.
+  - ✓ Sie behält die Uhrzeit und kürzt lieber an einer anderen Stelle. – Alis Wunsch nach Kürze kann stimmen, die Uhrzeit braucht der Leser.
+  - ✗ Sie streicht die Uhrzeit, weil ein kurzer Text immer besser ist. – Dann wissen die Großeltern nicht, wann sie kommen sollen.
+  - ✗ Sie ändert gar nichts, weil Ali nicht ihr Leser ist. – Sein Hinweis, der Text sei lang, ist eine Prüfung wert.
+  - ✗ Sie streicht den Gruß und die Anrede, damit er kürzer wird. – Anrede und Gruß gehören zu einer Einladung.
+- Lösung: Sie behält die Uhrzeit und kürzt lieber an einer anderen Stelle.
+- Erklärung: Ein Vorschlag kann halb richtig sein. Du entscheidest mit Blick auf Leser und Ziel.
 - Link: [../?via=tutor#anderen-nutzen](../?via=tutor#anderen-nutzen)
 
 ### Aufgabe anderen-textlupe

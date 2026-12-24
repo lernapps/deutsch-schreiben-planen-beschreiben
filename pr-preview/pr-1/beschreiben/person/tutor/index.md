@@ -83,6 +83,8 @@ Typischer Fehler: Du schreibst, was du über die Person denkst.
 
 - Aufgabe `person-pruefen` (unten)
 
+- Aufgabe `person-grenzfall` (unten)
+
 ### Du beschreibst
 
 Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, blauer Hose und blauem Regenschirm.
@@ -97,7 +99,7 @@ Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, 
   - ✓ „Ein Kind mit kurzen braunen Haaren, roter Jacke und grauer Hose, mit einem Buch in der Hand.“ – Haare, Jacke, Hose und Buch kann man sehen.
   - ✗ „Ein wirklich sympathisches Kind, das immer nett grüßt und allen hilft, wenn es nötig ist.“ – Das kann man beim Suchen nicht sehen.
   - ✗ „Ein Kind, das gerne Bücher liest, Fußball spielt und am liebsten Pizza mit viel Käse isst.“ – Vorlieben sieht man nicht.
-  - ✗ „Ein Kind, das so ungefähr aussieht wie viele andere in der Klasse, eben ganz normal.“ – Damit kann man niemanden erkennen.
+  - ✗ „Ein Kind mit Haaren, Jacke und Hose, das ungefähr so groß ist wie die anderen in seiner Klasse.“ – Damit kann man niemanden erkennen.
 - Lösung: „Ein Kind mit kurzen braunen Haaren, roter Jacke und grauer Hose, mit einem Buch in der Hand.“
 - Erklärung: Man beschreibt, was man sehen kann.
 - Link: [../?via=tutor#person-einstieg](../?via=tutor#person-einstieg)
@@ -167,8 +169,7 @@ Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, 
   - Nr. 41: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Haare, grüne Jacke, blaue Hose, ohne Brille, ohne Kopfbedeckung, grünes Buch - Das Kind trägt keine Brille. - Es trägt eine grüne Jacke. - Der Kopf sieht irgendwie anders aus. - Das Kind hat blonde Haare. - Seine Hose ist wirklich cool. → Lösung: - Das Kind trägt keine Brille. → genau - Es trägt eine grüne Jacke. → genau - Der Kopf sieht irgendwie anders aus. → ungenau - Das Kind hat blonde Haare. → stimmt nicht - Seine Hose ist wirklich cool. → wertend
   - Nr. 42: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: blonde Haare, blaue Jacke, graue Hose, ohne Brille, graue Mütze, grünes Buch - Seine Hose ist grau. - Das Kind hat tolle Haare. - Es hat irgendwas dabei. - Die Mütze ist richtig niedlich. - Das Kind trägt keine Brille. → Lösung: - Seine Hose ist grau. → genau - Das Kind hat tolle Haare. → wertend - Es hat irgendwas dabei. → ungenau - Die Mütze ist richtig niedlich. → wertend - Das Kind trägt keine Brille. → genau
   - Nr. 43: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Haare, blaue Jacke, blaue Hose, mit Brille, graue Mütze, orangefarbener Ball - Es trägt irgendein Oberteil. - Seine Hose hat eine bestimmte Farbe. - Auf dem Kopf ist etwas. - Die Brille sieht klasse aus. - Neben der Hand liegt ein orangefarbener Ball. → Lösung: - Es trägt irgendein Oberteil. → ungenau - Seine Hose hat eine bestimmte Farbe. → ungenau - Auf dem Kopf ist etwas. → ungenau - Die Brille sieht klasse aus. → wertend - Neben der Hand liegt ein orangefarbener Ball. → genau
-  - Nr. 44: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Haare, rote Jacke, schwarze Hose, ohne Brille, brauner Hut, grünes Buch - Der Kopf ist unbedeckt. - Das Kind hat blonde Haare. - Es hat irgendwas dabei. - Seine Hose ist schwarz. - Es trägt eine schicke Jacke. → Lösung: - Der Kopf ist unbedeckt. → stimmt nicht - Das Kind hat blonde Haare. → stimmt nicht - Es hat irgendwas dabei. → ungenau - Seine Hose ist schwarz. → genau - Es trägt eine schicke Jacke. → wertend
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe person-ordnen
 
@@ -221,8 +222,7 @@ Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, 
   - Nr. 40: Du beschreibst eine gesuchte Person auf dem Schulfest. - In der Hand hält es ein rotes Heft. - Auf der Nase sitzt eine runde Brille. - Gesucht wird ein Kind mit grüner Jacke. - Es hat blonde Haare. - Dazu trägt es eine schwarze Hose. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Auf der Nase sitzt eine runde Brille. 3. Es hat blonde Haare. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
   - Nr. 41: Du beschreibst eine gesuchte Person auf dem Schulfest. - Dazu trägt es eine schwarze Hose. - Auf der Nase sitzt eine runde Brille. - Es hat blonde Haare. - In der Hand hält es ein rotes Heft. - Gesucht wird ein Kind mit grüner Jacke. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Auf der Nase sitzt eine runde Brille. 3. Es hat blonde Haare. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
   - Nr. 42: Du beschreibst eine Person vom Pausenhof. - Die Frau ist groß und trägt einen blauen Mantel. - Ihre Haare sind kurz und grau. - Am Arm hängt eine gelbe Tasche. - Sie trägt braune Stiefel. → Lösung: 1. Die Frau ist groß und trägt einen blauen Mantel. 2. Ihre Haare sind kurz und grau. 3. Sie trägt braune Stiefel. 4. Am Arm hängt eine gelbe Tasche.
-  - Nr. 43: Du beschreibst eine gesuchte Person auf dem Schulfest. - In der Hand hält es ein rotes Heft. - Gesucht wird ein Kind mit grüner Jacke. - Dazu trägt es eine schwarze Hose. - Auf der Nase sitzt eine runde Brille. - Es hat blonde Haare. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Auf der Nase sitzt eine runde Brille. 3. Es hat blonde Haare. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe person-pruefen
 
@@ -249,6 +249,19 @@ Nr. | Text | Lösung | F1 | F2 | F3
 8 | Satz 1: Überschrift: Die Fransen Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist wunderschön und total gemütlich. Satz 4: An einem Ende hat er Fransen. Satz 5: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 5: nicht erfüllt, Satz 3
 9 | Satz 1: Überschrift: Schal gesucht Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist wunderschön und total gemütlich. Satz 4: Am Wochenende war ich im Kino. Satz 5: An einem Ende hat er Fransen. Satz 6: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: nicht erfüllt, Satz 4; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 4; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3
 ```
+
+### Aufgabe person-grenzfall
+
+- Aufgabe: Du denkst: „Das Mädchen ist traurig.“ Was schreibst du in die Beschreibung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Ihre Mundwinkel zeigen nach unten.“ – Das sieht man. Was sie fühlt, weißt du nicht.
+  - ✗ „Sie wirkt ziemlich unglücklich.“ – Auch „wirkt unglücklich“ ist deine Deutung.
+  - ✗ „Sie hat wahrscheinlich geweint.“ – Das ist eine Vermutung.
+  - ✗ „Sie sieht ganz schön traurig aus.“ – Das sagt dasselbe wie dein Gedanke. Was genau siehst du?
+- Lösung: „Ihre Mundwinkel zeigen nach unten.“
+- Erklärung: Schreib, was man sieht, nicht, was du daraus schließt.
+- Link: [../?via=tutor#person-grenzfall](../?via=tutor#person-grenzfall)
 
 ### Aufgabe person-eigener
 

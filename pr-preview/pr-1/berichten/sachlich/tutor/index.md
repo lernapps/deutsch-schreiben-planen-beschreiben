@@ -78,9 +78,11 @@ Typischer Fehler: Du schreibst wie eine spannende Geschichte.
 
 - Aufgabe `sach-form` (unten)
 
+- Aufgabe `sach-rede` (unten)
+
 - Aufgabe `sach-pruefen` (unten)
 
-- Aufgabe `sach-rede` (unten)
+- Aufgabe `sach-grenzfall` (unten)
 
 ### Du berichtest
 
@@ -95,7 +97,7 @@ Interaktiv: Die siebte Frage: Beantwortet mein Bericht die W-Fragen, sachlich, i
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Um halb zehn stieß ein Ball den Kürbis an. Der Kürbis rollte die Treppe hinunter.“ – Zeit, Ursache, Ablauf, ohne Gefühle.
   - ✗ „Plötzlich – oh nein! – flog ein Ball heran, und der arme Kürbis purzelte los.“ – Ausrufe und „armer Kürbis“ erzählen spannend.
-  - ✗ „Stell dir vor, wie ich mich erschrocken habe, als der Kürbis losrollte!“ – Gefühle und „stell dir vor“ gehören nicht in einen Bericht.
+  - ✗ „Stell dir vor, wie sehr ich mich erschrocken habe, als der große Kürbis plötzlich losrollte!“ – Gefühle und „stell dir vor“ gehören nicht in einen Bericht.
   - ✗ „Ein Ball wird den Kürbis anstoßen und er rollt dann hinunter.“ – Das steht in der Zukunft, nicht im Präteritum.
 - Lösung: „Um halb zehn stieß ein Ball den Kürbis an. Der Kürbis rollte die Treppe hinunter.“
 - Erklärung: Ein Bericht ist sachlich, in der Zeitfolge und im Präteritum.
@@ -138,6 +140,19 @@ Nr. | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 11 | Leider fiel der Stab zu Boden. | Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“? | Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“? | Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. | Präteritum und sachlich; Präteritum, aber nicht sachlich; Sachlich, aber nicht Präteritum; Weder sachlich noch Präteritum | Präteritum, aber nicht sachlich | Präteritum und sachlich | Sachlich, aber nicht Präteritum | Weder sachlich noch Präteritum
 12 | Oh nein, der arme Kürbis rollt davon! | Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“? | Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. | Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“? | Präteritum und sachlich; Präteritum, aber nicht sachlich; Sachlich, aber nicht Präteritum; Weder sachlich noch Präteritum | Weder sachlich noch Präteritum | Präteritum und sachlich | Präteritum, aber nicht sachlich | Sachlich, aber nicht Präteritum
 ```
+
+### Aufgabe sach-rede
+
+- Aufgabe: Frau Sommer hat „Schneller!“ gerufen. Wie steht das im Bericht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Frau Sommer feuerte die Klasse an.“ – Ohne wörtliche Rede, sachlich und im Präteritum.
+  - ✗ „Frau Sommer rief: ‚Schneller, schneller!‘“ – Das ist wörtliche Rede. Gib wieder, was sie tat.
+  - ✗ „Frau Sommer feuert die Klasse an.“ – Prüf die Zeitform.
+  - ✗ „Die liebe Frau Sommer half uns toll.“ – Das ist eine Meinung, und der Ruf fehlt.
+- Lösung: „Frau Sommer feuerte die Klasse an.“
+- Erklärung: Im Bericht gibst du Gesagtes ohne wörtliche Rede wieder.
+- Link: [../?via=tutor#sach-rede](../?via=tutor#sach-rede)
 
 ### Aufgabe sach-pruefen
 
@@ -208,18 +223,18 @@ Nr. | Text | Lösung | F1 | F2 | F3
 52 | Satz 1: Überschrift: Ein Kürbis rollte über den Schulhof Satz 2: Am Montag um halb zehn stellte Ben einen Kürbis auf die Treppe. Satz 3: Oh nein, plötzlich knallte ein Ball gegen den armen Kürbis! Satz 4: Der Kürbis rollte die Stufen hinunter. Satz 5: Unten fing ihn Frau Sommer auf. Satz 6: Vor dem Unfall kaufte Ben den Kürbis auf dem Markt. | Frage 1: erfüllt; Frage 2: nicht erfüllt, Satz 6; Frage 3: erfüllt; Frage 4: erfüllt; Frage 7: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 2: erfüllt; Frage 3: erfüllt; Frage 4: erfüllt; Frage 7: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 1; Frage 2: nicht erfüllt, Satz 6; Frage 3: erfüllt; Frage 4: erfüllt; Frage 7: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 2: nicht erfüllt, Satz 1; Frage 3: erfüllt; Frage 4: erfüllt; Frage 7: nicht erfüllt, Satz 3
 ```
 
-### Aufgabe sach-rede
+### Aufgabe sach-grenzfall
 
-- Aufgabe: Frau Sommer hat „Schneller!“ gerufen. Wie steht das im Bericht?
+- Aufgabe: „Der Ball flog leider gegen die Scheibe.“ Der Satz steht im Präteritum. Kann er so in den Bericht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Frau Sommer feuerte die Klasse an.“ – Ohne wörtliche Rede, sachlich und im Präteritum.
-  - ✗ „Frau Sommer rief: ‚Schneller, schneller!‘“ – Das ist wörtliche Rede. Gib wieder, was sie tat.
-  - ✗ „Frau Sommer feuert die Klasse an.“ – Prüf die Zeitform.
-  - ✗ „Die liebe Frau Sommer half uns toll.“ – Das ist eine Meinung, und der Ruf fehlt.
-- Lösung: „Frau Sommer feuerte die Klasse an.“
-- Erklärung: Im Bericht gibst du Gesagtes ohne wörtliche Rede wieder.
-- Link: [../?via=tutor#sach-rede](../?via=tutor#sach-rede)
+  - ✓ Nein, „leider“ sagt, wie ich es finde. Ich streiche es. – Ein einziges Wort kann wertend sein.
+  - ✗ Ja, denn ohne Ausrufezeichen ist ein Satz sachlich. – Auch ein ruhiger Satz kann eine Meinung enthalten.
+  - ✗ Ja, denn „leider“ gehört zu dem, was an diesem Tag wirklich geschehen ist. – Geschehen ist nur, dass der Ball flog.
+  - ✗ Nein, „flog“ muss zu „ist geflogen“ werden. – „Flog“ ist richtig: Präteritum.
+- Lösung: Nein, „leider“ sagt, wie ich es finde. Ich streiche es.
+- Erklärung: Sachlich heißt: kein Wort, das deine Meinung zeigt.
+- Link: [../?via=tutor#sach-grenzfall](../?via=tutor#sach-grenzfall)
 
 ### Aufgabe sach-bericht
 

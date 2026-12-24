@@ -85,6 +85,8 @@ Typischer Fehler: Du schreibst ganze Sätze in den Plan und hast damit schon den
 
 - Aufgabe `plan-fahrplan` (unten)
 
+- Aufgabe `plan-grenzfall` (unten)
+
 ### Du planst
 
 Die zweite Frage der Checkliste prüft, ob dein Text deinem Plan folgt.
@@ -111,12 +113,12 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
 - Aufgabe: Welcher Eintrag passt gut in einen Schreibplan?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Am Ende des Ausflugs waren alle sehr müde und froh. – Das ist schon ein ganzer Satz. Im Plan stehen Stichworte.
-  - ✓ Rückfahrt: müde, Lied im Bus – Kurze Stichworte, aus denen du später Sätze machst.
-  - ✗ Irgendetwas Schönes, das mir noch einfällt – Damit weißt du beim Schreiben nicht, was kommt.
-  - ✗ Ausflug – Das ist nur das Thema. Welcher Punkt kommt?
+  - ✗ Auf der Rückfahrt sangen wir im Bus ein Lied. – Das ist schon ein fertiger Satz. Im Plan stehen Stichworte.
+  - ✓ Rückfahrt: müde, Lied im Bus – Kurz, und du weißt, was du erzählen willst.
+  - ✗ Die Rückfahrt und alles, was da war – Damit weißt du beim Schreiben nicht, was kommt.
+  - ✗ Rückfahrt: schön, toll, super – Das sind Meinungen. Was ist geschehen?
 - Lösung: Rückfahrt: müde, Lied im Bus
-- Erklärung: Im Schreibplan stehen kurze Stichworte, keine fertigen Sätze.
+- Erklärung: Im Plan stehen Stichworte, die sagen, was passiert.
 - Link: [../?via=tutor#plan-stichwort](../?via=tutor#plan-stichwort)
 
 ### Aufgabe plan-ordnen
@@ -220,8 +222,20 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
   - Nr. 20: An welche Station gehört jeder Schritt? Tippe zuerst eine Karte an, dann eine Station. Anlass: Die Schülerzeitung sucht Berichte vom Zoobesuch der Klasse. Adressat: die Leserinnen und Leser der Schülerzeitung Schreibform: Bericht - „Ich ersetze ein Wort, das mein Leser nicht kennt.“ - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ - „Ich überlege, was der Leser danach wissen oder tun soll.“ - „Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.“ → Lösung: - „Ich ersetze ein Wort, das mein Leser nicht kennt.“ → 3 Schreiben oder 4 Überarbeiten - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ → 4 Überarbeiten - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ → 2 Plan - „Ich überlege, was der Leser danach wissen oder tun soll.“ → 1 Ziel und Adressat - „Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.“ → 3 Schreiben
   - Nr. 21: An welche Station gehört jeder Schritt? Tippe zuerst eine Karte an, dann eine Station. Anlass: Die Schülerzeitung sucht Berichte vom Zoobesuch der Klasse. Adressat: die Leserinnen und Leser der Schülerzeitung Schreibform: Bericht - „Ich frage mich, wer meinen Text lesen wird.“ - „Ich überlege, was der Leser danach wissen oder tun soll.“ - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ - „Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.“ - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ → Lösung: - „Ich frage mich, wer meinen Text lesen wird.“ → 1 Ziel und Adressat - „Ich überlege, was der Leser danach wissen oder tun soll.“ → 1 Ziel und Adressat - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ → 2 Plan - „Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.“ → 3 Schreiben - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ → 4 Überarbeiten
   - Nr. 22: An welche Station gehört jeder Schritt? Tippe zuerst eine Karte an, dann eine Station. Anlass: Die Schülerzeitung sucht Berichte vom Zoobesuch der Klasse. Adressat: die Leserinnen und Leser der Schülerzeitung Schreibform: Bericht - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ - „Ich frage mich, wer meinen Text lesen wird.“ - „Ich schreibe aus den Stichworten ganze Sätze.“ - „Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.“ - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ → Lösung: - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ → 4 Überarbeiten - „Ich frage mich, wer meinen Text lesen wird.“ → 1 Ziel und Adressat - „Ich schreibe aus den Stichworten ganze Sätze.“ → 3 Schreiben - „Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.“ → 3 Schreiben - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ → 2 Plan
-  - Nr. 23: An welche Station gehört jeder Schritt? Tippe zuerst eine Karte an, dann eine Station. Anlass: Die Schülerzeitung sucht Berichte vom Zoobesuch der Klasse. Adressat: die Leserinnen und Leser der Schülerzeitung Schreibform: Bericht - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ - „Ich ersetze ein Wort, das mein Leser nicht kennt.“ - „Ich schreibe aus den Stichworten ganze Sätze.“ - „Ich frage mich, wer meinen Text lesen wird.“ - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ → Lösung: - „Ich lese meinen Text und prüfe jede Frage der Checkliste.“ → 4 Überarbeiten - „Ich ersetze ein Wort, das mein Leser nicht kennt.“ → 3 Schreiben oder 4 Überarbeiten - „Ich schreibe aus den Stichworten ganze Sätze.“ → 3 Schreiben - „Ich frage mich, wer meinen Text lesen wird.“ → 1 Ziel und Adressat - „Ich ordne die Ideen in Anfang, Mitte und Schluss.“ → 2 Plan
-- Hier stehen die Nummern 1 bis 23 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe plan-grenzfall
+
+- Aufgabe: Unter „Schluss“ steht in deinem Plan „Picknick“. Gepicknickt habt ihr aber mittags, mitten auf der Wanderung. Was tust du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich schiebe „Picknick“ in die Mitte, an seine Stelle im Tag. – Der Plan folgt dem Tag, und das Picknick gehört zur Mitte.
+  - ✗ Ich lasse es am Schluss, weil Essen ein gutes Ende ist. – Dann stimmt die Reihenfolge des Tages nicht mehr.
+  - ✗ Ich streiche es, weil Essen nicht zum Wandern gehört. – Es gehört zum Tag. Nur die Stelle ist falsch.
+  - ✗ Ich schreibe es an den Anfang, damit man es nicht vergisst. – Am Anfang steht, wer, wann und wohin.
+- Lösung: Ich schiebe „Picknick“ in die Mitte, an seine Stelle im Tag.
+- Erklärung: Prüf den Plan vor dem Schreiben: Stimmt jede Stelle?
+- Link: [../?via=tutor#plan-grenzfall](../?via=tutor#plan-grenzfall)
 
 ### Aufgabe plan-eigener
 

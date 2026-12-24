@@ -230,15 +230,15 @@ Nr. | a.ideen | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 
 ### Aufgabe sammeln-streichen
 
-- Aufgabe: Du schreibst für neue Kinder, wie eure Schulbücherei funktioniert. Welche Idee streichst du?
+- Aufgabe: Du schreibst für neue Kinder, wie man in eurer Schulbücherei ein Buch ausleiht. Welche Idee streichst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Am Ausleihtisch steht eine Liste, in die man sich einträgt. – Das muss ein neues Kind wissen, um auszuleihen.
-  - ✗ Die Bücher bringt man nach zwei Wochen wieder zurück. – Ohne diese Angabe weiß das Kind nicht, wann es zurückgeben muss.
-  - ✗ Die Bücherei hat donnerstags in der großen Pause geöffnet. – Das sagt, wann man hingehen kann.
-  - ✓ Unsere Bibliothekarin mag am liebsten Geschichten über Pferde. – Das ist nett, hilft einem neuen Kind aber nicht, etwas auszuleihen.
-- Lösung: Unsere Bibliothekarin mag am liebsten Geschichten über Pferde.
-- Erklärung: Frag bei jeder Idee, ob dein Leser sie für dein Ziel braucht.
+  - ✓ Vor drei Jahren bekam die Bücherei neue Regale. – Es geht zwar um die Bücherei, aber zum Ausleihen braucht man es nicht.
+  - ✗ Nachschlagewerke darf man nicht mit nach Hause nehmen. – Das muss man beim Ausleihen wissen.
+  - ✗ Wer ein Buch verliert, sagt es am Ausleihtisch. – Das kann beim Ausleihen wichtig werden.
+  - ✗ Zum Ausleihen nennt man seinen Namen und die Klasse. – Ohne das kann man nichts ausleihen.
+- Lösung: Vor drei Jahren bekam die Bücherei neue Regale.
+- Erklärung: Passt zum Thema heißt noch nicht: passt zum Ziel.
 - Link: [../?via=tutor#sammeln-streichen](../?via=tutor#sammeln-streichen)
 
 ### Aufgabe sammeln-eigene

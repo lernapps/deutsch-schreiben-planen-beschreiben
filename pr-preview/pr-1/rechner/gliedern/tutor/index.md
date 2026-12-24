@@ -80,23 +80,27 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
 
 - Aufgabe `gliedern-befehl` (unten)
 
-- Aufgabe `gliedern-feld` (unten)
-
 - Aufgabe `gliedern-ueberschrift` (unten)
 
+- Aufgabe `gliedern-feld` (unten)
+
 - Aufgabe `gliedern-zuviel` (unten)
+
+### Du bist dran
+
+- Aufgabe `gliedern-eigener` (unten)
 
 ### Aufgabe gliedern-einstieg
 
 - Aufgabe: Was macht Bens Text am schnellsten übersichtlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Überschrift und für jeden Gedanken einen neuen Absatz. – So findet der Leser Zutaten, Schritte und Schluss sofort.
-  - ✗ Jedes Wort in Fettdruck, damit man alles gut lesen kann. – Wenn alles fett ist, sticht nichts hervor.
-  - ✗ Eine andere Schriftart für jeden Satz, damit es bunt wird. – Viele Schriftarten lenken ab und ordnen nichts.
-  - ✗ Alle Sätze größer schreiben, bis die Seite voll ist. – Größere Schrift trennt die Gedanken nicht.
+  - ✓ Eine Überschrift und für jeden Gedanken einen neuen Absatz. – So sieht man, worum es geht und was zusammengehört.
+  - ✗ Jeden Satz in eine eigene Zeile, mit etwas Abstand dazwischen. – Dann sieht man nicht, was zusammengehört.
+  - ✗ Die wichtigsten Wörter in jedem Satz fett hervorheben. – Das ordnet den Text nicht.
+  - ✗ Eine größere Schrift und breitere Ränder an beiden Seiten. – Lesbarer vielleicht, aber nicht geordnet.
 - Lösung: Eine Überschrift und für jeden Gedanken einen neuen Absatz.
-- Erklärung: Absätze und eine Überschrift zeigen dem Leser den Aufbau.
+- Erklärung: Überschrift und Absätze zeigen den Aufbau.
 - Link: [../?via=tutor#gliedern-einstieg](../?via=tutor#gliedern-einstieg)
 
 ### Aufgabe gliedern-befehl
@@ -106,6 +110,19 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
 - Lösung: Du hast den Gruß ganz oben getippt, er gehört ans Ende. – Ausschneiden, dann Einfügen; Die Grußzeile brauchst du auch in einem zweiten Brief. – Kopieren, dann Einfügen; Ein überflüssiger Satz soll weg. – Löschen; Du hast versehentlich etwas gelöscht. – Rückgängig
 - Erklärung: Ausschneiden und Einfügen verschiebt Text, Kopieren und Einfügen verdoppelt ihn.
 - Link: [../?via=tutor#gliedern-befehl](../?via=tutor#gliedern-befehl)
+
+### Aufgabe gliedern-ueberschrift
+
+- Aufgabe: Ein Text erzählt vom Sporttag: Wettlauf, Weitwurf, Siegerehrung. Welche Überschrift passt zum ganzen Text?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Wettlauf – Das ist nur ein Teil.
+  - ✓ Unser Sporttag – Sie umfasst alle drei Teile.
+  - ✗ Wettlauf und Weitwurf – Die Siegerehrung fehlt.
+  - ✗ Die Siegerehrung – Das ist nur der letzte Teil.
+- Lösung: Unser Sporttag
+- Erklärung: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
+- Link: [../?via=tutor#gliedern-ueberschrift](../?via=tutor#gliedern-ueberschrift)
 
 ### Aufgabe gliedern-feld
 
@@ -177,32 +194,28 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
   - Nr. 59: Gliedere den Text über das Klassentier für neue Kinder. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Unser Klassentier ist der Hamster Krümel. Er hat braunes Fell und einen weißen Bauch. Seine Backen sind oft ganz dick. Er frisst Körner und Gurkenstücke. Wasser bekommt er jeden Morgen frisch. Tagsüber schläft er, darum sind wir leise. - Krümel, unser Klassenhamster - Gurkenstücke - Tiere im Wald - Morgens in der Klasse → Lösung: Überschrift wählen: Krümel, unser Klassenhamster Absatz vor diesem Satz setzen: Er hat braunes Fell und einen weißen Bauch. / Er frisst Körner und Gurkenstücke.
   - Nr. 60: Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Am Dienstag besuchte unsere Klasse den Zoo. Um acht Uhr trafen wir uns am Schultor. Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle. Im Zoo sahen wir zuerst die Pinguine beim Füttern. Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte. Um 14 Uhr waren wir zurück an der Schule. Alle fanden, dass sich der Ausflug gelohnt hat. - Unser Besuch im Zoo - Mit der Straßenbahn - Ein Dienstag - Der Elefant → Lösung: Überschrift wählen: Unser Besuch im Zoo Absatz vor diesem Satz setzen: Um acht Uhr trafen wir uns am Schultor. / Im Zoo sahen wir zuerst die Pinguine beim Füttern. / Um 14 Uhr waren wir zurück an der Schule.
   - Nr. 61: Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Am Dienstag besuchte unsere Klasse den Zoo. Um acht Uhr trafen wir uns am Schultor. Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle. Im Zoo sahen wir zuerst die Pinguine beim Füttern. Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte. Um 14 Uhr waren wir zurück an der Schule. Alle fanden, dass sich der Ausflug gelohnt hat. - Der Elefant - Unser Besuch im Zoo - Mit der Straßenbahn - Ein Dienstag → Lösung: Überschrift wählen: Unser Besuch im Zoo Absatz vor diesem Satz setzen: Um acht Uhr trafen wir uns am Schultor. / Im Zoo sahen wir zuerst die Pinguine beim Füttern. / Um 14 Uhr waren wir zurück an der Schule.
-  - Nr. 62: Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Am Dienstag besuchte unsere Klasse den Zoo. Um acht Uhr trafen wir uns am Schultor. Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle. Im Zoo sahen wir zuerst die Pinguine beim Füttern. Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte. Um 14 Uhr waren wir zurück an der Schule. Alle fanden, dass sich der Ausflug gelohnt hat. - Ein Dienstag - Mit der Straßenbahn - Unser Besuch im Zoo - Der Elefant → Lösung: Überschrift wählen: Unser Besuch im Zoo Absatz vor diesem Satz setzen: Um acht Uhr trafen wir uns am Schultor. / Im Zoo sahen wir zuerst die Pinguine beim Füttern. / Um 14 Uhr waren wir zurück an der Schule.
-  - Nr. 63: Gliedere den Text über das Klassentier für neue Kinder. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Unser Klassentier ist der Hamster Krümel. Er hat braunes Fell und einen weißen Bauch. Seine Backen sind oft ganz dick. Er frisst Körner und Gurkenstücke. Wasser bekommt er jeden Morgen frisch. Tagsüber schläft er, darum sind wir leise. - Tiere im Wald - Gurkenstücke - Krümel, unser Klassenhamster - Morgens in der Klasse → Lösung: Überschrift wählen: Krümel, unser Klassenhamster Absatz vor diesem Satz setzen: Er hat braunes Fell und einen weißen Bauch. / Er frisst Körner und Gurkenstücke.
-- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe gliedern-ueberschrift
-
-- Aufgabe: Ein Text erzählt vom Sporttag: Wettlauf, Weitwurf, Siegerehrung. Welche Überschrift passt zum ganzen Text?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Wettlauf – Das ist nur ein Teil.
-  - ✓ Unser Sporttag – Sie umfasst alle drei Teile.
-  - ✗ Die Schule – Zu weit: Der Text handelt nicht von der Schule insgesamt.
-  - ✗ Die Siegerehrung – Das ist nur der letzte Teil.
-- Lösung: Unser Sporttag
-- Erklärung: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
-- Link: [../?via=tutor#gliedern-ueberschrift](../?via=tutor#gliedern-ueberschrift)
+- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe gliedern-zuviel
 
-- Aufgabe: Alis Bericht hat nach jedem Satz einen neuen Absatz. Was ist das Problem?
+- Aufgabe: „Wir kochten Nudeln. Dazu gab es Soße aus Tomaten. Nach dem Essen spielten wir Fangen.“ Wo beginnt ein neuer Absatz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man sieht nicht mehr, welche Sätze zusammengehören. – Ein Absatz bündelt, was zu einem Gedanken gehört.
-  - ✗ Der Text wird dadurch zu kurz für eine Überschrift. – Die Länge ändert sich nicht.
-  - ✗ Die Sätze stehen nun in der falschen Reihenfolge. – Absätze ändern die Reihenfolge nicht.
-  - ✗ Jeder Absatz braucht jetzt eine eigene Schriftart. – Absätze brauchen keine eigene Schrift.
-- Lösung: Man sieht nicht mehr, welche Sätze zusammengehören.
+  - ✓ Vor „Nach dem Essen“, denn dort beginnt etwas Neues. – Kochen und Soße gehören zusammen, das Spielen nicht.
+  - ✗ Vor „Dazu“, denn jeder Satz bekommt seinen Absatz. – Die Soße gehört noch zum Essen.
+  - ✗ Vor „Dazu“ und vor „Nach“, dann sind es drei. – Nicht jeder Satz ist ein neuer Gedanke.
+  - ✗ Nirgends, denn alles geschah am selben Tag. – Essen und Spielen sind zwei Gedanken.
+- Lösung: Vor „Nach dem Essen“, denn dort beginnt etwas Neues.
 - Erklärung: Neuer Gedanke, neuer Absatz, nicht neuer Satz.
 - Link: [../?via=tutor#gliedern-zuviel](../?via=tutor#gliedern-zuviel)
+
+### Aufgabe gliedern-eigener
+
+- Aufgabe: Stell dir vor, du hast diese Notizen für einen Zettel an die neue Klasse: *Aquarium · Fische füttern · einmal am Tag · Montags Wasser prüfen · nicht an die Scheibe klopfen*. Schreib den Zettel mit Überschrift und zwei Absätzen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Überschrift sagt, worum es geht. Quelle: [/rechner/gliedern/#regel](../../../rechner/gliedern/#regel)
+  - P2 (Inhalt) Jeder Absatz hält zusammen, was zu einem Gedanken gehört. Quelle: [/rechner/gliedern/#regel](../../../rechner/gliedern/#regel)
+- Musterantwort: **Unsere Fische** Wir füttern die Fische einmal am Tag. Montags prüfen wir das Wasser. Bitte klopft nicht an die Scheibe.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#gliedern-eigener](../?via=tutor#gliedern-eigener)

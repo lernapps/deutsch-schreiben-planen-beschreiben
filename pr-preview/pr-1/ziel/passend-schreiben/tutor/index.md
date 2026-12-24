@@ -82,11 +82,11 @@ Typischer Fehler: Du schreibst jedem gleich, so wie du sprichst.
 
 ### Übungen
 
+- Aufgabe `passend-kind` (unten)
+
 - Aufgabe `passend-urteil` (unten)
 
 - Aufgabe `passend-streichen` (unten)
-
-- Aufgabe `passend-kind` (unten)
 
 - Aufgabe `passend-anrede` (unten)
 
@@ -106,10 +106,23 @@ Interaktiv: Die erste Frage der Checkliste: Weiß ich, für wen und wozu ich sch
   - ✗ „Hi Frau Demir, wir wollen die Wand im Flur für unsere Bilder haben, okay? Meldet euch, Lea.“ – Zu locker: „Hi“, „okay“ und „meldet euch“ passen zu Freunden.
   - ✓ „Sehr geehrte Frau Demir, dürfen wir die Wand im Flur für unsere Bilder nutzen? Viele Grüße, Lea“ – Höfliche Anrede, klare Bitte, und Frau Demir weiß, worum es geht.
   - ✗ „Sehr geehrte Frau Demir, die Wand im Flur ist leer und unsere Bilder sind fertig. Viele Grüße, Lea“ – Höflich, aber ohne Bitte. Frau Demir weiß nicht, was sie tun soll.
-  - ✗ „Sehr geehrte Frau Demir, ich erzähle Ihnen heute von meinem Hund, der gern Bilder ansieht. Lea“ – Die Anrede stimmt, aber der Inhalt hat nichts mit der Bitte zu tun.
+  - ✗ „Sehr geehrte Frau Demir, dürfen wir bitte im Flur etwas aufhängen? Viele liebe Grüße, Lea“ – Höflich, aber ungenau: Welche Wand, und was soll dorthin?
 - Lösung: „Sehr geehrte Frau Demir, dürfen wir die Wand im Flur für unsere Bilder nutzen? Viele Grüße, Lea“
 - Erklärung: Die Nachricht muss zur Person und zum Ziel passen.
 - Link: [../?via=tutor#passend-einstieg](../?via=tutor#passend-einstieg)
+
+### Aufgabe passend-kind
+
+- Aufgabe: Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“ – Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht.
+  - ✓ „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
+  - ✗ „Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“ – Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung.
+  - ✗ „Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“ – Er erfährt, wie lange, aber nicht, wie er putzt.
+- Lösung: „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“
+- Erklärung: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
+- Link: [../?via=tutor#passend-kind](../?via=tutor#passend-kind)
 
 ### Aufgabe passend-urteil
 
@@ -205,19 +218,6 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
   - Nr. 54: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Die Aula wurde 1998 gebaut. - Am Samstag um 15 Uhr ist unser Klassenfest. - Gestern habe ich in Mathe eine Zwei geschrieben. - Kommst du? Sag mir bis Donnerstag Bescheid. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. - Liebe Oma, → Lösung: - Die Aula wurde 1998 gebaut. → streichen - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Gestern habe ich in Mathe eine Zwei geschrieben. → streichen - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt - Liebe Oma, → bleibt
   - Nr. 55: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Am Samstag um 15 Uhr ist unser Klassenfest. - Liebe Oma, - Kommst du? Sag mir bis Donnerstag Bescheid. - Mein Zimmer habe ich immer noch nicht aufgeräumt. - Es findet in der Aula der Schule statt. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → Lösung: - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Liebe Oma, → bleibt - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Mein Zimmer habe ich immer noch nicht aufgeräumt. → streichen - Es findet in der Aula der Schule statt. → bleibt - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt
 - Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe passend-kind
-
-- Aufgabe: Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“ – Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht.
-  - ✓ „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
-  - ✗ „Du weißt schon, wie man putzt. Mach es so wie immer, dann klappt es.“ – Er weiß es nicht, darum fragt er. Die Schritte fehlen.
-  - ✗ „Zähne sind sehr wichtig. Ohne Zähne könntest du gar nichts Gutes essen.“ – Das ist wahr, erklärt aber nicht, wie man putzt.
-- Lösung: „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“
-- Erklärung: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
-- Link: [../?via=tutor#passend-kind](../?via=tutor#passend-kind)
 
 ### Aufgabe passend-anrede
 

@@ -76,11 +76,13 @@ Typischer Fehler: Mehr Fett und mehr Schriftarten machen den Text „schöner“
 
 - Aufgabe `formatieren-stil` (unten)
 
-- Aufgabe `formatieren-feld` (unten)
-
 - Aufgabe `formatieren-schrift` (unten)
 
 - Aufgabe `formatieren-verschieben` (unten)
+
+- Aufgabe `formatieren-feld` (unten)
+
+- Aufgabe `formatieren-grenzfall` (unten)
 
 ### Probier es im Programm
 
@@ -127,6 +129,27 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
 9 | Der Ausflug ist am Montag. | Montag | Kursiv ist für Titel. Den Tag sucht man sofort. | Den Tag muss der Leser schnell finden. | fett; kursiv; normal | fett | kursiv | normal
 ```
 
+### Aufgabe formatieren-schrift
+
+- Aufgabe: Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nimm eine Schrift und hebe nur das Gesuchte fett hervor. – So findet der Leser Tag, Uhrzeit und Ort.
+  - ✗ Nimm zwei Schriften: eine für den Gruß, eine für den Rest. – Auch die zweite Schrift hilft niemandem beim Finden.
+  - ✗ Schreib lieber alles fett, dann braucht es nur eine Schrift. – Was überall fett ist, fällt nirgends auf.
+  - ✗ Schreib jede Zeile kursiv, das wirkt besonders festlich. – Kursiv ist für Titel.
+- Lösung: Nimm eine Schrift und hebe nur das Gesuchte fett hervor.
+- Erklärung: Eine Schrift reicht.
+- Link: [../?via=tutor#formatieren-schrift](../?via=tutor#formatieren-schrift)
+
+### Aufgabe formatieren-verschieben
+
+- Aufgabe: Der Satz mit der Uhrzeit steht zu weit unten. Bring die Schritte zum Verschieben ohne Neutippen in die richtige Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Den Satz markieren., 2. Den Satz ausschneiden., 3. An die neue Stelle klicken., 4. Den Satz einfügen.
+- Erklärung: Ausschneiden nimmt den Satz mit, Einfügen setzt ihn an der neuen Stelle wieder ein.
+- Link: [../?via=tutor#formatieren-verschieben](../?via=tutor#formatieren-verschieben)
+
 ### Aufgabe formatieren-feld
 
 - Was zu tun ist: Ein Text steht in einem Schreibfeld. Das Kind setzt Absätze vor Sätze und wählt eine Überschrift, oder es stellt hervorgehobene Wörter auf den richtigen Stil (fett, kursiv, normal). Ein Schritt lässt sich rückgängig machen. Dann drückt es „Prüfen“.
@@ -139,31 +162,18 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
   - Nr. 1: Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Liebe Eltern, bald ist unser toller Ausflug. Wir sehen am 12. Mai das Stück Der Froschkönig. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Der Froschkönig (normal), 8 Uhr (normal), Bahnhof (normal), leckeres (kursiv) → Lösung: toller: normal 12. Mai: fett Der Froschkönig: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal
   - Nr. 2: Im Aushang ist zu viel hervorgehoben. Fett: nur Tag, Uhrzeit und Ort. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Wir laden euch ganz herzlich zu unserer Aufführung ein. Wir spielen das Stück Der Löwe und die Maus. Sie findet am Freitag um 15 Uhr in der Aula statt. Kommt bitte alle, es wird sehr schön. herzlich (fett), Der Löwe und die Maus (normal), Freitag (normal), 15 Uhr (normal), Aula (normal), alle (kursiv), sehr schön (fett) → Lösung: herzlich: normal Der Löwe und die Maus: kursiv Freitag: fett 15 Uhr: fett Aula: fett alle: normal sehr schön: normal
 
-### Aufgabe formatieren-schrift
+### Aufgabe formatieren-grenzfall
 
-- Aufgabe: Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?
+- Aufgabe: Auf einem Zettel ist noch nichts fett. Der Treffpunkt wurde geändert: statt am Bahnhof jetzt am Rathaus. Was hebst du hervor?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nimm eine Schrift und hebe nur das Gesuchte fett hervor. – So findet der Leser Tag, Uhrzeit und Ort.
-  - ✗ Nimm noch eine fünfte Schrift für den Ort des Festes. – Jede neue Schrift lenkt mehr ab.
-  - ✗ Schreib lieber alles fett, dann braucht es nur eine Schrift. – Was überall fett ist, fällt nirgends auf.
-  - ✗ Schreib jede Zeile kursiv, das wirkt besonders festlich. – Kursiv ist für Titel.
-- Lösung: Nimm eine Schrift und hebe nur das Gesuchte fett hervor.
-- Erklärung: Eine Schrift reicht.
-- Link: [../?via=tutor#formatieren-schrift](../?via=tutor#formatieren-schrift)
-
-### Aufgabe formatieren-verschieben
-
-- Aufgabe: Der Satz mit der Uhrzeit steht zu weit unten. Wie verschiebst du ihn am Rechner, ohne neu zu tippen?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Markieren, ausschneiden, an die neue Stelle klicken, einfügen. – Ausschneiden nimmt den Satz mit, Einfügen setzt ihn wieder ein.
-  - ✗ Markieren, kopieren, an die neue Stelle klicken, einfügen. – Dann steht der Satz zweimal im Text.
-  - ✗ Markieren, löschen, an die neue Stelle klicken, einfügen. – Beim Löschen wird nichts zum Einfügen gemerkt.
-  - ✗ An die neue Stelle klicken, einfügen, dann markieren. – Du hast noch nichts ausgeschnitten.
-- Lösung: Markieren, ausschneiden, an die neue Stelle klicken, einfügen.
-- Erklärung: Ausschneiden und Einfügen verschieben Text.
-- Link: [../?via=tutor#formatieren-verschieben](../?via=tutor#formatieren-verschieben)
+  - ✓ Nur „am Rathaus“, denn das muss jeder sofort sehen. – Fett zeigt das, was der Leser sucht und nicht verpassen darf.
+  - ✗ Den ganzen Satz über den Treffpunkt und den Gruß. – Je mehr fett ist, desto weniger fällt auf.
+  - ✗ „Bahnhof“ und „Rathaus“, denn beides sind Orte. – Wer nur die fetten Wörter liest, geht vielleicht zum Bahnhof.
+  - ✗ Nichts, denn fett sind nur Tage und Uhrzeiten. – Auch ein Ort kann die gesuchte Angabe sein.
+- Lösung: Nur „am Rathaus“, denn das muss jeder sofort sehen.
+- Erklärung: Frag: Was muss mein Leser finden?
+- Link: [../?via=tutor#formatieren-grenzfall](../?via=tutor#formatieren-grenzfall)
 
 ### Aufgabe formatieren-programm
 

@@ -78,13 +78,15 @@ Typischer Fehler: „schön“ beschreibt nichts.
 
 ### Übungen
 
-- Aufgabe `gegenstand-wort` (unten)
-
 - Aufgabe `gegenstand-praesens` (unten)
+
+- Aufgabe `gegenstand-wort` (unten)
 
 - Aufgabe `gegenstand-bild` (unten)
 
 - Aufgabe `gegenstand-ordnen` (unten)
+
+- Aufgabe `gegenstand-grenzfall` (unten)
 
 ### Du beschreibst
 
@@ -107,6 +109,19 @@ Interaktiv: Eine grüne Tasche mit drei Außentaschen und einem Herz als Anhäng
 - Erklärung: Eine Beschreibung nennt Merkmale, die man sehen kann.
 - Link: [../?via=tutor#gegenstand-einstieg](../?via=tutor#gegenstand-einstieg)
 
+### Aufgabe gegenstand-praesens
+
+- Aufgabe: Welcher Satz passt in eine Beschreibung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die Uhr hatte ein rundes Zifferblatt aus Glas.“ – Das steht im Präteritum. Beschreibungen stehen im Präsens.
+  - ✓ „Die Uhr hat ein rundes Zifferblatt aus Glas.“ – Präsens, sachlich und genau.
+  - ✗ „Die Uhr wird ein rundes Zifferblatt haben.“ – Das spricht von der Zukunft.
+  - ✗ „Die Uhr hat ein besonders hübsches Zifferblatt.“ – „Hübsch“ ist eine Meinung, auch wenn es höflich klingt.
+- Lösung: „Die Uhr hat ein rundes Zifferblatt aus Glas.“
+- Erklärung: Beschreibungen stehen im Präsens und bleiben sachlich.
+- Link: [../?via=tutor#gegenstand-praesens](../?via=tutor#gegenstand-praesens)
+
 ### Aufgabe gegenstand-wort
 
 - Aufgabe: „„{a.satz}“ Welches Wort für die Form passt statt **{a.schwach}**?“
@@ -121,28 +136,15 @@ Interaktiv: Eine grüne Tasche mit drei Außentaschen und einem Herz als Anhäng
 
 ```
 Nr. | a.satz | a.schwach | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Die Kiste ist merkwürdig geformt (sie hat lauter gerade Seiten). | merkwürdig geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | eckig | rund | oval | spitz
-2 | Das Schild ist irgendwie anders geformt (ein Kreis, der in die Länge gezogen ist). | irgendwie anders geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | oval | rund | eckig | spitz
-3 | Der Deckel ist irgendwie geformt (er sieht aus wie ein Kreis). | irgendwie geformt | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | rund | oval | eckig | spitz
-4 | Die Brotdose ist so komisch geformt (sie hat vier gerade Kanten). | so komisch geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | eckig | rund | oval | spitz
-5 | Der Spiegel ist besonders geformt (er sieht aus wie ein Ei). | besonders geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | oval | rund | eckig | spitz
-6 | Der Teller ist nett geformt (sein Rand ist überall gleich weit von der Mitte). | nett geformt | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | rund | oval | eckig | spitz
-7 | Der Stift ist vorn so komisch (er läuft schmal zusammen und pikst). | so komisch | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | rund; oval; eckig; spitz | spitz | rund | oval | eckig
-8 | Der Hut ist oben merkwürdig (er läuft nach oben schmal zusammen wie eine Nadel). | merkwürdig | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | rund; oval; eckig; spitz | spitz | rund | oval | eckig
+1 | Die Kiste ist merkwürdig geformt (wie ein Schuhkarton). | merkwürdig geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | eckig | rund | oval | spitz
+2 | Das Schild ist irgendwie anders geformt (wie eine Wassermelone). | irgendwie anders geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | oval | rund | eckig | spitz
+3 | Der Deckel ist irgendwie geformt (wie bei einem Rad). | irgendwie geformt | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | rund | oval | eckig | spitz
+4 | Die Brotdose ist so komisch geformt (wie ein Ziegelstein). | so komisch geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | eckig | rund | oval | spitz
+5 | Der Spiegel ist besonders geformt (wie ein Ei). | besonders geformt | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | oval | rund | eckig | spitz
+6 | Der Teller ist nett geformt (wie eine Münze). | nett geformt | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | Spitz heißt: Es läuft vorn schmal zusammen und kann piksen. | rund; oval; eckig; spitz | rund | oval | eckig | spitz
+7 | Der Stift ist vorn so komisch (wie eine Nadel). | so komisch | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | rund; oval; eckig; spitz | spitz | rund | oval | eckig
+8 | Der Hut ist oben merkwürdig (wie das untere Ende einer Schultüte). | merkwürdig | Rund heißt: überall gleich weit von der Mitte, wie ein Rad. | Oval heißt: rund, aber länger als breit, wie ein Ei. | Eckig heißt: mit Ecken und Kanten, wie ein Würfel. | rund; oval; eckig; spitz | spitz | rund | oval | eckig
 ```
-
-### Aufgabe gegenstand-praesens
-
-- Aufgabe: Welcher Satz passt in eine Beschreibung?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Die Uhr hatte ein rundes Zifferblatt aus Glas.“ – Das steht im Präteritum. Beschreibungen stehen im Präsens.
-  - ✓ „Die Uhr hat ein rundes Zifferblatt aus Glas.“ – Präsens, sachlich und genau.
-  - ✗ „Die Uhr wird ein rundes Zifferblatt haben.“ – Das spricht von der Zukunft.
-  - ✗ „Die Uhr hat ein supercooles Zifferblatt.“ – „Supercool“ ist eine Meinung.
-- Lösung: „Die Uhr hat ein rundes Zifferblatt aus Glas.“
-- Erklärung: Beschreibungen stehen im Präsens und bleiben sachlich.
-- Link: [../?via=tutor#gegenstand-praesens](../?via=tutor#gegenstand-praesens)
 
 ### Aufgabe gegenstand-bild
 
@@ -204,8 +206,7 @@ Nr. | a.satz | a.schwach | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F
   - Nr. 49: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: blaue Tasche, zwei Außentaschen, Anhänger Herz - Rechts hängt ein total süßer Anhänger. - Vorn ist irgendetwas aufgenäht. - Die Tasche ist gelb. → Lösung: - Rechts hängt ein total süßer Anhänger. → wertend - Vorn ist irgendetwas aufgenäht. → ungenau - Die Tasche ist gelb. → stimmt nicht
   - Nr. 50: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: grüne Tasche, eine Außentasche, Anhänger Ball - Vorn ist es richtig praktisch. - An der Seite baumelt so ein Ding. - Die Tasche ist grün. → Lösung: - Vorn ist es richtig praktisch. → wertend - An der Seite baumelt so ein Ding. → ungenau - Die Tasche ist grün. → genau
   - Nr. 51: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Tasche, eine Außentasche, Anhänger Ball - Vorn ist es richtig praktisch. - Rechts hängt ein Ball als Anhänger. - Die Tasche ist gelb. → Lösung: - Vorn ist es richtig praktisch. → wertend - Rechts hängt ein Ball als Anhänger. → genau - Die Tasche ist gelb. → stimmt nicht
-  - Nr. 52: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Tasche, eine Außentasche, Anhänger Ball - Die Tasche hat irgendeine Farbe. - Vorn sitzen zwei Außentaschen. - Rechts hängt ein Ball als Anhänger. → Lösung: - Die Tasche hat irgendeine Farbe. → ungenau - Vorn sitzen zwei Außentaschen. → stimmt nicht - Rechts hängt ein Ball als Anhänger. → genau
-- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe gegenstand-ordnen
 
@@ -266,8 +267,20 @@ Nr. | a.satz | a.schwach | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F
   - Nr. 48: Du beschreibst deine Schreibtischlampe. - Unten steht ein runder Fuß. - Darüber sitzt ein Arm mit zwei Gelenken. - Sie ist etwa so hoch wie eine Flasche. - Am Ende des Arms hängt ein grüner Schirm. - Es ist eine Schreibtischlampe aus Metall. → Lösung: 1. Es ist eine Schreibtischlampe aus Metall. 2. Sie ist etwa so hoch wie eine Flasche. 3. Unten steht ein runder Fuß. 4. Darüber sitzt ein Arm mit zwei Gelenken. 5. Am Ende des Arms hängt ein grüner Schirm.
   - Nr. 49: Du beschreibst deine Schreibtischlampe. - Darüber sitzt ein Arm mit zwei Gelenken. - Sie ist etwa so hoch wie eine Flasche. - Es ist eine Schreibtischlampe aus Metall. - Am Ende des Arms hängt ein grüner Schirm. - Unten steht ein runder Fuß. → Lösung: 1. Es ist eine Schreibtischlampe aus Metall. 2. Sie ist etwa so hoch wie eine Flasche. 3. Unten steht ein runder Fuß. 4. Darüber sitzt ein Arm mit zwei Gelenken. 5. Am Ende des Arms hängt ein grüner Schirm.
   - Nr. 50: Du beschreibst deinen Rucksack für das Fundbüro. - Am linken Reißverschluss hängt ein kleiner Stern. - Gesucht wird ein blauer Rucksack. - An der Seite steckt eine Trinkflasche. - Vorn hat er zwei Außentaschen. - Er ist ungefähr so hoch wie ein Schulheft. → Lösung: 1. Gesucht wird ein blauer Rucksack. 2. Er ist ungefähr so hoch wie ein Schulheft. 3. Am linken Reißverschluss hängt ein kleiner Stern. 4. An der Seite steckt eine Trinkflasche. 5. Vorn hat er zwei Außentaschen.
-  - Nr. 51: Du beschreibst deinen Rucksack für das Fundbüro. - An der Seite steckt eine Trinkflasche. - Er ist ungefähr so hoch wie ein Schulheft. - Vorn hat er zwei Außentaschen. - Am linken Reißverschluss hängt ein kleiner Stern. - Gesucht wird ein blauer Rucksack. → Lösung: 1. Gesucht wird ein blauer Rucksack. 2. Er ist ungefähr so hoch wie ein Schulheft. 3. An der Seite steckt eine Trinkflasche. 4. Vorn hat er zwei Außentaschen. 5. Am linken Reißverschluss hängt ein kleiner Stern.
-- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe gegenstand-grenzfall
+
+- Aufgabe: Welche Angabe ist eine Meinung, obwohl sie sachlich klingt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Die Tasche hat vorn ein praktisches Fach.“ – Was praktisch ist, findet jeder anders. Man sieht es nicht.
+  - ✗ „Die Tasche hat vorn ein flaches Fach.“ – „Flach“ kann man sehen und nachprüfen.
+  - ✗ „Die Tasche hat vorn ein Fach mit Klappe.“ – Die Klappe sieht man.
+  - ✗ „Die Tasche hat vorn ein schmales Fach.“ – „Schmal“ beschreibt die Form, man kann es nachmessen.
+- Lösung: „Die Tasche hat vorn ein praktisches Fach.“
+- Erklärung: Probe: Kann ein Fremder es am Gegenstand nachprüfen?
+- Link: [../?via=tutor#gegenstand-grenzfall](../?via=tutor#gegenstand-grenzfall)
 
 ### Aufgabe gegenstand-fundmeldung
 

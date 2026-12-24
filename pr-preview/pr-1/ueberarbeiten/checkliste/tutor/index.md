@@ -81,11 +81,13 @@ Typischer Fehler: Überarbeiten heißt nur Rechtschreibung prüfen.
 
 - Aufgabe `checkliste-wort` (unten)
 
+- Aufgabe `checkliste-wie` (unten)
+
 - Aufgabe `checkliste-frage` (unten)
 
 - Aufgabe `checkliste-pruefen` (unten)
 
-- Aufgabe `checkliste-wie` (unten)
+- Aufgabe `checkliste-grenzfall` (unten)
 
 ### Du prüfst
 
@@ -116,6 +118,14 @@ Typischer Fehler: Überarbeiten heißt nur Rechtschreibung prüfen.
 - Lösung: „Wir haben einen Turm gebaut. Er ist hoch und hat ein Dach.“
 - Erklärung: Ein Pronomen wie „er“ oder ein anderes passendes Wort ersetzt Wiederholungen.
 - Link: [../?via=tutor#checkliste-wort](../?via=tutor#checkliste-wort)
+
+### Aufgabe checkliste-wie
+
+- Aufgabe: Jede Frage der Checkliste hat ihre eigene Probe. Welche Probe gehört zu welcher Frage?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Ich frage bei jedem Satz, ob mein Leser ihn braucht. – 1: Leser und Ziel; Ich lege den Plan daneben und vergleiche Punkt für Punkt. – 2: Plan; Ich prüfe, ob die Überschrift zum ganzen Text passt. – 3: Überschrift; Ich lese laut und achte, wo ich stocke. – 4: verständlich
+- Erklärung: Jede Frage hat ihren eigenen Weg. Arbeite sie nacheinander ab.
+- Link: [../?via=tutor#checkliste-wie](../?via=tutor#checkliste-wie)
 
 ### Aufgabe checkliste-frage
 
@@ -225,18 +235,18 @@ Nr. | Text | Lösung | F1 | F2 | F3
 67 | Satz 1: Überschrift: Der Wasserschlauch Satz 2: Am Donnerstag besuchte unsere Klasse die Feuerwache. Satz 3: Zuerst zeigte sie sie ihnen, als er dort war. Satz 4: Danach durften wir den Wasserschlauch halten. Satz 5: Zum Schluss wussten alle, dass die Notrufnummer 112 ist. | Frage 1: erfüllt; Frage 2: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 4: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 2: erfüllt; Frage 3: erfüllt; Frage 4: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 1; Frage 2: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 4: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 2: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 4: nicht erfüllt, Satz 3
 ```
 
-### Aufgabe checkliste-wie
+### Aufgabe checkliste-grenzfall
 
-- Aufgabe: Du liest deinen Text mit Frage 2: Folgt er meinem Plan? Was tust du?
+- Aufgabe: „Gib Mehl in die Schüssel. Gib den Zucker dazu. Rühr den Zucker unter das Mehl.“ Ben findet: „Mehl“ und „Zucker“ stehen doppelt. Was rätst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich lege den Plan daneben und vergleiche Punkt für Punkt. – So findest du fehlende und verrutschte Stellen.
-  - ✗ Ich achte auf jedes Wort, das falsch geschrieben sein könnte. – Das ist eine andere Prüfung. Bleib bei einer Frage.
-  - ✗ Ich prüfe gleich alle Fragen zusammen, das geht schneller. – Dann übersiehst du leicht etwas.
-  - ✗ Ich lese nur den ersten Satz und schließe auf den Rest. – Ein Plan hat Anfang, Mitte und Schluss.
-- Lösung: Ich lege den Plan daneben und vergleiche Punkt für Punkt.
-- Erklärung: Jede Frage hat ihren eigenen Durchgang.
-- Link: [../?via=tutor#checkliste-wie](../?via=tutor#checkliste-wie)
+  - ✓ Lass es: Mit „ihn“ oder „es“ wüsste man nicht sicher, was gemeint ist. – Wiederholen ist kein Mangel, wenn es Klarheit schafft.
+  - ✗ Ersetze jedes zweite „Zucker“ durch „ihn“ und jedes zweite „Mehl“ durch „es“, damit nichts doppelt ist. – „Rühr ihn unter es“ versteht kaum jemand.
+  - ✗ Streiche den dritten Satz, dann steht nichts mehr doppelt. – Dann fehlt ein Schritt.
+  - ✗ Schreib statt „Mehl“ beim zweiten Mal „das weiße Zeug“. – Das ist ungenau und klingt, als wäre es etwas anderes.
+- Lösung: Lass es: Mit „ihn“ oder „es“ wüsste man nicht sicher, was gemeint ist.
+- Erklärung: Frage 4 heißt: verständlich. Eine Wiederholung stört nur, wenn sie nichts klärt.
+- Link: [../?via=tutor#checkliste-grenzfall](../?via=tutor#checkliste-grenzfall)
 
 ### Aufgabe checkliste-eigener
 

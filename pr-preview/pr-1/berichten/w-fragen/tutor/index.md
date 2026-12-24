@@ -77,13 +77,13 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 
 ### Übungen
 
+- Aufgabe `w-wie` (unten)
+
 - Aufgabe `w-sortieren` (unten)
 
 - Aufgabe `w-bericht` (unten)
 
 - Aufgabe `w-fehlt` (unten)
-
-- Aufgabe `w-wie` (unten)
 
 - Aufgabe `w-notizen` (unten)
 
@@ -94,11 +94,19 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Wann der Kürbis losgerollt ist. – Das gehört zum Ablauf.
   - ✗ Wo er lag und wohin er rollte. – Ohne den Ort weiß sie nicht, was passiert ist.
-  - ✓ Wie sehr Ben den Kürbis mag. – Die Vorliebe gehört nicht zum Geschehen.
+  - ✓ Welche Farbe der Kürbis hatte. – Die Farbe ändert nichts daran, was geschehen ist.
   - ✗ Wodurch er ins Rollen kam. – Die Ursache gehört zum „Warum“.
-- Lösung: Wie sehr Ben den Kürbis mag.
+- Lösung: Welche Farbe der Kürbis hatte.
 - Erklärung: Ein Bericht beantwortet die W-Fragen und lässt Unwichtiges weg.
 - Link: [../?via=tutor#w-einstieg](../?via=tutor#w-einstieg)
+
+### Aufgabe w-wie
+
+- Aufgabe: „Am Montag holte Herr Yilmaz den Ball mit einer Leiter vom Dach.“ Auf welche W-Frage antwortet jeder Teil?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Herr Yilmaz – Wer?; am Montag – Wann?; vom Dach – Wo?; mit einer Leiter – Wie?
+- Erklärung: Wie fragt nach der Art, etwas zu tun.
+- Link: [../?via=tutor#w-wie](../?via=tutor#w-wie)
 
 ### Aufgabe w-sortieren
 
@@ -153,7 +161,8 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 42: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - nach der zweiten Stunde - Ben aus der Klasse - um halb zehn - wegen eines Torschusses am Morgen - neben dem Fahrradständer - weil Ben ein Tor schießen wollte → Lösung: - nach der zweiten Stunde → Wann? - Ben aus der Klasse → Wer? - um halb zehn → Wann? - wegen eines Torschusses am Morgen → Warum? - neben dem Fahrradständer → Wo? - weil Ben ein Tor schießen wollte → Warum?
   - Nr. 43: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - der Hausmeister Herr Yilmaz - nach der zweiten Stunde - weil Ben ein Tor schießen wollte - neben dem Fahrradständer - wegen eines Torschusses am Morgen - weil ein Ball dagegen flog → Lösung: - der Hausmeister Herr Yilmaz → Wer? - nach der zweiten Stunde → Wann? - weil Ben ein Tor schießen wollte → Warum? - neben dem Fahrradständer → Wo? - wegen eines Torschusses am Morgen → Warum? - weil ein Ball dagegen flog → Warum?
   - Nr. 44: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - um halb zehn - auf der Treppe zum Schulhof - wegen eines Torschusses am Morgen - Ben aus der Klasse - weil Ben ein Tor schießen wollte - weil ein Ball dagegen flog → Lösung: - um halb zehn → Wann? - auf der Treppe zum Schulhof → Wo? - wegen eines Torschusses am Morgen → Warum? - Ben aus der Klasse → Wer? - weil Ben ein Tor schießen wollte → Warum? - weil ein Ball dagegen flog → Warum?
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 45: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - Ben aus der Klasse - der Hausmeister Herr Yilmaz - nach der zweiten Stunde - neben dem Fahrradständer - wegen eines Torschusses am Morgen - auf der Treppe zum Schulhof → Lösung: - Ben aus der Klasse → Wer? - der Hausmeister Herr Yilmaz → Wer? - nach der zweiten Stunde → Wann? - neben dem Fahrradständer → Wo? - wegen eines Torschusses am Morgen → Warum? - auf der Treppe zum Schulhof → Wo?
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-bericht
 
@@ -224,19 +233,6 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 - Lösung: Wann ist das passiert?
 - Erklärung: Prüf jede W-Frage einzeln.
 - Link: [../?via=tutor#w-fehlt](../?via=tutor#w-fehlt)
-
-### Aufgabe w-wie
-
-- Aufgabe: „Herr Yilmaz holte den Ball mit einer Leiter.“ Auf welche W-Frage antwortet „mit einer Leiter“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie? – Es sagt, auf welche Art er den Ball holte.
-  - ✗ Wann? – Ein Zeitpunkt steht nicht da.
-  - ✗ Warum? – Ein Grund wird nicht genannt.
-  - ✗ Wer? – Wer etwas tut, ist Herr Yilmaz.
-- Lösung: Wie?
-- Erklärung: Wie fragt nach der Art, etwas zu tun.
-- Link: [../?via=tutor#w-wie](../?via=tutor#w-wie)
 
 ### Aufgabe w-notizen
 

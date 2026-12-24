@@ -95,11 +95,15 @@ Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein 
 
 - Aufgabe `wer-liest-sortieren` (unten)
 
-- Aufgabe `wer-liest-bruder` (unten)
-
 - Aufgabe `wer-liest-fehler` (unten)
 
 - Aufgabe `wer-liest-planen` (unten)
+
+- Aufgabe `wer-liest-bruder` (unten)
+
+### Du bist dran
+
+- Aufgabe `wer-liest-eigene` (unten)
 
 ### Aufgabe wer-liest-kruemel
 
@@ -109,7 +113,7 @@ Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein 
   - ✗ „Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Die Ferien beginnen am Freitag. Unsere Lehrerin ist Frau Sommer.“ – Alle Angaben stimmen, aber die Bitte fehlt. Die Eltern wissen nicht, dass sie etwas tun sollen.
   - ✗ „Liebe Kinder, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer von euch nimmt ihn? Sagt bis Freitag Frau Sommer Bescheid.“ – Falscher Adressat: Ob Krümel kommen darf, entscheiden die Eltern. An sie muss die Nachricht gehen.
   - ✓ „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“ – Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden.
-  - ✗ „Liebe Eltern, unser Hamster Krümel schläft zwei Wochen lang jeden Tag und rennt nachts im Rad. Ist das nicht ein lustiger Kerl?“ – Das soll unterhalten. Dass die Klasse ein Zuhause für ihn sucht, erfahren die Eltern nicht.
+  - ✗ „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Er frisst Körner, schläft am Tag und rennt nachts in seinem Rad.“ – Die Eltern erfahren viel über Krümel, aber nicht, was sie tun sollen.
 - Lösung: „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“
 - Erklärung: Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du vorher weißt, wer liest und was danach passieren soll.
 - Link: [../?via=tutor#wer-liest-kruemel](../?via=tutor#wer-liest-kruemel)
@@ -192,34 +196,19 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
   - Nr. 39: Welches Ziel hat jeder Satz? informieren · anleiten · um etwas bitten · unterhalten - Die Bücherei bleibt in den Ferien geschlossen. - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? - Hat jemand noch Bastelreste und bringt sie bis Freitag mit? - Unser neuer Schulgarten liegt hinter dem Werkraum. - Das Blatt wird in der Mitte gefaltet, die Kante fest gedrückt. → Lösung: - Die Bücherei bleibt in den Ferien geschlossen. → informieren - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? → unterhalten - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? → um etwas bitten - Hat jemand noch Bastelreste und bringt sie bis Freitag mit? → um etwas bitten - Unser neuer Schulgarten liegt hinter dem Werkraum. → informieren - Das Blatt wird in der Mitte gefaltet, die Kante fest gedrückt. → anleiten
   - Nr. 40: Welches Ziel hat jeder Satz? informieren · anleiten · um etwas bitten · unterhalten - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? - Die Bücherei bleibt in den Ferien geschlossen. - Unser neuer Schulgarten liegt hinter dem Werkraum. - Jede Figur kommt auf ihr Startfeld, dann wird gewürfelt. - Mir fehlt ein Zirkel: Leihst du mir deinen? - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? → Lösung: - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? → unterhalten - Die Bücherei bleibt in den Ferien geschlossen. → informieren - Unser neuer Schulgarten liegt hinter dem Werkraum. → informieren - Jede Figur kommt auf ihr Startfeld, dann wird gewürfelt. → anleiten - Mir fehlt ein Zirkel: Leihst du mir deinen? → um etwas bitten - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? → um etwas bitten
   - Nr. 41: Welches Ziel hat jeder Satz? informieren · anleiten · um etwas bitten · unterhalten - Stell dir vor, dein Kaktus fängt plötzlich an zu singen. - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? - Den Teig lässt du jetzt eine halbe Stunde ruhen. - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? - Das Turnier beginnt am Samstag um zehn Uhr in der Turnhalle. - Unser neuer Schulgarten liegt hinter dem Werkraum. → Lösung: - Stell dir vor, dein Kaktus fängt plötzlich an zu singen. → unterhalten - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? → unterhalten - Den Teig lässt du jetzt eine halbe Stunde ruhen. → anleiten - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? → um etwas bitten - Das Turnier beginnt am Samstag um zehn Uhr in der Turnhalle. → informieren - Unser neuer Schulgarten liegt hinter dem Werkraum. → informieren
-  - Nr. 42: Welches Ziel hat jeder Satz? informieren · anleiten · um etwas bitten · unterhalten - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? - Das Turnier beginnt am Samstag um zehn Uhr in der Turnhalle. - Nach dem Würfeln ziehst du deine Figur so viele Felder vor, wie du Augen hast. - Die Bücherei bleibt in den Ferien geschlossen. - Mir fehlt ein Zirkel: Leihst du mir deinen? - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? → Lösung: - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? → unterhalten - Das Turnier beginnt am Samstag um zehn Uhr in der Turnhalle. → informieren - Nach dem Würfeln ziehst du deine Figur so viele Felder vor, wie du Augen hast. → anleiten - Die Bücherei bleibt in den Ferien geschlossen. → informieren - Mir fehlt ein Zirkel: Leihst du mir deinen? → um etwas bitten - Der Kuchenstand braucht noch Kuchen: Wer kann einen backen? → um etwas bitten
-  - Nr. 43: Welches Ziel hat jeder Satz? informieren · anleiten · um etwas bitten · unterhalten - Nach dem Würfeln ziehst du deine Figur so viele Felder vor, wie du Augen hast. - Unser neuer Schulgarten liegt hinter dem Werkraum. - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? - Die Bücherei bleibt in den Ferien geschlossen. - Den Teig lässt du jetzt eine halbe Stunde ruhen. - Mir fehlt ein Zirkel: Leihst du mir deinen? → Lösung: - Nach dem Würfeln ziehst du deine Figur so viele Felder vor, wie du Augen hast. → anleiten - Unser neuer Schulgarten liegt hinter dem Werkraum. → informieren - Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt? → unterhalten - Die Bücherei bleibt in den Ferien geschlossen. → informieren - Den Teig lässt du jetzt eine halbe Stunde ruhen. → anleiten - Mir fehlt ein Zirkel: Leihst du mir deinen? → um etwas bitten
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe wer-liest-bruder
-
-- Aufgabe: Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was schreibst du ihm?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Der Startspieler wird durch Würfeln ermittelt.“ – Das sagt dasselbe mit noch schwereren Wörtern.
-  - ✗ „Das Würfeln am Anfang ist immer sehr spannend für alle.“ – Das unterhält vielleicht. Was er tun soll, erfährt er nicht.
-  - ✓ „Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“ – Kurze Sätze, bekannte Wörter, und er kann es sofort nachmachen.
-  - ✗ „Du weißt ja, wie man bei einem neuen Spiel anfängt.“ – Das weiß er nicht, sonst würdest du es nicht aufschreiben.
-- Lösung: „Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“
-- Erklärung: Der Adressat ist sechs. Der Satz muss für ihn verständlich sein und ihn anleiten.
-- Link: [../?via=tutor#wer-liest-bruder](../?via=tutor#wer-liest-bruder)
+- Hier stehen die Nummern 1 bis 41 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe wer-liest-fehler
 
 - Aufgabe: Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“. Was muss Herr Yilmaz noch wissen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wie man ein großes Tor mit dem Schlüssel aufschließt. – Ein Hausmeister weiß das. Schreib nur, was der Leser nicht weiß.
-  - ✓ Welches Tor Tim meint und bis wann es offen sein soll. – Ohne diese Angaben kann er die Bitte nicht erfüllen.
-  - ✗ Dass Tim sich sehr freuen würde, wenn das Tor offen wäre. – Das ist nett, hilft Herrn Yilmaz aber nicht beim Aufschließen.
-  - ✗ Was Tim heute in der Schule alles erlebt und gelernt hat. – Das gehört nicht zum Ziel des Zettels.
+  - ✓ Welches Tor Tim meint und bis wann es offen sein soll. – Ohne beides kann er die Bitte nicht erfüllen.
+  - ✗ Warum Tim ihn so höflich mit „Sie“ anschreibt. – Das Siezen passt schon. Was braucht er, um zu handeln?
+  - ✗ Dass Tim den Zettel ganz allein geschrieben hat. – Das hilft ihm beim Aufschließen nicht.
+  - ✗ Wie Tim selbst gern von Herrn Yilmaz angesprochen werden möchte. – Es geht darum, was Herr Yilmaz tun soll.
 - Lösung: Welches Tor Tim meint und bis wann es offen sein soll.
-- Erklärung: Frag dich beim Schreiben: Was muss mein Leser wissen, damit er tun kann, was ich will?
+- Erklärung: Frag: Kann der Leser mit diesem Text handeln?
 - Link: [../?via=tutor#wer-liest-fehler](../?via=tutor#wer-liest-fehler)
 
 ### Aufgabe wer-liest-planen
@@ -227,10 +216,34 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 - Aufgabe: Ihr übt für das Theaterstück auf dem Schulhof und braucht dafür am Mittwochnachmittag Ruhe. Die Nachbarklasse spielt dort sonst Fußball. Welcher Text passt zu Leser und Ziel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Hallo, ihr Nachbarn, eure Fußballspiele sind wirklich nicht mehr zum Aushalten.“ – Das beschwert sich. Die Leser erfahren nicht, was sie tun sollen.
+  - ✗ „Liebe Nachbarklasse, wir brauchen den Hof für unsere Proben. Könnt ihr bitte woanders Fußball spielen?“ – Freundlich, aber der Tag fehlt. Wann soll die Klasse Platz machen?
   - ✓ „Liebe Nachbarklasse, am Mittwochnachmittag proben wir auf dem Hof. Könnt ihr dann bitte woanders spielen?“ – Leser: die Nachbarklasse. Ziel: um etwas bitten. Wann und was sie tun sollen, steht da.
   - ✗ „Liebe Nachbarklasse, am Mittwochnachmittag proben wir ein Stück über einen Drachen, der Angst vor Mäusen hat.“ – Das informiert über das Stück. Die Bitte fehlt.
   - ✗ „Liebe alle, wir brauchen bald unbedingt Ruhe, weil wir viel proben müssen. Bitte denkt daran. Die Theatergruppe.“ – Wer soll ruhig sein, wann und wo? Die Leser wissen nicht, was sie tun sollen.
 - Lösung: „Liebe Nachbarklasse, am Mittwochnachmittag proben wir auf dem Hof. Könnt ihr dann bitte woanders spielen?“
 - Erklärung: Erst Leser und Ziel klären, dann den Text wählen, der beides trifft.
 - Link: [../?via=tutor#wer-liest-planen](../?via=tutor#wer-liest-planen)
+
+### Aufgabe wer-liest-bruder
+
+- Aufgabe: Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was schreibst du ihm?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“ – Kürzer ist es nicht leichter: „ermittelt“ kennt er vielleicht nicht.
+  - ✗ „Der Jüngste darf anfangen. Dann geht es reihum.“ – Leicht zu verstehen, aber es ist eine andere Regel.
+  - ✓ „Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“ – Bekannte Wörter, und die Regel bleibt gleich.
+  - ✗ „Würfelt aus, wer von euch der Startspieler ist.“ – „Würfelt aus“ ist genau das, was er nicht versteht.
+- Lösung: „Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“
+- Erklärung: Für den Leser leichter schreiben, ohne den Inhalt zu ändern.
+- Link: [../?via=tutor#wer-liest-bruder](../?via=tutor#wer-liest-bruder)
+
+### Aufgabe wer-liest-eigene
+
+- Aufgabe: Dein Fahrrad hat einen Platten, und du kommst deshalb später zum Treffen. Schreib eine kurze Nachricht an die Leiterin deiner Gruppe, Frau Kaya.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Anrede passt zu einer Erwachsenen. Quelle: [/ziel/passend-schreiben/#regel](../../../ziel/passend-schreiben/#regel)
+  - P2 (Inhalt) Frau Kaya erfährt, warum du später kommst und wann. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+- Musterantwort: Liebe Frau Kaya, mein Fahrrad hat einen Platten. Ich komme deshalb erst um halb vier zum Treffen. Viele Grüße, Mia
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#wer-liest-eigene](../?via=tutor#wer-liest-eigene)

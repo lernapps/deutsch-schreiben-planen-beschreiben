@@ -76,17 +76,17 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
 
 ### Übungen
 
+- Aufgabe `vorgang-woerter` (unten)
+
 - Aufgabe `vorgang-teile` (unten)
 
 - Aufgabe `vorgang-ordnen` (unten)
 
 - Aufgabe `vorgang-form` (unten)
 
-- Aufgabe `vorgang-luecke` (unten)
-
-- Aufgabe `vorgang-woerter` (unten)
-
 - Aufgabe `vorgang-pruefen` (unten)
+
+- Aufgabe `vorgang-luecke` (unten)
 
 ### Du leitest an
 
@@ -104,6 +104,19 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
 - Lösung: Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen.
 - Erklärung: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
 - Link: [../?via=tutor#vorgang-einstieg](../?via=tutor#vorgang-einstieg)
+
+### Aufgabe vorgang-woerter
+
+- Aufgabe: „Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Danach – Es sagt: Dieser Schritt kommt als nächster.
+  - ✗ Zuerst – „Zuerst“ passt nur zum ersten Schritt.
+  - ✗ Zum Schluss – Danach kommt noch der Käse.
+  - ✗ Vorher – Ohne Brotscheibe kann man nichts bestreichen.
+- Lösung: Danach
+- Erklärung: Wörter wie zuerst, dann und danach zeigen die Reihenfolge.
+- Link: [../?via=tutor#vorgang-woerter](../?via=tutor#vorgang-woerter)
 
 ### Aufgabe vorgang-teile
 
@@ -228,32 +241,6 @@ Nr. | a.s1 | a.s2 | a.s3 | a.s4 | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
 8 | Falte das Blatt einmal. | Falte die Ecken zur Mitte. | Man klappt den Rand nach oben. | Setz den Hut auf. | Satz 1 hat dieselbe Form wie zwei andere. Vergleiche, wer in jedem Satz handelt. | Satz 2 hat dieselbe Form wie zwei andere. Vergleiche, wer in jedem Satz handelt. | Satz 4 hat dieselbe Form wie zwei andere. Vergleiche, wer in jedem Satz handelt. | Satz 1; Satz 2; Satz 3; Satz 4 | Satz 3 | Satz 1 | Satz 2 | Satz 4
 ```
 
-### Aufgabe vorgang-luecke
-
-- Aufgabe: „Falte das Blatt in der Mitte. Zieh den unteren Rand nach oben. Jetzt hast du einen Hut.“ Welcher Schritt fehlt wahrscheinlich?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die oberen Ecken zur Mitte falten. – Ohne diesen Schritt entsteht keine Spitze.
-  - ✗ Den unteren Rand noch einmal falten. – Das geht erst, wenn die Spitze schon da ist.
-  - ✗ Den fertigen Hut mit Stiften anmalen. – Das macht den Hut bunt, ist aber kein Faltschritt.
-  - ✗ Das Blatt vorher in vier Teile schneiden. – Ein zerschnittenes Blatt ergibt keinen Hut.
-- Lösung: Die oberen Ecken zur Mitte falten.
-- Erklärung: Zwischen zwei Sätzen darf kein Schritt fehlen.
-- Link: [../?via=tutor#vorgang-luecke](../?via=tutor#vorgang-luecke)
-
-### Aufgabe vorgang-woerter
-
-- Aufgabe: „Schneide das Brot. ___ streichst du Butter darauf. Dann legst du Käse auf die Butter.“ Welches Wort passt in die Lücke?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Danach – Es sagt: Dieser Schritt kommt als nächster.
-  - ✗ Zuerst – „Zuerst“ passt nur zum ersten Schritt.
-  - ✗ Zum Schluss – Danach kommt noch der Käse.
-  - ✗ Vorher – Ohne Brotscheibe kann man nichts bestreichen.
-- Lösung: Danach
-- Erklärung: Wörter wie zuerst, dann und danach zeigen die Reihenfolge.
-- Link: [../?via=tutor#vorgang-woerter](../?via=tutor#vorgang-woerter)
-
 ### Aufgabe vorgang-pruefen
 
 - Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.
@@ -279,6 +266,19 @@ Nr. | Text | Lösung | F1 | F2 | F3
 8 | Satz 1: Überschrift: Das Fenster Satz 2: Du brauchst eine Schale, Watte, Wasser und Kressesamen. Satz 3: Leg zuerst die Watte in die Schale. Satz 4: Mach dann die Watte nass. Satz 5: Nimm danach das Zeug und tu es dahin. Satz 6: Stell die Schale zum Schluss ans Fenster. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 6: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 6: nicht erfüllt, Satz 5 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 6: nicht erfüllt, Satz 5 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 6: nicht erfüllt, Satz 5
 9 | Satz 1: Überschrift: Das Fenster Satz 2: Du brauchst eine Schale, Watte, Wasser und Kressesamen. Satz 3: Leg zuerst die Watte in die Schale. Satz 4: Mach dann das Übliche damit. Satz 5: Streu danach die Samen auf die Watte. Satz 6: Stell die Schale zum Schluss ans Fenster. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 6: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 6: nicht erfüllt, Satz 4 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 6: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 6: nicht erfüllt, Satz 4
 ```
+
+### Aufgabe vorgang-luecke
+
+- Aufgabe: „Füll Wasser in den Wasserkocher und schalte ihn ein. Häng den Teebeutel in die Tasse. Nimm den Beutel nach fünf Minuten wieder heraus.“ Welcher Schritt fehlt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Gieß das kochende Wasser vorsichtig in die Tasse. – Sonst bleibt der Beutel trocken.
+  - ✗ Rühr zwei Löffel Zucker in den fertigen Tee. – Das kann man tun, muss man aber nicht.
+  - ✗ Trockne die Tasse vorher mit einem Tuch ab. – Ohne diesen Schritt gibt es trotzdem Tee.
+  - ✗ Häng den Teebeutel noch ein zweites Mal hinein. – Er hängt schon in der Tasse. Was fehlt dort?
+- Lösung: Gieß das kochende Wasser vorsichtig in die Tasse.
+- Erklärung: Geh die Schritte in Gedanken nach: Wo klappt es nicht?
+- Link: [../?via=tutor#vorgang-luecke](../?via=tutor#vorgang-luecke)
 
 ### Aufgabe vorgang-eigener
 
