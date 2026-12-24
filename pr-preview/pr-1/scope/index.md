@@ -37,6 +37,18 @@ Ausschneiden, Kopieren, Einfügen und Rückgängigmachen.
 Die Kinder heben nur das Wichtige fett oder kursiv hervor und räumen überladene Texte auf. Sie probieren Befehle in
 einem Textprogramm selbst aus.
 
+## Überarbeiten
+
+### Mit der Checkliste prüfen
+
+Die Kinder prüfen Texte Frage für Frage mit der Checkliste, zeigen die Stelle, die nicht passt, und wählen eine
+bessere Fassung.
+
+### Rückmeldung geben und nutzen
+
+Die Kinder geben mit der Textlupe genaue Rückmeldungen (Lob, Frage, Vorschlag) zu Texten anderer und entscheiden,
+welche Vorschläge sie übernehmen.
+
 ## Gehört nicht dazu
 
 - Erzählungen schreiben

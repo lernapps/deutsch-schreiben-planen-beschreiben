@@ -44,6 +44,20 @@
       "competencies": [
         "textverarbeitung"
       ]
+    },
+    {
+      "path": "ueberarbeiten/checkliste/",
+      "title": "Mit der Checkliste prüfen",
+      "competencies": [
+        "texte-ueberarbeiten"
+      ]
+    },
+    {
+      "path": "ueberarbeiten/von-anderen/",
+      "title": "Rückmeldung geben und nutzen",
+      "competencies": [
+        "texte-ueberarbeiten"
+      ]
     }
   ]
 }
