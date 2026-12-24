@@ -219,3 +219,46 @@
       text: "Ziel: das Löschfahrzeug sehen"
       hinweis: "Wann nennt man ein Ziel: vor dem Besuch oder am Ende?"
       grenzfall: "klingt nach einem Ergebnis, nennt aber, warum die Klasse hinging. Das steht am Anfang."
+# ---------- ueberarbeiten/von-anderen: hilfreiche Rückmeldungen
+- id: textlupe
+  auftrag: "Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo."
+  faecher:
+    - { id: hilft, name: hilft beim Verbessern }
+    - { id: nicht, name: hilft nicht }
+  karten:
+    - {
+        id: tl1,
+        fach: hilft,
+        text: "Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu.",
+        hinweis: "Weiß Ali danach, was er ändern kann?",
+      }
+    - {
+        id: tl2,
+        fach: hilft,
+        text: "Gut, dass du den Elefanten mit dem Rüssel beschreibst. Das sehe ich vor mir.",
+        hinweis: "Erfährt Ali, was gelungen ist und warum?",
+      }
+    - {
+        id: tl3,
+        fach: hilft,
+        text: "Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden.",
+        hinweis: "Zeigt die Frage eine Stelle, die unklar ist?",
+      }
+    - { id: tl4, fach: nicht, text: "Toll gemacht!", hinweis: "Welche Stelle soll Ali ändern oder behalten?" }
+    - {
+        id: tl5,
+        fach: nicht,
+        text: "Du schreibst immer langweilig.",
+        hinweis: "Geht es um den Text oder um die Person?",
+      }
+    - { id: tl6, fach: nicht, text: "Irgendwie passt das nicht.", hinweis: "Weiß Ali, was nicht passt?" }
+    - id: tl7
+      fach: hilft
+      text: "Beim Schluss hatte ich noch eine Frage: Wann wart ihr wieder an der Schule?"
+      hinweis: "Zeigt die Rückmeldung eine Lücke im Text?"
+      grenzfall: "klingt nicht wie ein Vorschlag, zeigt aber genau, was im Text fehlt."
+    - id: tl8
+      fach: nicht
+      text: "Der Text ist super, super, super."
+      hinweis: "Erfährt Ali etwas Genaues?"
+      grenzfall: "klingt freundlich, sagt aber nichts darüber, was gut ist oder fehlt."

@@ -1,0 +1,68 @@
+# Mustertexte mit Mängelkatalog für die Checkliste (K-02). Für diese App geschrieben (CC BY 4.0). `saetze` ist der gute
+# Text (Satz 1 ist die Überschrift). `maengel`: ein Satz wird ersetzt und verletzt genau eine Frage.
+- id: einladung
+  auftrag: "Die Klasse lädt die Großeltern zu ihrem Theaterstück ein."
+  plan: "Anfang: Anrede und Einladung. Mitte: Tag, Uhrzeit, Ort; was aufgeführt wird. Schluss: um Antwort bitten, Gruß."
+  fragen: [leser, plan, absaetze, verstaendlich]
+  saetze:
+    - "Überschrift: Einladung zu unserem Theaterstück"
+    - "Liebe Großeltern, wir laden euch herzlich ein."
+    - "Unsere Aufführung ist am Freitag um 15 Uhr in der Aula."
+    - "Wir spielen das Stück „Der Fuchs und die Trauben“."
+    - "Sagt uns bitte bis Montag, ob ihr kommt."
+    - "Viele Grüße von eurer Klasse"
+  maengel:
+    - { frage: leser, satz: 2, text: "Hey Leute, checkt mal unsere Einladung ab." }
+    - { frage: leser, satz: 3, text: "Die Aula wurde letztes Jahr frisch gestrichen." }
+    - { frage: plan, satz: 5, text: "Zu Beginn möchten wir euch noch einmal begrüßen." }
+    - { frage: plan, satz: 3, text: "Schreibt uns bitte bis Montag, ob ihr kommt, und dann erzählen wir, wann es ist." }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Der Fuchs" }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Unsere frisch gestrichene Aula" }
+    - {
+        frage: verstaendlich,
+        satz: 4,
+        text: "Wir spielen und spielen ein Spiel, das wir gespielt haben, das Stück „Der Fuchs und die Trauben“.",
+      }
+    - { frage: verstaendlich, satz: 3, text: "Weil die Aula, in der um 15 Uhr, die am Freitag ist, aufgeführt." }
+- id: ausflugbericht
+  auftrag: "Die Schülerzeitung bekommt einen Bericht vom Besuch der Feuerwache."
+  plan: "Anfang: wer, wann, wohin. Mitte: Fahrzeughalle, Wasserschlauch. Schluss: Fazit."
+  fragen: [leser, plan, absaetze, verstaendlich]
+  saetze:
+    - "Überschrift: Besuch bei der Feuerwache"
+    - "Am Donnerstag besuchte unsere Klasse die Feuerwache."
+    - "Zuerst zeigte eine Feuerwehrfrau die Fahrzeughalle."
+    - "Danach durften wir den Wasserschlauch halten."
+    - "Zum Schluss wussten alle, dass die Notrufnummer 112 ist."
+  maengel:
+    - { frage: leser, satz: 3, text: "Meine Turnschuhe sind neu und sehr bequem." }
+    - { frage: leser, satz: 2, text: "Du weißt schon, damals, als wir da waren." }
+    - { frage: plan, satz: 3, text: "Am Ende gingen wir wieder in die Schule zurück." }
+    - { frage: plan, satz: 5, text: "Davor war noch ein Ausflug ohne die Feuerwehr, den ich jetzt nachtrage." }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Ein Schlauch" }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Donnerstag" }
+    - { frage: verstaendlich, satz: 4, text: "Danach, dann durften wir dann den Schlauch, dann halten, dann." }
+    - { frage: verstaendlich, satz: 3, text: "Die Frau, die, als wir die Halle, zeigte uns sie." }
+- id: klassentier
+  auftrag: "Neue Kinder sollen lesen, wie die Klasse ihren Hamster versorgt."
+  plan: "Anfang: Wer Krümel ist. Mitte: Futter und Wasser; Ruhe am Tag. Schluss: wer hilft."
+  fragen: [leser, plan, absaetze, verstaendlich]
+  saetze:
+    - "Überschrift: So versorgen wir unseren Hamster"
+    - "Krümel ist unser Klassenhamster."
+    - "Jeden Morgen geben wir ihm Körner und frisches Wasser."
+    - "Am Tag schläft er, darum sind wir leise."
+    - "Wer helfen möchte, sagt Frau Sommer Bescheid."
+  maengel:
+    - { frage: leser, satz: 3, text: "Die Nahrungsaufnahme des Cricetinae erfolgt ad libitum." }
+    - { frage: leser, satz: 4, text: "Übrigens hat meine Tante auch eine Katze." }
+    - { frage: plan, satz: 2, text: "Wer helfen möchte, meldet sich, bevor wir erklären, um welches Tier es geht." }
+    - { frage: plan, satz: 5, text: "Erklären wir zum Schluss noch, wer Krümel überhaupt ist: ein Hamster." }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Frau Sommer" }
+    - { frage: absaetze, satz: 1, text: "Überschrift: Morgens" }
+    - {
+        frage: verstaendlich,
+        satz: 4,
+        text: "Er schläft und er schläft, weil er schläft am Tag, und darum schlafen wir leise.",
+      }
+    - { frage: verstaendlich, satz: 3, text: "Körner ihm Wasser geben jeden wir Morgen frisches." }

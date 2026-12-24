@@ -1,0 +1,132 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Rückmeldung geben und nutzen
+description: In Textlupe und Schreibkonferenz genaue Rückmeldungen geben und daraus auswählen.
+competencies: [texte-ueberarbeiten]
+scope: |
+  Die Kinder geben mit der Textlupe genaue Rückmeldungen (Lob, Frage, Vorschlag) zu Texten anderer und entscheiden,
+  welche Vorschläge sie übernehmen.
+blocks:
+  - type: section
+    id: einstieg
+    title: "„Ist gut“ hilft wenig"
+    blocks:
+      - type: text
+        text: |
+          Mia gibt Ben ihren Bericht. Ben sagt: „Ist gut.“ Ali sagt: „Ich habe nicht verstanden, wann ihr losgefahren
+          seid. Schreib die Uhrzeit dazu.“
+      - type: single-choice
+        id: anderen-einstieg
+        text: Welche Rückmeldung hilft Mia mehr, und warum?
+        options:
+          - text: Alis, weil sie eine Stelle nennt und sagt, was Mia tun kann.
+            correct: true
+            info: "Genau das braucht Mia, um zu verbessern."
+          - text: Bens, weil sie freundlich ist und Mia nicht traurig macht.
+            correct: false
+            info: "Freundlich ist gut, aber Mia erfährt nichts über ihren Text."
+          - text: Keine, weil Mia ihren Text selbst am besten kennt.
+            correct: false
+            info: "Andere sehen Stellen, die man selbst überliest."
+          - text: Bens, weil kurze Antworten schneller zu lesen sind.
+            correct: false
+            info: "Kurz ist nicht hilfreich, wenn nichts Genaues dasteht."
+        explanation: Eine gute Rückmeldung nennt die Stelle und sagt, was fehlt oder gut ist.
+  - type: section
+    id: regel
+    title: Die Textlupe
+    blocks:
+      - type: text
+        text: |
+          In einer **Schreibkonferenz** lesen Kinder die Texte der anderen. Mit der **Textlupe** schreibst du drei Dinge
+          auf: ein **Lob**, eine **Frage** und einen **Vorschlag**. Du nennst immer die Stelle.
+      - type: table
+        caption: Die Textlupe
+        header: [Teil, So klingt das]
+        rowHeaders: true
+        rows:
+          - [Lob, "„Dein Anfang sagt gleich, wer, wann und wo.“"]
+          - [Frage, "„Was meinst du im dritten Satz mit ‚es‘?“"]
+          - [Vorschlag, "„Setz die Uhrzeit in den zweiten Satz.“"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nenne die Stelle. Sprich über den Text, nicht über die Person. Wer seinen Text zurückbekommt, wählt selbst,
+              was er übernimmt.
+
+              Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: anderen-arten
+        text: Was ist es, Lob, Frage oder Vorschlag? Ordne jedem Satz seine Art zu.
+        pairs:
+          - { left: "„Dein Schluss fasst alles gut zusammen.“", right: Lob }
+          - { left: "„Wer ist mit ‚sie‘ im zweiten Satz gemeint?“", right: Frage }
+          - { left: "„Nenne am Anfang auch den Tag.“", right: Vorschlag }
+        explanation: Lob sagt, was gelungen ist, die Frage zeigt Unklares, der Vorschlag sagt, was zu ändern ist.
+      - type: vue-component
+        id: anderen-hilfreich
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: textlupe
+          anzahl: 6
+          texte:
+            karte: Hilft jede Rückmeldung dem Schreibenden?
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Entscheide bei jeder Rückmeldung. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Rückmeldungen
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "tl2": "hilft", "tl5": "nicht", "tl8": "nicht", "tl3": "hilft", "tl7": "hilft", "tl6": "nicht" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  { "tl2": "nicht", "tl5": "nicht", "tl8": "nicht", "tl3": "hilft", "tl7": "hilft", "tl6": "nicht" },
+              }
+      - type: single-choice
+        id: anderen-nutzen
+        text: |
+          Ali schlägt Mia vor: „Schreib noch, dass du die Pinguine süß findest.“ Mia schreibt einen Bericht. Was tut sie?
+        options:
+          - text: Sie übernimmt den Vorschlag nicht, weil ein Bericht sachlich ist.
+            correct: true
+            info: "Vorschläge prüfst du selbst: Passt er zum Ziel und Leser?"
+          - text: Sie übernimmt den Vorschlag, weil Ali ihn freundlich gemeint hat.
+            correct: false
+            info: "Ein netter Ton macht einen Vorschlag nicht passend."
+          - text: Sie löscht alles über die Pinguine, weil Ali etwas dazu gesagt hat.
+            correct: false
+            info: "Die Pinguine gehören zum Ausflug. Nur das Urteil passt nicht."
+          - text: Sie schreibt den ganzen Bericht neu, so wie Ali ihn schreiben würde.
+            correct: false
+            info: "Es ist Mias Text. Sie wählt aus, was hilft."
+        explanation: Rückmeldungen sind Vorschläge, du entscheidest.
+      - type: open-task
+        id: anderen-textlupe
+        task: |
+          Lies diesen Text: „Wir waren im Zoo. Es war toll. Dann sind wir gegangen.“ Schreib mit der Textlupe ein Lob,
+          eine Frage und einen Vorschlag dazu.
+        answer: [text, photo]
+        points:
+          - { text: "Lob, Frage und Vorschlag sind alle da.", source: /ueberarbeiten/von-anderen/#regel }
+          - {
+              text: "Jeder Teil nennt eine Stelle oder ein Wort aus dem Text.",
+              source: /ueberarbeiten/von-anderen/#regel,
+            }
+          - {
+              text: "Die Rückmeldung spricht über den Text, nicht über die Person.",
+              source: /ueberarbeiten/von-anderen/#regel,
+            }
+        solution: |
+          **Lob:** Der erste Satz sagt gleich, wo ihr wart. **Frage:** Was genau war „toll“? **Vorschlag:** Erzähle
+          im zweiten Satz, was ihr gesehen habt, etwa die Pinguine beim Füttern.
