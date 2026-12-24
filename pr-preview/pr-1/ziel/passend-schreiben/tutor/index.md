@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Anrede, Wörter und Genauigkeit richten sich nach dem, der liest.
 
-### Wer hat die Frage gestellt?
+### Wie fragt Lea Frau Demir?
 
 Lea möchte im Flur eine Wand für die Bilder der Klasse. Dafür muss die Schulleiterin, Frau Demir, Ja sagen.
 

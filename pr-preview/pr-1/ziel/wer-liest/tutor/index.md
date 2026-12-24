@@ -66,7 +66,7 @@ Frage ist dein **Ziel**.
 
 So sieht das am Schreibfahrplan aus. Oben steht der Auftrag: der **Anlass** (warum man schreibt), der
 **Adressat** und die **Schreibform** (welche Art Text). Das Ziel steckt hier in der Schreibform: eine Bitte.
-Darunter stehen die vier Stationen. Du bist an Station 1, die anderen lernst du später.
+Dieser Plan vom Auftrag bis zum fertigen Text heißt **Schreibfahrplan**. Darunter stehen seine vier Stationen. Du bist an Station 1, die anderen lernst du später.
 
 Interaktiv: Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten. Hier bist du an Station 1: Für wen schreibe ich, und wozu?
 

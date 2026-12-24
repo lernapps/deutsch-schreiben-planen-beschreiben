@@ -58,7 +58,7 @@ Mehl dazu. Der Ofen muss so groß wie ein Schulbus sein. Guten Appetit!“
 
 ### Neuer Gedanke, neuer Absatz
 
-Am Rechner gliederst du mit zwei Mitteln: Die **Überschrift** sagt, worum es geht. Ein **Absatz** hält
+Station 3 ist das **Schreiben**: Aus jedem Stichwort deines Plans wird ein Satz oder mehrere. Am Rechner gliederst du mit zwei Mitteln: Die **Überschrift** sagt, worum es geht. Ein **Absatz** hält
 zusammen, was zu einem Gedanken gehört.
 
 So teilst du Bens Text: erst die Zutaten, dann die Schritte, am Ende den Gruß.
