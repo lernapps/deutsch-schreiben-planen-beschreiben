@@ -25,6 +25,18 @@ die nicht zum Thema oder Ziel passen.
 Die Kinder bringen die Ideen in eine Reihenfolge und halten sie in einem Schreibplan mit Anfang, Mitte und Schluss in
 Stichworten fest. Sie folgen dem Plan beim Schreiben.
 
+## Schreiben am Rechner
+
+### Gliedern
+
+Die Kinder gliedern einen Text in Absätze nach Gedanken, wählen eine passende Überschrift und kennen die Befehle zum
+Ausschneiden, Kopieren, Einfügen und Rückgängigmachen.
+
+### Formatieren und bearbeiten
+
+Die Kinder heben nur das Wichtige fett oder kursiv hervor und räumen überladene Texte auf. Sie probieren Befehle in
+einem Textprogramm selbst aus.
+
 ## Gehört nicht dazu
 
 - Erzählungen schreiben

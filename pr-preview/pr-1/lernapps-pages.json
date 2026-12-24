@@ -30,6 +30,20 @@
       "competencies": [
         "schreibplan"
       ]
+    },
+    {
+      "path": "rechner/gliedern/",
+      "title": "Gliedern",
+      "competencies": [
+        "textverarbeitung"
+      ]
+    },
+    {
+      "path": "rechner/formatieren/",
+      "title": "Formatieren und bearbeiten",
+      "competencies": [
+        "textverarbeitung"
+      ]
     }
   ]
 }
