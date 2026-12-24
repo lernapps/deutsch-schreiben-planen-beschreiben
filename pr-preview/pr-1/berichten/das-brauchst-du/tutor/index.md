@@ -155,7 +155,7 @@ Zwei Zeitformen:
   - ✓ „Der Ball rollte auf die Straße.“ – „Rollte“ sagt, dass es vorher geschah.
   - ✗ „Der Ball rollt auf die Straße.“ – „Rollt“ ist Präsens: Es geschieht jetzt.
   - ✗ „Der Ball wird auf die Straße rollen.“ – Das ist Zukunft.
-  - ✗ „Der Ball, rollen auf die Straße!“ – Hier steht kein gebeugtes Verb.
+  - ✗ „Der Ball ist auf die Straße gerollt.“ – Das ist Perfekt: zwei Verbteile.
 - Lösung: „Der Ball rollte auf die Straße.“
 - Erklärung: Das Präteritum erzählt von etwas, das vorher war.
 - Link: [../?via=tutor#recap-form](../?via=tutor#recap-form)

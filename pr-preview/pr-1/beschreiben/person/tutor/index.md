@@ -58,7 +58,7 @@ Auf dem Schulfest wird eine Person gesucht, die ihren Schlüssel verloren hat.
 ### Geordnet und ohne Urteil
 
 Beschreibe Personen in einer festen Reihenfolge: erst den **Gesamteindruck** (etwa: ein Kind mit roter
-Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände**. Schreib
+Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände** und Besonderheiten. Schreib
 im Präsens, ohne Meinung und ohne Vermutung über den Charakter.
 
 Meinung oder Beobachtung?:
@@ -69,17 +69,19 @@ Meinung oder Beobachtung?:
 
 **Merke: Merke**
 
-Schreib nur, was man sehen kann. Geh vom Kopf zu den Füßen.
+Schreib nur, was man sehen kann. Erst der Gesamteindruck, dann von oben nach unten.
 
 Typischer Fehler: Du schreibst, was du über die Person denkst.
 
 ### Übungen
 
+- Aufgabe `person-sachlich` (unten)
+
 - Aufgabe `person-bild` (unten)
 
 - Aufgabe `person-ordnen` (unten)
 
-- Aufgabe `person-sachlich` (unten)
+- Aufgabe `person-pruefen` (unten)
 
 ### Du beschreibst
 
@@ -99,6 +101,19 @@ Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, 
 - Lösung: „Ein Kind mit kurzen braunen Haaren, roter Jacke und grauer Hose, mit einem Buch in der Hand.“
 - Erklärung: Man beschreibt, was man sehen kann.
 - Link: [../?via=tutor#person-einstieg](../?via=tutor#person-einstieg)
+
+### Aufgabe person-sachlich
+
+- Aufgabe: Welcher Satz ist eine Beobachtung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Der Mann trägt einen braunen Hut.“ – Das kann jeder sehen.
+  - ✗ „Der Mann ist sicher sehr vergesslich.“ – Das ist eine Vermutung über den Charakter.
+  - ✗ „Der Mann trägt einen schicken Hut.“ – „Schick“ ist eine Meinung.
+  - ✗ „Der Mann wartet wohl auf jemanden.“ – Das ist eine Vermutung. Sehen kann man nur, dass er dasteht.
+- Lösung: „Der Mann trägt einen braunen Hut.“
+- Erklärung: Eine Beobachtung kann jeder selbst prüfen.
+- Link: [../?via=tutor#person-sachlich](../?via=tutor#person-sachlich)
 
 ### Aufgabe person-bild
 
@@ -153,13 +168,7 @@ Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, 
   - Nr. 42: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: blonde Haare, blaue Jacke, graue Hose, ohne Brille, graue Mütze, grünes Buch - Seine Hose ist grau. - Das Kind hat tolle Haare. - Es hat irgendwas dabei. - Die Mütze ist richtig niedlich. - Das Kind trägt keine Brille. → Lösung: - Seine Hose ist grau. → genau - Das Kind hat tolle Haare. → wertend - Es hat irgendwas dabei. → ungenau - Die Mütze ist richtig niedlich. → wertend - Das Kind trägt keine Brille. → genau
   - Nr. 43: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Haare, blaue Jacke, blaue Hose, mit Brille, graue Mütze, orangefarbener Ball - Es trägt irgendein Oberteil. - Seine Hose hat eine bestimmte Farbe. - Auf dem Kopf ist etwas. - Die Brille sieht klasse aus. - Neben der Hand liegt ein orangefarbener Ball. → Lösung: - Es trägt irgendein Oberteil. → ungenau - Seine Hose hat eine bestimmte Farbe. → ungenau - Auf dem Kopf ist etwas. → ungenau - Die Brille sieht klasse aus. → wertend - Neben der Hand liegt ein orangefarbener Ball. → genau
   - Nr. 44: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Haare, rote Jacke, schwarze Hose, ohne Brille, brauner Hut, grünes Buch - Der Kopf ist unbedeckt. - Das Kind hat blonde Haare. - Es hat irgendwas dabei. - Seine Hose ist schwarz. - Es trägt eine schicke Jacke. → Lösung: - Der Kopf ist unbedeckt. → stimmt nicht - Das Kind hat blonde Haare. → stimmt nicht - Es hat irgendwas dabei. → ungenau - Seine Hose ist schwarz. → genau - Es trägt eine schicke Jacke. → wertend
-  - Nr. 45: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: braune Haare, gelbe Jacke, graue Hose, mit Brille, brauner Hut, grünes Buch - Es hat irgendwas dabei. - Es trägt eine gelbe Jacke. - Der Hut ist total albern. - Seine Hose ist blau. - Die Brille sieht klasse aus. → Lösung: - Es hat irgendwas dabei. → ungenau - Es trägt eine gelbe Jacke. → genau - Der Hut ist total albern. → wertend - Seine Hose ist blau. → stimmt nicht - Die Brille sieht klasse aus. → wertend
-  - Nr. 46: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: braune Haare, gelbe Jacke, braune Hose, ohne Brille, graue Mütze, blauer Regenschirm - Es trägt eine gelbe Jacke. - Die Mütze ist richtig niedlich. - Seine Hose ist blau. - Es hat irgendwas dabei. - Das Kind hat tolle Haare. → Lösung: - Es trägt eine gelbe Jacke. → genau - Die Mütze ist richtig niedlich. → wertend - Seine Hose ist blau. → stimmt nicht - Es hat irgendwas dabei. → ungenau - Das Kind hat tolle Haare. → wertend
-  - Nr. 47: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: blonde Haare, rote Jacke, braune Hose, ohne Brille, brauner Hut, grünes Buch - Es hat das beste Zubehör. - Im Gesicht fehlt vielleicht etwas. - Es trägt irgendein Oberteil. - Das Kind hat braune Haare. - Seine Hose ist wirklich cool. → Lösung: - Es hat das beste Zubehör. → wertend - Im Gesicht fehlt vielleicht etwas. → ungenau - Es trägt irgendein Oberteil. → ungenau - Das Kind hat braune Haare. → stimmt nicht - Seine Hose ist wirklich cool. → wertend
-  - Nr. 48: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: rote Haare, grüne Jacke, braune Hose, mit Brille, brauner Hut, orangefarbener Ball - Es trägt eine schicke Jacke. - Es hat irgendwas dabei. - Auf dem Kopf sitzt eine graue Mütze. - Im Gesicht ist etwas. - Seine Hose ist braun. → Lösung: - Es trägt eine schicke Jacke. → wertend - Es hat irgendwas dabei. → ungenau - Auf dem Kopf sitzt eine graue Mütze. → stimmt nicht - Im Gesicht ist etwas. → ungenau - Seine Hose ist braun. → genau
-  - Nr. 49: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: schwarze Haare, grüne Jacke, graue Hose, mit Brille, brauner Hut, blauer Regenschirm - Es hat irgendwas dabei. - Es trägt irgendein Oberteil. - Das Kind trägt keine Brille. - Das Kind hat braune Haare. - Auf dem Kopf sitzt ein brauner Hut. → Lösung: - Es hat irgendwas dabei. → ungenau - Es trägt irgendein Oberteil. → ungenau - Das Kind trägt keine Brille. → stimmt nicht - Das Kind hat braune Haare. → stimmt nicht - Auf dem Kopf sitzt ein brauner Hut. → genau
-  - Nr. 50: Schau dir die Zeichnung an. Wie ist jeder Satz? Zeichnung mit: blonde Haare, rote Jacke, braune Hose, mit Brille, graue Mütze, orangefarbener Ball - Der Kopf ist unbedeckt. - Seine Hose ist braun. - Das Kind hat so eine Haarfarbe. - Die Brille sieht klasse aus. - In der Hand hält es ein grünes Buch. → Lösung: - Der Kopf ist unbedeckt. → stimmt nicht - Seine Hose ist braun. → genau - Das Kind hat so eine Haarfarbe. → ungenau - Die Brille sieht klasse aus. → wertend - In der Hand hält es ein grünes Buch. → stimmt nicht
-- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe person-ordnen
 
@@ -214,26 +223,32 @@ Interaktiv: Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, 
   - Nr. 42: Du beschreibst eine Person vom Pausenhof. - Die Frau ist groß und trägt einen blauen Mantel. - Ihre Haare sind kurz und grau. - Am Arm hängt eine gelbe Tasche. - Sie trägt braune Stiefel. → Lösung: 1. Die Frau ist groß und trägt einen blauen Mantel. 2. Ihre Haare sind kurz und grau. 3. Sie trägt braune Stiefel. 4. Am Arm hängt eine gelbe Tasche.
   - Nr. 43: Du beschreibst eine gesuchte Person auf dem Schulfest. - In der Hand hält es ein rotes Heft. - Gesucht wird ein Kind mit grüner Jacke. - Dazu trägt es eine schwarze Hose. - Auf der Nase sitzt eine runde Brille. - Es hat blonde Haare. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Auf der Nase sitzt eine runde Brille. 3. Es hat blonde Haare. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
   - Nr. 44: Du beschreibst eine gesuchte Person auf dem Schulfest. - Dazu trägt es eine schwarze Hose. - Es hat blonde Haare. - Auf der Nase sitzt eine runde Brille. - In der Hand hält es ein rotes Heft. - Gesucht wird ein Kind mit grüner Jacke. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Es hat blonde Haare. 3. Auf der Nase sitzt eine runde Brille. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-  - Nr. 45: Du beschreibst eine gesuchte Person auf dem Schulfest. - In der Hand hält es ein rotes Heft. - Dazu trägt es eine schwarze Hose. - Auf der Nase sitzt eine runde Brille. - Gesucht wird ein Kind mit grüner Jacke. - Es hat blonde Haare. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Auf der Nase sitzt eine runde Brille. 3. Es hat blonde Haare. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-  - Nr. 46: Du beschreibst eine gesuchte Person auf dem Schulfest. - Gesucht wird ein Kind mit grüner Jacke. - Auf der Nase sitzt eine runde Brille. - Es hat blonde Haare. - In der Hand hält es ein rotes Heft. - Dazu trägt es eine schwarze Hose. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Auf der Nase sitzt eine runde Brille. 3. Es hat blonde Haare. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-  - Nr. 47: Du beschreibst eine gesuchte Person auf dem Schulfest. - Es hat blonde Haare. - Auf der Nase sitzt eine runde Brille. - In der Hand hält es ein rotes Heft. - Dazu trägt es eine schwarze Hose. - Gesucht wird ein Kind mit grüner Jacke. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Es hat blonde Haare. 3. Auf der Nase sitzt eine runde Brille. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-  - Nr. 48: Du beschreibst eine gesuchte Person auf dem Schulfest. - Dazu trägt es eine schwarze Hose. - In der Hand hält es ein rotes Heft. - Es hat blonde Haare. - Auf der Nase sitzt eine runde Brille. - Gesucht wird ein Kind mit grüner Jacke. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Es hat blonde Haare. 3. Auf der Nase sitzt eine runde Brille. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-  - Nr. 49: Du beschreibst eine Person vom Pausenhof. - Die Frau ist groß und trägt einen blauen Mantel. - Sie trägt braune Stiefel. - Am Arm hängt eine gelbe Tasche. - Ihre Haare sind kurz und grau. → Lösung: 1. Die Frau ist groß und trägt einen blauen Mantel. 2. Ihre Haare sind kurz und grau. 3. Sie trägt braune Stiefel. 4. Am Arm hängt eine gelbe Tasche.
-  - Nr. 50: Du beschreibst eine gesuchte Person auf dem Schulfest. - Gesucht wird ein Kind mit grüner Jacke. - Dazu trägt es eine schwarze Hose. - Es hat blonde Haare. - Auf der Nase sitzt eine runde Brille. - In der Hand hält es ein rotes Heft. → Lösung: 1. Gesucht wird ein Kind mit grüner Jacke. 2. Es hat blonde Haare. 3. Auf der Nase sitzt eine runde Brille. 4. Dazu trägt es eine schwarze Hose. 5. In der Hand hält es ein rotes Heft.
-- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe person-sachlich
+### Aufgabe person-pruefen
 
-- Aufgabe: Welcher Satz ist eine Beobachtung?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Der Mann trägt einen braunen Hut.“ – Das kann jeder sehen.
-  - ✗ „Der Mann ist sicher sehr vergesslich.“ – Das ist eine Vermutung über den Charakter.
-  - ✗ „Der Mann trägt einen albernen Hut.“ – „Albern“ ist eine Meinung.
-  - ✗ „Der Mann ist der netteste weit und breit.“ – Das ist ein Urteil, keine Beobachtung.
-- Lösung: „Der Mann trägt einen braunen Hut.“
-- Erklärung: Eine Beobachtung kann jeder selbst prüfen.
-- Link: [../?via=tutor#person-sachlich](../?via=tutor#person-sachlich)
+- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Schreib-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.
+- Aufgabe: „Prüfe den Text mit der Schreib-Checkliste: {Text}“
+- Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes.
+- Was als richtig zählt: Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Einen Mangel übersehen und die Frage mit „erfüllt“ beantwortet.
+  - F2: Aus Vorsicht „nicht erfüllt“ gewählt, obwohl die Frage erfüllt ist.
+  - F3: Richtig „nicht erfüllt“ gewählt, aber den falschen Satz gezeigt.
+- Link zu Nummer n: `../?person-pruefen=n&via=tutor#person-pruefen`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Text | Lösung | F1 | F2 | F3
+1 | Satz 1: Überschrift: Schal gesucht Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist wunderschön und total gemütlich. Satz 4: An einem Ende hat er Fransen. Satz 5: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 1
+2 | Satz 1: Überschrift: Die Fransen Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist rot und weiß gestreift. Satz 4: An einem Ende hat er Fransen. Satz 5: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 5: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 5: erfüllt | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 5: erfüllt
+3 | Satz 1: Überschrift: Die Fransen Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist rot und weiß gestreift. Satz 4: Am Wochenende war ich im Kino. Satz 5: An einem Ende hat er Fransen. Satz 6: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: nicht erfüllt, Satz 4; Frage 3: nicht erfüllt, Satz 1; Frage 5: erfüllt | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 5: erfüllt | Frage 1: nicht erfüllt, Satz 4; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 1 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 5: erfüllt
+4 | Satz 1: Überschrift: Schal gesucht Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist wunderschön und total gemütlich. Satz 4: Am Wochenende war ich im Kino. Satz 5: An einem Ende hat er Fransen. Satz 6: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: nicht erfüllt, Satz 4; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 4; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3
+5 | Satz 1: Überschrift: Schal gesucht Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist rot und weiß gestreift. Satz 4: Am Wochenende war ich im Kino. Satz 5: An einem Ende hat er Fransen. Satz 6: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: nicht erfüllt, Satz 4; Frage 3: erfüllt; Frage 5: erfüllt | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: erfüllt | Frage 1: nicht erfüllt, Satz 4; Frage 3: nicht erfüllt, Satz 1; Frage 5: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt; Frage 5: erfüllt
+6 | Satz 1: Überschrift: Schal gesucht Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist rot und weiß gestreift. Satz 4: An einem Ende hatte er Fransen. Satz 5: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: erfüllt | Frage 1: nicht erfüllt, Satz 1; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 1
+7 | Satz 1: Überschrift: Die Fransen Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist rot und weiß gestreift. Satz 4: An einem Ende hatte er Fransen. Satz 5: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 4 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 4 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 5: nicht erfüllt, Satz 4
+8 | Satz 1: Überschrift: Die Fransen Satz 2: Gesucht wird ein langer Schal. Satz 3: Er ist wunderschön und total gemütlich. Satz 4: An einem Ende hat er Fransen. Satz 5: Wer ihn findet, meldet sich bitte in Klasse 2. | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: erfüllt; Frage 5: nicht erfüllt, Satz 3 | Frage 1: nicht erfüllt, Satz 1; Frage 3: nicht erfüllt, Satz 1; Frage 5: nicht erfüllt, Satz 3 | Frage 1: erfüllt; Frage 3: nicht erfüllt, Satz 2; Frage 5: nicht erfüllt, Satz 3
+```
 
 ### Aufgabe person-eigener
 

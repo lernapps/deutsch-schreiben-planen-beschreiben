@@ -84,6 +84,8 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
 
 - Aufgabe `gliedern-ueberschrift` (unten)
 
+- Aufgabe `gliedern-zuviel` (unten)
+
 ### Aufgabe gliedern-einstieg
 
 - Aufgabe: Was macht Bens Text am schnellsten übersichtlich?
@@ -177,9 +179,7 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
   - Nr. 61: Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Am Dienstag besuchte unsere Klasse den Zoo. Um acht Uhr trafen wir uns am Schultor. Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle. Im Zoo sahen wir zuerst die Pinguine beim Füttern. Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte. Um 14 Uhr waren wir zurück an der Schule. Alle fanden, dass sich der Ausflug gelohnt hat. - Der Elefant - Unser Besuch im Zoo - Mit der Straßenbahn - Ein Dienstag → Lösung: Überschrift wählen: Unser Besuch im Zoo Absatz vor diesem Satz setzen: Um acht Uhr trafen wir uns am Schultor. / Im Zoo sahen wir zuerst die Pinguine beim Füttern. / Um 14 Uhr waren wir zurück an der Schule.
   - Nr. 62: Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Am Dienstag besuchte unsere Klasse den Zoo. Um acht Uhr trafen wir uns am Schultor. Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle. Im Zoo sahen wir zuerst die Pinguine beim Füttern. Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte. Um 14 Uhr waren wir zurück an der Schule. Alle fanden, dass sich der Ausflug gelohnt hat. - Ein Dienstag - Mit der Straßenbahn - Unser Besuch im Zoo - Der Elefant → Lösung: Überschrift wählen: Unser Besuch im Zoo Absatz vor diesem Satz setzen: Um acht Uhr trafen wir uns am Schultor. / Im Zoo sahen wir zuerst die Pinguine beim Füttern. / Um 14 Uhr waren wir zurück an der Schule.
   - Nr. 63: Gliedere den Text über das Klassentier für neue Kinder. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Unser Klassentier ist der Hamster Krümel. Er hat braunes Fell und einen weißen Bauch. Seine Backen sind oft ganz dick. Er frisst Körner und Gurkenstücke. Wasser bekommt er jeden Morgen frisch. Tagsüber schläft er, darum sind wir leise. - Tiere im Wald - Gurkenstücke - Krümel, unser Klassenhamster - Morgens in der Klasse → Lösung: Überschrift wählen: Krümel, unser Klassenhamster Absatz vor diesem Satz setzen: Er hat braunes Fell und einen weißen Bauch. / Er frisst Körner und Gurkenstücke.
-  - Nr. 64: Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Am Dienstag besuchte unsere Klasse den Zoo. Um acht Uhr trafen wir uns am Schultor. Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle. Im Zoo sahen wir zuerst die Pinguine beim Füttern. Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte. Um 14 Uhr waren wir zurück an der Schule. Alle fanden, dass sich der Ausflug gelohnt hat. - Mit der Straßenbahn - Unser Besuch im Zoo - Der Elefant - Ein Dienstag → Lösung: Überschrift wählen: Unser Besuch im Zoo Absatz vor diesem Satz setzen: Um acht Uhr trafen wir uns am Schultor. / Im Zoo sahen wir zuerst die Pinguine beim Füttern. / Um 14 Uhr waren wir zurück an der Schule.
-  - Nr. 65: Gliedere die Einladung für die Eltern. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift. Liebe Eltern, wir laden Sie herzlich zu unserem Klassenfest ein. Es findet am Freitag um 15 Uhr in der Aula statt. Der Eingang ist an der Seite, denn vorn ist eine Baustelle. Wir haben Musik und ein Quiz vorbereitet. Außerdem gibt es Kuchen und Apfelsaft. Bitte geben Sie uns bis Mittwoch Bescheid, ob Sie kommen. Wir freuen uns auf Sie. Ihre Klasse - Unsere Aula - Einladung zum Klassenfest - Kuchen und Apfelsaft - Die Baustelle vor der Schule → Lösung: Überschrift wählen: Einladung zum Klassenfest Absatz vor diesem Satz setzen: Es findet am Freitag um 15 Uhr in der Aula statt. / Wir haben Musik und ein Quiz vorbereitet. / Bitte geben Sie uns bis Mittwoch Bescheid, ob Sie kommen.
-- Hier stehen die Nummern 1 bis 65 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe gliedern-ueberschrift
 
@@ -193,3 +193,16 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
 - Lösung: Unser Sporttag
 - Erklärung: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.
 - Link: [../?via=tutor#gliedern-ueberschrift](../?via=tutor#gliedern-ueberschrift)
+
+### Aufgabe gliedern-zuviel
+
+- Aufgabe: Alis Bericht hat nach jedem Satz einen neuen Absatz. Was ist das Problem?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Man sieht nicht mehr, welche Sätze zusammengehören. – Ein Absatz bündelt, was zu einem Gedanken gehört.
+  - ✗ Der Text wird dadurch zu kurz für eine Überschrift. – Die Länge ändert sich nicht.
+  - ✗ Die Sätze stehen nun in der falschen Reihenfolge. – Absätze ändern die Reihenfolge nicht.
+  - ✗ Jeder Absatz braucht jetzt eine eigene Schriftart. – Absätze brauchen keine eigene Schrift.
+- Lösung: Man sieht nicht mehr, welche Sätze zusammengehören.
+- Erklärung: Neuer Gedanke, neuer Absatz, nicht neuer Satz.
+- Link: [../?via=tutor#gliedern-zuviel](../?via=tutor#gliedern-zuviel)

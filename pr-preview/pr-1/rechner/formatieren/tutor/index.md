@@ -58,7 +58,7 @@ Mias Aushang: „**KOMMT** **ALLE** *am* **Freitag** *um* **15 Uhr** **in** **di
 ### Weniger ist mehr
 
 **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
-für Titel von Büchern, Filmen oder Theaterstücken und für Namen wie den eines Museums. Alles andere bleibt normal. Eine Schrift reicht.
+für Titel von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
 
 **Beispiel: Vorher und nachher**
 
@@ -77,6 +77,10 @@ Typischer Fehler: Mehr Fett und mehr Schriftarten machen den Text „schöner“
 - Aufgabe `formatieren-stil` (unten)
 
 - Aufgabe `formatieren-feld` (unten)
+
+- Aufgabe `formatieren-schrift` (unten)
+
+- Aufgabe `formatieren-verschieben` (unten)
 
 ### Probier es im Programm
 
@@ -101,7 +105,7 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Fol
 
 ### Aufgabe formatieren-stil
 
-- Aufgabe: „Auf einem Zettel an die Eltern steht: „{a.satz}“ Wie schreibst du **{a.wort}**?“
+- Aufgabe: „Auf einem Zettel an die Eltern steht: „{a.satz}“ Wie schreibst du „{a.wort}“?“
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Sucht der Leser das Wort, ist es ein Titel, oder ist es nur ein Füllwort?“
 - Typische Fehler und was die App sagt:
@@ -112,15 +116,15 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Fol
 
 ```
 Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
-1 | Wir treffen uns um 9 Uhr. | 9 Uhr | Kursiv ist für Titel und Namen. | Die Uhrzeit muss man sofort finden. | fett; kursiv; normal | fett | kursiv | normal
-2 | Bitte bringt auch gute Laune mit. | auch | Kein Leser sucht das Wort „auch“. | Es ist weder Titel noch Name. | fett; kursiv; normal | normal | fett | kursiv
+1 | Wir treffen uns um 9 Uhr. | 9 Uhr | Kursiv ist für Titel. | Die Uhrzeit muss man sofort finden. | fett; kursiv; normal | fett | kursiv | normal
+2 | Bitte bringt auch gute Laune mit. | auch | Kein Leser sucht das Wort „auch“. | Es ist kein Titel. | fett; kursiv; normal | normal | fett | kursiv
 3 | Die Klasse spielt Das Gespenst von Canterville. | Das Gespenst von Canterville | Das ist ein Titel, kein Termin. | Ohne Kennzeichnung liest man den Titel als Teil des Satzes. | fett; kursiv; normal | kursiv | fett | normal
 4 | Im Kino läuft Der Wunschpunsch. | Der Wunschpunsch | Das ist ein Titel, keine Angabe zum Termin. | Ein Titel soll erkennbar sein. | fett; kursiv; normal | kursiv | fett | normal
 5 | Treffpunkt ist der Bahnhof. | Bahnhof | Ein Ort ist kein Titel. | Den Treffpunkt sucht man später noch einmal. | fett; kursiv; normal | fett | kursiv | normal
-6 | Wir freuen uns sehr auf den Tag. | sehr | Das Wort sagt nur, wie ihr euch fühlt. Niemand sucht es. | Es ist weder Titel noch Name. | fett; kursiv; normal | normal | fett | kursiv
+6 | Wir freuen uns sehr auf den Tag. | sehr | Das Wort sagt nur, wie ihr euch fühlt. Niemand sucht es. | Es ist kein Titel. | fett; kursiv; normal | normal | fett | kursiv
 7 | Wir lesen das Buch Momo. | Momo | Momo ist der Titel eines Buchs, kein Termin. | Ein Buchtitel soll erkennbar sein. | fett; kursiv; normal | kursiv | fett | normal
-8 | Es wird bestimmt ein schöner Tag. | schöner | Das ist eine Meinung, keine Angabe. | Es ist weder Titel noch Name. | fett; kursiv; normal | normal | fett | kursiv
-9 | Der Ausflug ist am Montag. | Montag | Kursiv ist für Titel und Namen. Den Tag sucht man sofort. | Den Tag muss der Leser schnell finden. | fett; kursiv; normal | fett | kursiv | normal
+8 | Es wird bestimmt ein schöner Tag. | schöner | Das ist eine Meinung, keine Angabe. | Es ist kein Titel. | fett; kursiv; normal | normal | fett | kursiv
+9 | Der Ausflug ist am Montag. | Montag | Kursiv ist für Titel. Den Tag sucht man sofort. | Den Tag muss der Leser schnell finden. | fett; kursiv; normal | fett | kursiv | normal
 ```
 
 ### Aufgabe formatieren-feld
@@ -132,8 +136,34 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
   - F1: Einen neuen Gedanken nicht in einen eigenen Absatz gesetzt, oder zu viel hervorgehoben.
 - Link zu Nummer n: `../?formatieren-feld=n&via=tutor#formatieren-feld`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Name des Museums. Alles andere normal. Liebe Eltern, bald ist unser toller Ausflug. Wir fahren am 12. Mai ins Museum Schatzkiste. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Museum Schatzkiste (normal), 8 Uhr (normal), Bahnhof (normal), leckeres (kursiv) → Lösung: toller: normal 12. Mai: fett Museum Schatzkiste: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal
+  - Nr. 1: Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Liebe Eltern, bald ist unser toller Ausflug. Wir fahren am 12. Mai zum Stück Der Froschkönig. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Der Froschkönig (normal), 8 Uhr (normal), Bahnhof (normal), leckeres (kursiv) → Lösung: toller: normal 12. Mai: fett Der Froschkönig: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal
   - Nr. 2: Im Aushang ist zu viel hervorgehoben. Fett: nur Tag, Uhrzeit und Ort. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Wir laden euch ganz herzlich zu unserer Aufführung ein. Wir spielen das Stück Der Löwe und die Maus. Sie findet am Freitag um 15 Uhr in der Aula statt. Kommt bitte alle, es wird sehr schön. herzlich (fett), Der Löwe und die Maus (normal), Freitag (normal), 15 Uhr (normal), Aula (normal), alle (kursiv), sehr schön (fett) → Lösung: herzlich: normal Der Löwe und die Maus: kursiv Freitag: fett 15 Uhr: fett Aula: fett alle: normal sehr schön: normal
+
+### Aufgabe formatieren-schrift
+
+- Aufgabe: Ben nimmt für seine Einladung vier Schriftarten, damit sie schöner wird. Was rätst du ihm?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nimm eine Schrift und hebe nur das Gesuchte fett hervor. – So findet der Leser Tag, Uhrzeit und Ort.
+  - ✗ Nimm noch eine fünfte Schrift für den Ort des Festes. – Jede neue Schrift lenkt mehr ab.
+  - ✗ Schreib lieber alles fett, dann braucht es nur eine Schrift. – Was überall fett ist, fällt nirgends auf.
+  - ✗ Schreib jede Zeile kursiv, das wirkt besonders festlich. – Kursiv ist für Titel.
+- Lösung: Nimm eine Schrift und hebe nur das Gesuchte fett hervor.
+- Erklärung: Eine Schrift reicht.
+- Link: [../?via=tutor#formatieren-schrift](../?via=tutor#formatieren-schrift)
+
+### Aufgabe formatieren-verschieben
+
+- Aufgabe: Der Satz mit der Uhrzeit steht zu weit unten. Wie verschiebst du ihn am Rechner, ohne neu zu tippen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Markieren, ausschneiden, an die neue Stelle klicken, einfügen. – Ausschneiden nimmt den Satz mit, Einfügen setzt ihn wieder ein.
+  - ✗ Markieren, kopieren, an die neue Stelle klicken, einfügen. – Dann steht der Satz zweimal im Text.
+  - ✗ Markieren, löschen, an die neue Stelle klicken, einfügen. – Beim Löschen wird nichts zum Einfügen gemerkt.
+  - ✗ An die neue Stelle klicken, einfügen, dann markieren. – Du hast noch nichts ausgeschnitten.
+- Lösung: Markieren, ausschneiden, an die neue Stelle klicken, einfügen.
+- Erklärung: Ausschneiden und Einfügen verschieben Text.
+- Link: [../?via=tutor#formatieren-verschieben](../?via=tutor#formatieren-verschieben)
 
 ### Aufgabe formatieren-programm
 

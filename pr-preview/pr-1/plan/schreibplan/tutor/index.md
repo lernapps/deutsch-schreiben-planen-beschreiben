@@ -114,7 +114,7 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
   - ✗ Am Ende des Ausflugs waren alle sehr müde und froh. – Das ist schon ein ganzer Satz. Im Plan stehen Stichworte.
   - ✓ Rückfahrt: müde, Lied im Bus – Kurze Stichworte, aus denen du später Sätze machst.
   - ✗ Irgendetwas Schönes, das mir noch einfällt – Damit weißt du beim Schreiben nicht, was kommt.
-  - ✗ Bitte ganz viele Sätze über alles schreiben! – Das ist eine Aufforderung an dich selbst, aber kein Punkt aus dem Plan.
+  - ✗ Ausflug – Das ist nur das Thema. Welcher Punkt kommt?
 - Lösung: Rückfahrt: müde, Lied im Bus
 - Erklärung: Im Schreibplan stehen kurze Stichworte, keine fertigen Sätze.
 - Link: [../?via=tutor#plan-stichwort](../?via=tutor#plan-stichwort)
@@ -226,7 +226,7 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
 
 ### Aufgabe plan-eigener
 
-- Aufgabe: Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Stell dir vor, du hast dir diese Notizen gemacht: *Treffpunkt Schule, 8 Uhr · Wanderweg am Bach · Regenschauer · Unterstand · Picknick · neue Jacke · zurück um 14 Uhr*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die Eltern nicht brauchen.
+- Aufgabe: Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Stell dir vor, du hast dir diese Notizen gemacht: *Picknick · neue Jacke · zurück um 14 Uhr · Regenschauer · Treffpunkt Schule, 8 Uhr · Unterstand · Wanderweg am Bach*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die Eltern nicht brauchen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Der Plan hat Anfang, Mitte und Schluss. Quelle: [/plan/schreibplan/#regel](../../../plan/schreibplan/#regel)

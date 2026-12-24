@@ -71,7 +71,7 @@ punkten und Ortsangaben, aus der Laufrichtung des Gehenden.
 ### Vorgänge beschreiben
 
 Die Kinder nennen zuerst das Material, beschreiben die Schritte in der richtigen Reihenfolge, lückenlos und in
-gleicher Form (du, man oder ich), mit Verben, die passen.
+gleicher Form (du, man oder ich) und nutzen Wörter für die Reihenfolge.
 
 ## Berichten
 

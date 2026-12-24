@@ -63,7 +63,7 @@ Thema einfällt. Danach ordnest du.
 
 Interaktiv: Station 2 ist der Plan: Welche Ideen brauche ich, und in welcher Reihenfolge?
 
-- **Mindmap**: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen.
+- **Mindmap**: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen. Bei einem Cluster schreibst du Einfälle rund um das Thema und verbindest, was zusammengehört, noch ohne Oberbegriffe.
 
 Die Mindmap zum Waldausflug als Liste:
 - Ast (Oberbegriff) | Ideen daran
@@ -87,6 +87,10 @@ Typischer Fehler: Alles, was dir einfällt, gehört hinein.
 - Aufgabe `sammeln-weg` (unten)
 
 - Aufgabe `sammeln-streichen` (unten)
+
+### Du sammelst
+
+- Aufgabe `sammeln-eigene` (unten)
 
 ### Aufgabe sammeln-einstieg
 
@@ -175,8 +179,7 @@ Nr. | a.ideen | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
   - Nr. 35: Ihr schreibt der Schülerzeitung über euren Zoobesuch. Ordne die Ideen. Weg · Tiere · Essen · gehört nicht hinein - Treffpunkt am Schultor - Am Wochenende ist Kirmes - Der Elefant duscht sich mit dem Rüssel - Eis am Kiosk - Der Pfau, der vor dem Kiosk sein Rad schlug - Fahrt mit der Straßenbahn → Lösung: - Treffpunkt am Schultor → Weg - Am Wochenende ist Kirmes → gehört nicht hinein - Der Elefant duscht sich mit dem Rüssel → Tiere - Eis am Kiosk → Essen - Der Pfau, der vor dem Kiosk sein Rad schlug → Tiere - Fahrt mit der Straßenbahn → Weg
   - Nr. 36: Ihr schreibt der Schülerzeitung über euren Zoobesuch. Ordne die Ideen. Weg · Tiere · Essen · gehört nicht hinein - Fahrt mit der Straßenbahn - Eis am Kiosk - Meine neue Sporttasche ist grün - Am Wochenende ist Kirmes - Der Elefant duscht sich mit dem Rüssel - Der Pfau, der vor dem Kiosk sein Rad schlug → Lösung: - Fahrt mit der Straßenbahn → Weg - Eis am Kiosk → Essen - Meine neue Sporttasche ist grün → gehört nicht hinein - Am Wochenende ist Kirmes → gehört nicht hinein - Der Elefant duscht sich mit dem Rüssel → Tiere - Der Pfau, der vor dem Kiosk sein Rad schlug → Tiere
   - Nr. 37: Ihr schreibt der Schülerzeitung über euren Zoobesuch. Ordne die Ideen. Weg · Tiere · Essen · gehört nicht hinein - Der Pfau, der vor dem Kiosk sein Rad schlug - Am Wochenende ist Kirmes - Unsere Brotzeit auf der Wiese - Der Elefant duscht sich mit dem Rüssel - Meine neue Sporttasche ist grün - Treffpunkt am Schultor → Lösung: - Der Pfau, der vor dem Kiosk sein Rad schlug → Tiere - Am Wochenende ist Kirmes → gehört nicht hinein - Unsere Brotzeit auf der Wiese → Essen - Der Elefant duscht sich mit dem Rüssel → Tiere - Meine neue Sporttasche ist grün → gehört nicht hinein - Treffpunkt am Schultor → Weg
-  - Nr. 38: Ihr schreibt der Schülerzeitung über euren Zoobesuch. Ordne die Ideen. Weg · Tiere · Essen · gehört nicht hinein - Meine neue Sporttasche ist grün - Der Pfau, der vor dem Kiosk sein Rad schlug - Der Elefant duscht sich mit dem Rüssel - Unsere Brotzeit auf der Wiese - Treffpunkt am Schultor - Die Pinguine beim Füttern → Lösung: - Meine neue Sporttasche ist grün → gehört nicht hinein - Der Pfau, der vor dem Kiosk sein Rad schlug → Tiere - Der Elefant duscht sich mit dem Rüssel → Tiere - Unsere Brotzeit auf der Wiese → Essen - Treffpunkt am Schultor → Weg - Die Pinguine beim Füttern → Tiere
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sammeln-weg
 
@@ -223,9 +226,7 @@ Nr. | a.ideen | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
   - Nr. 34: Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor? - Ich schreibe nach diesem Plan meinen Text. - Ich streiche Ideen, die nicht zum Ziel passen. - Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. - Ich sammle in der Mindmap alle Ideen zum Zoo. - Ich kläre, wer den Text liest und wozu. → Lösung: 1. Ich kläre, wer den Text liest und wozu. 2. Ich sammle in der Mindmap alle Ideen zum Zoo. 3. Ich streiche Ideen, die nicht zum Ziel passen. 4. Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. 5. Ich schreibe nach diesem Plan meinen Text.
   - Nr. 35: Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor? - Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. - Ich schreibe nach diesem Plan meinen Text. - Ich kläre, wer den Text liest und wozu. - Ich sammle in der Mindmap alle Ideen zum Zoo. - Ich streiche Ideen, die nicht zum Ziel passen. → Lösung: 1. Ich kläre, wer den Text liest und wozu. 2. Ich sammle in der Mindmap alle Ideen zum Zoo. 3. Ich streiche Ideen, die nicht zum Ziel passen. 4. Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. 5. Ich schreibe nach diesem Plan meinen Text.
   - Nr. 36: Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor? - Ich streiche Ideen, die nicht zum Ziel passen. - Ich sammle in der Mindmap alle Ideen zum Zoo. - Ich kläre, wer den Text liest und wozu. - Ich schreibe nach diesem Plan meinen Text. - Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. → Lösung: 1. Ich kläre, wer den Text liest und wozu. 2. Ich sammle in der Mindmap alle Ideen zum Zoo. 3. Ich streiche Ideen, die nicht zum Ziel passen. 4. Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. 5. Ich schreibe nach diesem Plan meinen Text.
-  - Nr. 37: Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor? - Ich schreibe nach diesem Plan meinen Text. - Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. - Ich streiche Ideen, die nicht zum Ziel passen. - Ich sammle in der Mindmap alle Ideen zum Zoo. - Ich kläre, wer den Text liest und wozu. → Lösung: 1. Ich kläre, wer den Text liest und wozu. 2. Ich sammle in der Mindmap alle Ideen zum Zoo. 3. Ich streiche Ideen, die nicht zum Ziel passen. 4. Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. 5. Ich schreibe nach diesem Plan meinen Text.
-  - Nr. 38: Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor? - Ich streiche Ideen, die nicht zum Ziel passen. - Ich kläre, wer den Text liest und wozu. - Ich schreibe nach diesem Plan meinen Text. - Ich sammle in der Mindmap alle Ideen zum Zoo. - Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. → Lösung: 1. Ich kläre, wer den Text liest und wozu. 2. Ich sammle in der Mindmap alle Ideen zum Zoo. 3. Ich streiche Ideen, die nicht zum Ziel passen. 4. Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss. 5. Ich schreibe nach diesem Plan meinen Text.
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sammeln-streichen
 
@@ -239,3 +240,15 @@ Nr. | a.ideen | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 - Lösung: Unsere Bibliothekarin mag am liebsten Geschichten über Pferde.
 - Erklärung: Frag bei jeder Idee, ob dein Leser sie für dein Ziel braucht.
 - Link: [../?via=tutor#sammeln-streichen](../?via=tutor#sammeln-streichen)
+
+### Aufgabe sammeln-eigene
+
+- Aufgabe: Die Klasse plant ein Sommerfest. Sammle auf Papier mindestens acht Ideen als Cluster oder Mindmap. Ordne sie dann drei Ästen mit Oberbegriffen zu.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Das Thema steht in der Mitte. Quelle: [/plan/sammeln/#regel](../../../plan/sammeln/#regel)
+  - P2 (Inhalt) Jeder Ast hat einen Oberbegriff, unter den seine Ideen passen. Quelle: [/plan/sammeln/#regel](../../../plan/sammeln/#regel)
+  - P3 (Inhalt) Was nicht zum Fest passt, ist gestrichen. Quelle: [/plan/sammeln/#regel](../../../plan/sammeln/#regel)
+- Musterantwort: **Essen:** Kuchen, Obst, Saft · **Spiele:** Sackhüpfen, Torwand · **Aufbau:** Tische, Schirme, Schilder
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#sammeln-eigene](../?via=tutor#sammeln-eigene)
