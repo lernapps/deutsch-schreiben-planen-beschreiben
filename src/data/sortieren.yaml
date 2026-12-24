@@ -84,3 +84,138 @@
         hinweis: "Stell dir vor, du spielst. Hilft dir der Satz beim nächsten Schritt?",
         grenzfall: "nennt eine Spielregel und klingt wie eine Nachricht. Er sagt aber, was du nach dem Würfeln tun sollst.",
       }
+# ---------- ziel/passend-schreiben: Sätze streichen
+- id: brief-oma
+  auftrag: "Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief?"
+  faecher:
+    - { id: bleibt, name: bleibt }
+    - { id: streichen, name: streichen }
+  karten:
+    - { id: o1, fach: bleibt, text: "Liebe Oma,", hinweis: "Wie weiß Oma, dass der Brief an sie geht?" }
+    - {
+        id: o2,
+        fach: bleibt,
+        text: "Am Samstag um 15 Uhr ist unser Klassenfest.",
+        hinweis: "Braucht Oma diese Angabe, um zu kommen?",
+      }
+    - {
+        id: o3,
+        fach: bleibt,
+        text: "Es findet in der Aula der Schule statt.",
+        hinweis: "Weiß Oma sonst, wohin sie muss?",
+      }
+    - {
+        id: o4,
+        fach: bleibt,
+        text: "Kommst du? Sag mir bis Donnerstag Bescheid.",
+        hinweis: "Was soll Oma nach dem Lesen tun?",
+      }
+    - {
+        id: o5,
+        fach: streichen,
+        text: "Gestern habe ich in Mathe eine Zwei geschrieben.",
+        hinweis: "Hilft das Oma, zum Fest zu kommen?",
+      }
+    - {
+        id: o6,
+        fach: streichen,
+        text: "Mein Zimmer habe ich immer noch nicht aufgeräumt.",
+        hinweis: "Was hat dieser Satz mit der Einladung zu tun?",
+      }
+    - id: o7
+      fach: streichen
+      text: "Die Aula wurde 1998 gebaut."
+      hinweis: "Braucht Oma diese Angabe, um zu kommen?"
+      grenzfall: "gehört zur Aula, hilft Oma aber nicht beim Kommen. Wahr ist nicht dasselbe wie nötig."
+    - id: o8
+      fach: bleibt
+      text: "Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle."
+      hinweis: "Kommt Oma sonst an die richtige Tür?"
+      grenzfall: "klingt nebensächlich, hilft Oma aber, den richtigen Eingang zu finden."
+# ---------- plan/sammeln: Ideen zum Zoobesuch den Ästen zuordnen
+- id: zoo-aeste
+  auftrag: "Ihr schreibt der Schülerzeitung über euren Zoobesuch. Ordne die Ideen."
+  faecher:
+    - { id: weg, name: Weg }
+    - { id: tiere, name: Tiere }
+    - { id: essen, name: Essen }
+    - { id: nicht, name: gehört nicht hinein }
+  karten:
+    - {
+        id: za1,
+        fach: weg,
+        text: "Fahrt mit der Straßenbahn",
+        hinweis: "Sagt die Idee, wie ihr hinkamt, was ihr saht oder was ihr gegessen habt?",
+      }
+    - {
+        id: za2,
+        fach: weg,
+        text: "Treffpunkt am Schultor",
+        hinweis: "Zu welchem Teil des Ausflugs gehört der Treffpunkt?",
+      }
+    - { id: za3, fach: tiere, text: "Die Pinguine beim Füttern", hinweis: "Worum geht es vor allem in diesem Satz?" }
+    - { id: za4, fach: tiere, text: "Der Elefant duscht sich mit dem Rüssel", hinweis: "Wen habt ihr beobachtet?" }
+    - { id: za5, fach: essen, text: "Unsere Brotzeit auf der Wiese", hinweis: "Was habt ihr dabei getan?" }
+    - { id: za6, fach: essen, text: "Eis am Kiosk", hinweis: "Zu welchem Teil des Tages gehört das Eis?" }
+    - {
+        id: za7,
+        fach: nicht,
+        text: "Meine neue Sporttasche ist grün",
+        hinweis: "Hilft das den Lesern, etwas über den Zoo zu erfahren?",
+      }
+    - { id: za8, fach: nicht, text: "Am Wochenende ist Kirmes", hinweis: "Gehört das zum Zoobesuch?" }
+    - id: za9
+      fach: tiere
+      text: "Der Pfau, der vor dem Kiosk sein Rad schlug"
+      hinweis: "Wovon erzählt die Idee hauptsächlich?"
+      grenzfall: "nennt den Kiosk, aber es geht um den Pfau."
+# ---------- plan/schreibplan: Stichworte auf Anfang, Mitte und Schluss verteilen
+- id: plan-teile
+  auftrag: "Ihr berichtet den Eltern vom Besuch in der Feuerwache. Ordne die Stichworte."
+  faecher:
+    - { id: anfang, name: Anfang }
+    - { id: mitte, name: Mitte }
+    - { id: schluss, name: Schluss }
+  karten:
+    - {
+        id: pt1,
+        fach: anfang,
+        text: "Klasse, Donnerstagvormittag, Feuerwache",
+        hinweis: "Sagt das Stichwort, wer, wann und wohin?",
+      }
+    - {
+        id: pt2,
+        fach: anfang,
+        text: "Anlass: Thema Feuer im Unterricht",
+        hinweis: "Muss der Leser das vor oder nach dem Besuch erfahren?",
+      }
+    - {
+        id: pt3,
+        fach: mitte,
+        text: "Rundgang durch die Fahrzeughalle",
+        hinweis: "Passiert das beim Ankommen, während des Besuchs oder danach?",
+      }
+    - {
+        id: pt4,
+        fach: mitte,
+        text: "Übung mit dem Wasserschlauch",
+        hinweis: "Passiert das beim Ankommen, während des Besuchs oder danach?",
+      }
+    - {
+        id: pt5,
+        fach: mitte,
+        text: "Fragen an die Feuerwehrfrau",
+        hinweis: "Passiert das während des Besuchs oder erst zu Hause?",
+      }
+    - { id: pt6, fach: schluss, text: "Heimweg, Dank an die Feuerwache", hinweis: "Womit endet der Tag?" }
+    - {
+        id: pt7,
+        fach: schluss,
+        text: "Fazit: Notrufnummer 112 kann jetzt jeder",
+        hinweis: "Fasst das Stichwort zusammen, was bleibt?",
+      }
+    - id: pt8
+      fach: anfang
+      text: "Ziel: das Löschfahrzeug sehen"
+      hinweis: "Wann nennt man ein Ziel: vor dem Besuch oder am Ende?"
+      grenzfall: "klingt nach einem Ergebnis, nennt aber, warum die Klasse hinging. Das steht am Anfang."

@@ -1,0 +1,77 @@
+# Sätze zum Ordnen (Komponente Ordnen). Für diese App geschrieben (CC BY 4.0). `platz`: Sätze mit gleicher Zahl dürfen
+# tauschen. `hinweis`: eine Frage, wenn der Satz zu früh steht, ohne die Lösung zu nennen.
+
+# ---------- plan/schreibplan: Ein Plan in der Reihenfolge Anfang, Mitte, Schluss
+- id: plan-wald
+  auftrag: "Das ist der Schreibplan für den Bericht über den Waldausflug. Die Punkte sind durcheinander."
+  saetze:
+    - {
+        id: w1,
+        platz: 1,
+        text: "Anfang: Wann und wohin die Klasse ging.",
+        hinweis: "Was muss der Leser zuerst wissen?",
+      }
+    - { id: w2, platz: 2, text: "Mitte: Der Weg mit dem Bus zum Wald.", hinweis: "Was war davor?" }
+    - { id: w3, platz: 3, text: "Mitte: Die Suche nach Tierspuren.", hinweis: "Wann konnte die Klasse im Wald suchen?" }
+    - { id: w4, platz: 4, text: "Mitte: Das Picknick nach der Suche.", hinweis: "Lies, wann das Picknick war." }
+    - {
+        id: w5,
+        platz: 5,
+        text: "Schluss: Wie die Klasse heimkam und was sie mitnahm.",
+        hinweis: "Womit endet ein Text?",
+      }
+- id: plan-fest
+  auftrag: "Das ist der Schreibplan für die Einladung zum Klassenfest. Die Punkte sind durcheinander."
+  saetze:
+    - { id: f1, platz: 1, text: "Anfang: Anrede und wer einlädt.", hinweis: "Womit beginnt eine Einladung?" }
+    - { id: f2, platz: 2, text: "Mitte: Datum, Uhrzeit und Ort.", hinweis: "Wer spricht den Leser zuerst an?" }
+    - { id: f3, platz: 2, text: "Mitte: Was es beim Fest gibt.", hinweis: "Wer spricht den Leser zuerst an?" }
+    - {
+        id: f4,
+        platz: 3,
+        text: "Schluss: Bitte um Antwort bis Freitag.",
+        hinweis: "Antworten kann man erst, wenn man alles weiß.",
+      }
+    - { id: f5, platz: 4, text: "Schluss: Grüße und Namen.", hinweis: "Was steht ganz am Ende?" }
+- id: plan-tier
+  auftrag: "Das ist der Schreibplan für einen Text über das Klassentier für die Schülerzeitung. Die Punkte sind durcheinander."
+  saetze:
+    - {
+        id: t1,
+        platz: 1,
+        text: "Anfang: Unser Klassentier ist ein Hamster namens Krümel.",
+        hinweis: "Was muss der Leser zuerst wissen, um den Rest zu verstehen?",
+      }
+    - { id: t2, platz: 2, text: "Mitte: Wie Krümel aussieht.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t3, platz: 2, text: "Mitte: Was Krümel frisst und wann er schläft.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t4, platz: 2, text: "Mitte: Wer ihn in den Ferien füttert.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t5, platz: 3, text: "Schluss: Warum die Klasse ihn gern hat.", hinweis: "Womit rundet man einen Text ab?" }
+# ---------- plan/sammeln: der Weg vom Thema zum Plan
+- id: weg-zum-plan
+  auftrag: "Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor?"
+  saetze:
+    - {
+        id: z1,
+        platz: 1,
+        text: "Ich kläre, wer den Text liest und wozu.",
+        hinweis: "Was entscheidet, welche Ideen passen?",
+      }
+    - {
+        id: z2,
+        platz: 2,
+        text: "Ich sammle in der Mindmap alle Ideen zum Zoo.",
+        hinweis: "Wen interessieren die Ideen?",
+      }
+    - {
+        id: z3,
+        platz: 3,
+        text: "Ich streiche Ideen, die nicht zum Ziel passen.",
+        hinweis: "Was kann man erst streichen?",
+      }
+    - {
+        id: z4,
+        platz: 4,
+        text: "Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss.",
+        hinweis: "Was wird geordnet?",
+      }
+    - { id: z5, platz: 5, text: "Ich schreibe nach diesem Plan meinen Text.", hinweis: "Wonach schreibt man?" }

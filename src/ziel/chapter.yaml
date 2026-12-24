@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ziel und Adressat
 summary: Vor dem Schreiben klärst du, wer liest und was er danach wissen oder tun soll.
-pages: [wer-liest]
+pages: [wer-liest, passend-schreiben]

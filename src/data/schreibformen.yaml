@@ -1,0 +1,25 @@
+# Schreibform für den Schreibfahrplan (K-01). Für diese App geschrieben (CC BY 4.0). Jede Karte: Ich-Form, Präsens, eine
+# Tätigkeit.
+- id: sachtext
+  name: Text für andere
+  checkliste:
+    - Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu?
+    - Folgt mein Text meinem Plan, mit Anfang, Mitte und Schluss?
+  auftraege:
+    - id: st-zoo
+      anlass: Die Schülerzeitung sucht Berichte vom Zoobesuch der Klasse.
+      adressat: die Leserinnen und Leser der Schülerzeitung
+      schreibform: Bericht
+    - id: st-fest
+      anlass: Die Klasse feiert ein Fest und lädt die Eltern ein.
+      adressat: die Eltern unserer Klasse
+      schreibform: Einladung
+  karten:
+    - { id: st-k1, text: "Ich frage mich, wer meinen Text lesen wird.", stationen: [1] }
+    - { id: st-k2, text: "Ich überlege, was der Leser danach wissen oder tun soll.", stationen: [1] }
+    - { id: st-k3, text: "Ich sammle meine Ideen in einer Mindmap.", stationen: [2] }
+    - { id: st-k4, text: "Ich ordne die Ideen in Anfang, Mitte und Schluss.", stationen: [2] }
+    - { id: st-k5, text: "Ich schreibe aus den Stichworten ganze Sätze.", stationen: [3] }
+    - { id: st-k6, text: "Ich beginne meinen Text mit dem Punkt aus dem Anfang meines Plans.", stationen: [3] }
+    - { id: st-k7, text: "Ich lese meinen Text und prüfe jede Frage der Checkliste.", stationen: [4] }
+    - { id: st-k8, text: "Ich ersetze ein Wort, das mein Leser nicht kennt.", stationen: [3, 4] }

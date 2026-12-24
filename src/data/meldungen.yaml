@@ -1,0 +1,4 @@
+# Texte der Checkliste für Kinder (K-02).
+- { id: chk.liste, text: Schreib-Checkliste }
+- { id: chk.neu, text: neu }
+- { id: chk.hinweis, text: Woran erkenne ich das? }

@@ -1,0 +1,204 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Passend formulieren
+description: Anrede, Wörter und Genauigkeit richten sich nach dem, der liest.
+competencies: [schreibziel-und-adressat]
+scope: |
+  Die Kinder wählen Anrede und Wörter passend zum Adressaten, streichen Sätze, die das Ziel nicht braucht, und schreiben
+  selbst eine Bitte. Sie nutzen die erste Frage der Checkliste.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer hat die Frage gestellt?
+    blocks:
+      - type: text
+        text: |
+          Lea möchte im Flur eine Wand für die Bilder der Klasse. Dafür muss die Schulleiterin, Frau Demir, Ja sagen.
+      - type: single-choice
+        id: passend-einstieg
+        text: Welche Nachricht passt zu Frau Demir?
+        options:
+          - text: "„Hi Frau Demir, wir wollen die Wand im Flur für unsere Bilder haben, okay? Meldet euch, Lea.“"
+            correct: false
+            info: "Zu locker: „Hi“, „okay“ und „meldet euch“ passen zu Freunden."
+          - text: "„Sehr geehrte Frau Demir, dürfen wir die Wand im Flur für unsere Bilder nutzen? Viele Grüße, Lea“"
+            correct: true
+            info: "Höfliche Anrede, klare Bitte, und Frau Demir weiß, worum es geht."
+          - text: "„Sehr geehrte Frau Demir, die Wand im Flur ist leer und unsere Bilder sind fertig. Viele Grüße, Lea“"
+            correct: false
+            info: "Höflich, aber ohne Bitte. Frau Demir weiß nicht, was sie tun soll."
+          - text: "„Sehr geehrte Frau Demir, ich erzähle Ihnen heute von meinem Hund, der gern Bilder ansieht. Lea“"
+            correct: false
+            info: "Die Anrede stimmt, aber der Inhalt hat nichts mit der Bitte zu tun."
+        explanation: Die Nachricht muss zur Person und zum Ziel passen.
+  - type: section
+    id: regel
+    title: So passt ein Text zum Leser
+    blocks:
+      - type: text
+        text: |
+          Du schreibst für einen **Adressaten**. Nach ihm richten sich drei Dinge: die **Anrede**, die **Wörter** und die
+          **Genauigkeit**.
+      - type: table
+        caption: Anrede und Wörter für drei Leser
+        header: [Leser, Anrede, So sprichst du]
+        rowHeaders: true
+        rows:
+          - [deine Freundin, "Hallo Mia,", "du; kurze Sätze, eure Wörter"]
+          - [eine erwachsene Person, "Sehr geehrter Herr Kaya,", "Sie, Ihnen; höflich und genau"]
+          - [ein jüngeres Kind, "Hallo Ben,", "du; bekannte Wörter, ein Schritt je Satz"]
+      - type: definition
+        term: Höflichkeitsanrede
+        explanation: Wenn du „Sie“ zu einer erwachsenen Person sagst, schreibst du „Sie“, „Ihr“ und „Ihnen“ groß.
+      - type: example
+        title: Dieselbe Bitte zweimal
+        blocks:
+          - type: text
+            text: |
+              An Mia: „Kommst du am Samstag? Bring was zu essen mit!“
+
+              An Herrn Kaya: „Kommen Sie am Samstag? Bitte bringen Sie etwas zu essen mit.“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Passt die Anrede? Versteht der Leser jedes Wort? Steht da alles, was er braucht, und nichts Überflüssiges?
+
+              Typischer Fehler: Du schreibst jedem gleich, so wie du sprichst.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: generated
+        id: passend-urteil
+        given:
+          a: { pick: 1, from: { data: urteile } }
+        task:
+          text: |
+            **Leser:** {{a.leser}}
+
+            **Ziel:** {{a.ziel}}
+
+            **Satz:** „{{a.satz}}“
+
+            Passt der Satz zu diesem Leser und Ziel?
+        answer:
+          value: a.urteil
+          compare: { choice: [passt, zu locker, zu schwer zu verstehen, es fehlt etwas] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
+        hint: "Frag nacheinander: Passt die Anrede? Versteht der Leser alles? Hat er alles, was er braucht?"
+      - type: vue-component
+        id: passend-streichen
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: brief-oma
+          anzahl: 6
+          texte:
+            karte: Bleibt jeder Satz im Brief, oder streichst du ihn?
+            falsch: "Falsche Sätze: {n}. Der erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
+            grenzfall: Knifflig waren diese Sätze
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "o2": "bleibt",
+                    "o5": "streichen",
+                    "o8": "bleibt",
+                    "o7": "streichen",
+                    "o3": "bleibt",
+                    "o6": "streichen",
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "o2": "streichen",
+                    "o5": "streichen",
+                    "o8": "bleibt",
+                    "o7": "streichen",
+                    "o3": "bleibt",
+                    "o6": "streichen",
+                  },
+              }
+      - type: single-choice
+        id: passend-kind
+        text: |
+          Du erklärst deinem kleinen Cousin (6 Jahre), wie man die Zahnbürste benutzt. Welche Erklärung passt?
+        options:
+          - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
+            correct: false
+            info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
+          - text: "„Zahnpasta drauf. Dann putzt du im Kreis, außen, oben und innen.“"
+            correct: true
+            info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
+          - text: "„Du weißt schon, wie man putzt. Mach es so wie immer, dann klappt es.“"
+            correct: false
+            info: "Er weiß es nicht, darum fragt er. Die Schritte fehlen."
+          - text: "„Zähne sind sehr wichtig. Ohne Zähne könntest du gar nichts Gutes essen.“"
+            correct: false
+            info: "Das ist wahr, erklärt aber nicht, wie man putzt."
+        explanation: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
+      - type: single-choice
+        id: passend-anrede
+        text: |
+          Du schreibst an die Bäckerin, Frau Otto, ob sie für das Klassenfest Brötchen liefern kann. Welcher Satz ist
+          richtig geschrieben und höflich?
+        options:
+          - text: "„Können sie uns am Freitag dreißig Brötchen liefern?“"
+            correct: false
+            info: "Die Anrede „Sie“ schreibt man groß."
+          - text: "„Kannst du uns am Freitag dreißig Brötchen liefern?“"
+            correct: false
+            info: "Frau Otto ist eine erwachsene Person, die du nicht gut kennst. Du sagst „Sie“."
+          - text: "„Können Sie uns am Freitag dreißig Brötchen liefern?“"
+            correct: true
+            info: "„Sie“ groß, höflich, und sie weiß, was, wann und wie viel."
+          - text: "„Liefern Sie uns am Freitag dreißig Brötchen, los.“"
+            correct: false
+            info: "Ein Befehl ist unhöflich. Du bittest um etwas."
+        explanation: An eine erwachsene Person, die du nicht gut kennst, schreibst du „Sie“, großgeschrieben, und du bittest höflich.
+  - type: section
+    id: schreiben
+    title: Du schreibst
+    blocks:
+      - type: text
+        text: |
+          Die Schreib-Checkliste wächst mit jedem Kapitel. Hier ist die erste Frage. Prüfe damit deine eigene Bitte.
+      - type: vue-component
+        id: passend-checkliste
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 1
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die erste Frage der Checkliste: Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu?
+      - type: open-task
+        id: passend-bitte
+        task: |
+          Du fährst zwei Wochen weg. Deine Nachbarin Frau Lang soll in der Zeit deine Blumen gießen. Schreib ihr eine
+          Bitte von drei bis fünf Sätzen.
+        answer: [text, photo]
+        points:
+          - { text: "Frau Lang weiß, was sie tun soll, wann und wie oft.", source: /ziel/wer-liest/#regel }
+          - {
+              text: "Die Anrede passt, und „Sie“ und „Ihnen“ sind großgeschrieben.",
+              source: /ziel/passend-schreiben/#regel,
+            }
+          - {
+              text: "Jeder Satz dient der Bitte. Nichts Überflüssiges steht da.",
+              source: /ziel/passend-schreiben/#regel,
+            }
+        solution: |
+          Liebe Frau Lang, vom 2. bis zum 16. August bin ich verreist. Könnten Sie in dieser Zeit meine Blumen auf dem
+          Balkon gießen, am besten jeden zweiten Tag? Den Schlüssel bringe ich Ihnen am 1. August vorbei. Vielen Dank!
+          Viele Grüße, Lea

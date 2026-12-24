@@ -1,0 +1,121 @@
+# Ideen an einem Ast (generated sammeln-oberbegriff). Für diese App geschrieben (CC BY 4.0).
+- {
+    ideen: "Bus, Treffpunkt, Ankunftszeit",
+    ast: Weg und Anreise,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Kleidung und Gepäck,
+    m2: "Nichts davon zieht man an oder trägt man mit.",
+    w3: Erlebnisse,
+    m3: "Diese Ideen sagen, wie ihr hinkommt, nicht, was ihr erlebt habt.",
+  }
+- {
+    ideen: "Fahrrad, Haltestelle, Abfahrt",
+    ast: Weg und Anreise,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Kleidung und Gepäck,
+    m2: "Es geht ums Fahren, nicht ums Mitnehmen.",
+    w3: Erlebnisse,
+    m3: "Das sind Angaben zum Hinkommen.",
+  }
+- {
+    ideen: "Zugfahrt, Umsteigen, Fußweg",
+    ast: Weg und Anreise,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Kleidung und Gepäck,
+    m2: "Nichts davon nimmt man mit.",
+    w3: Erlebnisse,
+    m3: "Diese Ideen beschreiben die Anreise.",
+  }
+- {
+    ideen: "Brote, Apfelsaft, Kekse",
+    ast: Essen und Trinken,
+    w1: Weg und Anreise,
+    m1: "Damit kommt niemand ans Ziel.",
+    w2: Kleidung und Gepäck,
+    m2: "Man trägt sie mit, aber gemeinsam ist ihnen, dass man sie verzehrt.",
+    w3: Erlebnisse,
+    m3: "Diese Ideen kann man essen oder trinken.",
+  }
+- {
+    ideen: "Würstchen, Salat, Wasser",
+    ast: Essen und Trinken,
+    w1: Weg und Anreise,
+    m1: "Damit kommt niemand ans Ziel.",
+    w2: Kleidung und Gepäck,
+    m2: "Gemeinsam ist ihnen, dass man sie verzehrt.",
+    w3: Erlebnisse,
+    m3: "Diese Ideen kann man essen oder trinken.",
+  }
+- {
+    ideen: "Obstteller, Tee, Kuchen",
+    ast: Essen und Trinken,
+    w1: Weg und Anreise,
+    m1: "Das hat nichts mit dem Hinkommen zu tun.",
+    w2: Kleidung und Gepäck,
+    m2: "Gemeinsam ist ihnen, dass man sie verzehrt.",
+    w3: Erlebnisse,
+    m3: "Diese Ideen gehören zum Essen.",
+  }
+- {
+    ideen: "Regenjacke, Mütze, Gummistiefel",
+    ast: Kleidung und Gepäck,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Weg und Anreise,
+    m2: "Es geht um das, was man anzieht.",
+    w3: Erlebnisse,
+    m3: "Das sind Dinge zum Anziehen.",
+  }
+- {
+    ideen: "Rucksack, Trinkflasche, Sitzkissen",
+    ast: Kleidung und Gepäck,
+    w1: Essen und Trinken,
+    m1: "Eine Flasche kann man nicht essen. Was haben alle drei gemeinsam?",
+    w2: Weg und Anreise,
+    m2: "Diese Dinge bringt man mit.",
+    w3: Erlebnisse,
+    m3: "Das sind Dinge, die man einpackt.",
+  }
+- {
+    ideen: "Turnschuhe, Handschuhe, Sonnenhut",
+    ast: Kleidung und Gepäck,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Weg und Anreise,
+    m2: "Es geht um das, was man anzieht.",
+    w3: Erlebnisse,
+    m3: "Das sind Dinge zum Anziehen.",
+  }
+- {
+    ideen: "Spuren gesucht, Reh gesehen, Turm bestiegen",
+    ast: Erlebnisse,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Kleidung und Gepäck,
+    m2: "Das sind keine Dinge, sondern etwas, das geschieht.",
+    w3: Weg und Anreise,
+    m3: "Es geht darum, was ihr dort erlebt habt.",
+  }
+- {
+    ideen: "Quiz gewonnen, Feuerstelle entdeckt, Lied gesungen",
+    ast: Erlebnisse,
+    w1: Essen und Trinken,
+    m1: "Nichts davon kann man essen.",
+    w2: Kleidung und Gepäck,
+    m2: "Das sind keine Dinge, sondern etwas, das geschieht.",
+    w3: Weg und Anreise,
+    m3: "Es geht darum, was ihr getan habt.",
+  }
+- {
+    ideen: "Ziege gefüttert, Höhle erkundet, Foto gemacht",
+    ast: Erlebnisse,
+    w1: Essen und Trinken,
+    m1: "Gefüttert wurde eine Ziege. Was ist den drei Ideen gemeinsam?",
+    w2: Kleidung und Gepäck,
+    m2: "Das sind keine Dinge, sondern etwas, das geschieht.",
+    w3: Weg und Anreise,
+    m3: "Es geht darum, was ihr dort erlebt habt.",
+  }
