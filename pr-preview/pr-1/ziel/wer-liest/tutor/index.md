@@ -108,9 +108,9 @@ Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Die Ferien beginnen am Freitag. Unsere Lehrerin ist Frau Sommer.“ – Alle Angaben stimmen, aber die Bitte fehlt. Die Eltern wissen nicht, dass sie etwas tun sollen.
   - ✗ „Liebe Kinder, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer von euch nimmt ihn? Sagt bis Freitag Frau Sommer Bescheid.“ – Falscher Adressat: Ob Krümel kommen darf, entscheiden die Eltern. An sie muss die Nachricht gehen.
-  - ✓ „Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“ – Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden.
+  - ✓ „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“ – Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden.
   - ✗ „Liebe Eltern, unser Hamster Krümel schläft zwei Wochen lang jeden Tag und rennt nachts im Rad. Ist das nicht ein lustiger Kerl?“ – Das soll unterhalten. Dass die Klasse ein Zuhause für ihn sucht, erfahren die Eltern nicht.
-- Lösung: „Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“
+- Lösung: „Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“
 - Erklärung: Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du vorher weißt, wer liest und was danach passieren soll.
 - Link: [../?via=tutor#wer-liest-kruemel](../?via=tutor#wer-liest-kruemel)
 

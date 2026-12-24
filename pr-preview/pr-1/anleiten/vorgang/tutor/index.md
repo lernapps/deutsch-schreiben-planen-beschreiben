@@ -95,7 +95,7 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen. – Ohne Zutaten und alle Schritte muss das Kind raten.
   - ✗ Ein schöner Schlusssatz darüber, wie lecker der Salat am Ende wird. – Das hilft beim Nachmachen nicht.
-  - ✗ Eine lange Erklärung, warum Obstsalat für Kinder gesund ist. – Das gehört nicht zur Anleitung.
+  - ✗ Eine lange Erklärung, warum Obstsalat für Kinder und Erwachsene gesund ist. – Das gehört nicht zur Anleitung.
   - ✗ Ein Bild der Küche, in der Lea den Salat gemacht hat. – Das Bild zeigt nicht, was man tun muss.
 - Lösung: Zuerst die Zutaten und dann jeder Schritt, auch das Schneiden und Mischen.
 - Erklärung: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
