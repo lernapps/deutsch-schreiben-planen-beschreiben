@@ -1,7 +1,7 @@
 # Texte für das Schreibfeld. Für diese App geschrieben (CC BY 4.0). Gliedern: `grenze` sagt, ob vor dem Satz ein Absatz
 # stehen muss (ja), kann oder nicht darf (nein). Formatieren: `woerter` mit Start- und Zielstil.
 - id: ausflug
-  auftrag: "Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Wähle dann eine Überschrift."
+  auftrag: "Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift."
   saetze:
     - { text: "Am Dienstag besuchte unsere Klasse den Zoo.", grenze: nein }
     - { text: "Um acht Uhr trafen wir uns am Schultor.", grenze: ja }
@@ -14,9 +14,9 @@
     - { text: "Unser Besuch im Zoo", richtig: true }
     - { text: "Der Elefant", hinweis: "Die Überschrift nennt nur einen Teil des Textes." }
     - { text: "Ein Dienstag", hinweis: "Die Überschrift sagt nicht, worum es geht." }
-    - { text: "Wie man Straßenbahn fährt", hinweis: "Davon handelt der Text nicht." }
+    - { text: "Mit der Straßenbahn", hinweis: "Die Straßenbahn kommt nur auf dem Weg vor." }
 - id: fest
-  auftrag: "Gliedere die Einladung für die Eltern. Neuer Gedanke, neuer Absatz. Wähle dann eine Überschrift."
+  auftrag: "Gliedere die Einladung für die Eltern. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift."
   saetze:
     - { text: "Liebe Eltern, wir laden Sie herzlich zu unserem Klassenfest ein.", grenze: nein }
     - { text: "Es findet am Freitag um 15 Uhr in der Aula statt.", grenze: ja }
@@ -24,21 +24,21 @@
     - { text: "Wir haben Musik und ein Quiz vorbereitet.", grenze: ja }
     - { text: "Außerdem gibt es Kuchen und Apfelsaft.", grenze: nein }
     - { text: "Bitte geben Sie uns bis Mittwoch Bescheid, ob Sie kommen.", grenze: ja }
-    - { text: "Wir freuen uns auf Sie, Ihre Klasse.", grenze: kann }
+    - { text: "Wir freuen uns auf Sie. Ihre Klasse", grenze: kann }
   ueberschriften:
     - { text: "Einladung zum Klassenfest", richtig: true }
     - { text: "Kuchen und Apfelsaft", hinweis: "Die Überschrift nennt nur, was es zu essen gibt." }
     - { text: "Unsere Aula", hinweis: "Die Aula ist der Ort, nicht das Thema." }
     - { text: "Die Baustelle vor der Schule", hinweis: "Die Baustelle ist nur ein Hinweis für den Weg." }
 - id: hamster
-  auftrag: "Gliedere den Text über das Klassentier für neue Kinder. Neuer Gedanke, neuer Absatz. Wähle dann eine Überschrift."
+  auftrag: "Gliedere den Text über das Klassentier für neue Kinder. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift."
   saetze:
     - { text: "Unser Klassentier ist der Hamster Krümel.", grenze: nein }
     - { text: "Er hat braunes Fell und einen weißen Bauch.", grenze: ja }
     - { text: "Seine Backen sind oft ganz dick.", grenze: nein }
     - { text: "Er frisst Körner und Gurkenstücke.", grenze: ja }
     - { text: "Wasser bekommt er jeden Morgen frisch.", grenze: nein }
-    - { text: "Tagsüber schläft er, darum sind wir leise.", grenze: ja }
+    - { text: "Tagsüber schläft er, darum sind wir leise.", grenze: kann }
   ueberschriften:
     - { text: "Krümel, unser Klassenhamster", richtig: true }
     - { text: "Gurkenstücke", hinweis: "Die Überschrift nennt nur ein Futter." }
@@ -72,7 +72,7 @@
       }
     - { satz: 3, wort: sehr schön, start: fett, ziel: normal, hinweis: "Ist das eine Angabe, die man sucht?" }
 - id: stil-ausflug
-  auftrag: "Im Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Name des Museums. Alles andere normal."
+  auftrag: "Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Name des Museums. Alles andere normal."
   saetze:
     - { text: "Liebe Eltern, bald ist unser toller Ausflug." }
     - { text: "Wir fahren am 12. Mai ins Museum Schatzkiste." }

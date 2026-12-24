@@ -17,7 +17,7 @@ const props = defineProps<{
     plan?: string;
     fragen: string[];
     saetze: string[];
-    maengel: { frage: string; satz: number; text: string; auch?: number[] }[];
+    maengel: { frage: string; satz: number; text: string; neu?: boolean; offen?: string[] }[];
   }[];
   /** Die Liste gilt bis zu diesem Kapitel; die Fragen des Kapitels sind „neu“. */
   bisKapitel: number;

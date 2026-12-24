@@ -3,7 +3,7 @@
 - {
     leser: die Schulleiterin Frau Demir,
     ziel: um einen Raum bitten,
-    satz: "Ey, können wir den Musikraum kriegen?",
+    satz: "Ey, können wir am Freitag um 14 Uhr den Musikraum kriegen?",
     urteil: zu locker,
     w1: passt,
     m1: "„Ey“ und „kriegen“ sagt man unter Freunden, nicht zur Schulleiterin.",
@@ -75,7 +75,7 @@
 - {
     leser: deine Freundin Mia,
     ziel: verabreden,
-    satz: "Sehr geehrte Mia, ich ersuche Sie um Ihr Erscheinen.",
+    satz: "Die Terminierung unserer Zusammenkunft obliegt dir.",
     urteil: zu schwer zu verstehen,
     w1: passt,
     m1: "So spricht niemand mit einer Freundin.",

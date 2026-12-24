@@ -11,7 +11,7 @@ blocks:
     title: Spannend oder sachlich?
     blocks:
       - type: text
-        text: Zwei Kinder schreiben über den Kürbis. Nur ein Text gehört in die Schülerzeitung als Bericht.
+        text: Vier Texte erzählen vom Kürbis. Nur einer gehört als Bericht in die Schülerzeitung.
       - type: single-choice
         id: sach-einstieg
         text: Welcher Text ist ein Bericht?
@@ -35,15 +35,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Bericht ist **sachlich**: keine Ausrufe, keine Gefühle, keine Spannung. Er steht im **Präteritum**. Wer
-          etwas gesagt hat, schreibst du als Angabe: „Frau Sommer rief die Klasse.“
+          Ein Bericht ist **sachlich**: keine Ausrufe, keine Gefühle, keine Spannung. Er steht im **Präteritum**. Was
+          jemand gesagt hat, gibst du ohne wörtliche Rede wieder: „Frau Sommer rief die Klasse.“
       - type: table
         caption: Erzählend oder sachlich
         header: [Erzählend, Sachlich]
         rows:
           - ["„Oh nein, was für ein Schreck!“", "„Der Kürbis fiel hin.“"]
           - ["„Plötzlich krachte es wie verrückt!“", "„Um halb zehn fiel der Kürbis.“"]
-          - ["„‚Halt!‘, schrie Ben.“", "„Ben rief die Lehrerin.“"]
+          - ["„‚Halt!‘, schrie Ben.“", "„Ben rief, dass alle stehen bleiben sollten.“"]
       - type: note
         title: Merke
         blocks:
@@ -65,7 +65,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Passt jeder Satz in einen Bericht?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
         examples:
@@ -106,6 +106,7 @@ blocks:
           fragen: { data: checkfragen }
           vorlagen: { data: checktexte }
           texte: { data: meldungen }
+
         examples:
           accepted:
             - {
@@ -116,7 +117,6 @@ blocks:
                     "plan": { "urteil": "erfuellt" },
                     "absaetze": { "urteil": "erfuellt" },
                     "verstaendlich": { "urteil": "erfuellt" },
-                    "beschreiben": { "urteil": "erfuellt" },
                     "bericht": { "urteil": "nicht-erfuellt", "stelle": 3 },
                   },
               }
@@ -129,7 +129,6 @@ blocks:
                     "plan": { "urteil": "erfuellt" },
                     "absaetze": { "urteil": "erfuellt" },
                     "verstaendlich": { "urteil": "erfuellt" },
-                    "beschreiben": { "urteil": "erfuellt" },
                     "bericht": { "urteil": "erfuellt" },
                   },
               }

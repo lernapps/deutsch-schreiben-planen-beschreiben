@@ -60,7 +60,7 @@ blocks:
       - type: single-choice
         id: weg-drehung
         text: |
-          Du gehst auf dem Plan von oben nach unten. Dein Freund soll an der nächsten Kreuzung nach Osten, auf dem Plan
+          Dein Freund geht auf dem Plan von oben nach unten. Er soll an der nächsten Kreuzung nach Osten, auf dem Plan
           also nach rechts. Was sagst du?
         options:
           - text: "„Bieg dort links ab.“"
@@ -88,15 +88,16 @@ blocks:
             links: links
             rechts: rechts
             abbiegen: "Bieg dort {richtung} ab."
-            ziel: "Geh geradeaus. Am Ende steht {ort}."
+            ziel: "Geh geradeaus. Am Ende ist {ort}."
             meldung: "Satz {n} passt zum Weg. Geh den Weg mit dem Finger nach und denk dich in die Person hinein: Wohin schaust du?"
             unbeantwortet: Wähle den Satz, der nicht passt. Dann kannst du prüfen.
             karte: "Stadtplan mit Straßen: {orte}"
+
         examples:
           accepted:
-            - { seed: 1, answer: 1 }
-          rejected:
             - { seed: 1, answer: 2 }
+          rejected:
+            - { seed: 1, answer: 3 }
       - type: vue-component
         id: weg-ordnen
         component: Ordnen
@@ -109,6 +110,7 @@ blocks:
             runter: Nach unten
             falsch: "„{karte}“ steht zu früh. {hinweis}"
             unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
         examples:
           accepted:
             - { seed: 1, answer: ["wb1", "wb2", "wb3", "wb4", "wb5"] }

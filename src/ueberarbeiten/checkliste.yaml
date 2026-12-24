@@ -117,6 +117,7 @@ blocks:
           fragen: { data: checkfragen }
           vorlagen: { data: checktexte }
           texte: { data: meldungen }
+
         examples:
           accepted:
             - {
@@ -151,12 +152,12 @@ blocks:
             Bei welcher Frage fällt dieser Satz durch?
         answer:
           value: a.frage
-          compare: { choice: [Leser und Ziel, Plan, Verständlichkeit, Wiederholung] }
+          compare: { choice: ["1: Leser und Ziel", "2: Plan", "3: Überschrift", "4: verständlich, ohne Wiederholung"] }
         mistakes:
           - { value: a.w1, message: "{{a.m1}}" }
           - { value: a.w2, message: "{{a.m2}}" }
           - { value: a.w3, message: "{{a.m3}}" }
-        hint: "Frag: Passt der Satz zum Leser? Steht er an der richtigen Stelle? Verstehe ich ihn? Wiederholt er sich?"
+        hint: "Frag: Passt er zum Leser? Steht er an der richtigen Stelle? Ist es eine Überschrift? Verstehe ich ihn, und klingt nichts doppelt?"
   - type: section
     id: schreiben
     title: Du prüfst

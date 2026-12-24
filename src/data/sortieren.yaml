@@ -211,7 +211,7 @@
     - {
         id: pt7,
         fach: schluss,
-        text: "Fazit: Notrufnummer 112 kann jetzt jeder",
+        text: "Fazit: Notrufnummer 112 kennt jetzt jeder",
         hinweis: "Fasst das Stichwort zusammen, was bleibt?",
       }
     - id: pt8

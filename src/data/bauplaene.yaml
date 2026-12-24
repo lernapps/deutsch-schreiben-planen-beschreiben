@@ -385,6 +385,7 @@
 # sind (praet, partizip2, Hilfsverb haben oder sein; nie liegen, sitzen, stehen).
 # Ein Satz mit Akkusativobjekt (Perfekt mit „haben“)
 - id: zeit-akk
+  absurd: 0.03 # in dieser App seltener als sonst (Wiederholung)
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
@@ -440,6 +441,7 @@
       }
 # Ein Satz ohne Objekt (Perfekt mit „haben“)
 - id: zeit-ohne
+  absurd: 0.03 # in dieser App seltener als sonst (Wiederholung)
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens

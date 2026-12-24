@@ -130,7 +130,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Wähle zu jedem Satz das Ziel.
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Wähle zu jedem Satz ein Ziel. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
         examples:
@@ -194,7 +194,7 @@ blocks:
           - text: "„Liebe Nachbarklasse, am Mittwochnachmittag proben wir ein Stück über einen Drachen, der Angst vor Mäusen hat.“"
             correct: false
             info: "Das informiert über das Stück. Die Bitte fehlt."
-          - text: "„Liebe Alle, wir brauchen bald unbedingt Ruhe, weil wir viel proben müssen. Bitte denkt daran. Die Theatergruppe.“"
+          - text: "„Liebe alle, wir brauchen bald unbedingt Ruhe, weil wir viel proben müssen. Bitte denkt daran. Die Theatergruppe.“"
             correct: false
             info: "Wer soll ruhig sein, wann und wo? Die Leser wissen nicht, was sie tun sollen."
         explanation: Erst Leser und Ziel klären, dann den Text wählen, der beides trifft.

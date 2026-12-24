@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 7 }
 ---
 
 # Plan: deutsch-schreiben-planen-beschreiben, first version

@@ -21,6 +21,7 @@ test("viele Startwerte: Lösung richtig, übersehener Mangel falsch mit Meldung,
       expect(check(task, wrong(task))).toBe(false);
       expect(reason(task, wrong(task), props)).toContain("Frage");
       expect(describe(task, props).solution).toContain("erfüllt");
+      for (const m of task.maengel) expect(task.saetze[m.satz - 1]).toBeTruthy();
     }
   }
 });
@@ -30,7 +31,7 @@ test("Daten: jeder Mangel liegt in einem Satz und gehört zu einer Frage des Tex
     for (const m of v.maengel) {
       expect(v.fragen).toContain(m.frage);
       expect(m.satz).toBeGreaterThanOrEqual(1);
-      expect(m.satz).toBeLessThanOrEqual(v.saetze.length);
+      expect(m.satz).toBeLessThanOrEqual(v.saetze.length + (m.neu ? 1 : 0));
     }
     for (const f of v.fragen) expect(v.maengel.some((m) => m.frage === f)).toBe(true);
   }

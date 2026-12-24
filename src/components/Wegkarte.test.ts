@@ -41,6 +41,7 @@ test("viele Startwerte: Weg im Plan, genau ein falscher Satz, Richtungen stimmen
       orte.find((o) => o.id === task.orte.find((q) => q.x === p.x && q.y === p.y)!.id)!;
     expect(task.saetze[0]!.includes(ortAm(task.weg[1]!).bis)).toBe(task.falsch !== 1);
     expect(task.saetze[2]!.includes(ortAm(task.weg[2]!).bis)).toBe(task.falsch !== 3);
+    expect(task.saetze[4]!.includes(ortAm(task.weg[3]!).der)).toBe(task.falsch !== 5);
     expect(check(task, solution(task))).toBe(true);
     expect(check(task, wrong(task))).toBe(false);
     expect(reason(task, wrong(task), props)).toContain("passt");

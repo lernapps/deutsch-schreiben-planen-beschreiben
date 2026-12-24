@@ -5,47 +5,37 @@
 - id: plan-wald
   auftrag: "Das ist der Schreibplan für den Bericht über den Waldausflug. Die Punkte sind durcheinander."
   saetze:
-    - {
-        id: w1,
-        platz: 1,
-        text: "Anfang: Wann und wohin die Klasse ging.",
-        hinweis: "Was muss der Leser zuerst wissen?",
-      }
-    - { id: w2, platz: 2, text: "Mitte: Der Weg mit dem Bus zum Wald.", hinweis: "Was war davor?" }
-    - { id: w3, platz: 3, text: "Mitte: Die Suche nach Tierspuren.", hinweis: "Wann konnte die Klasse im Wald suchen?" }
-    - { id: w4, platz: 4, text: "Mitte: Das Picknick nach der Suche.", hinweis: "Lies, wann das Picknick war." }
-    - {
-        id: w5,
-        platz: 5,
-        text: "Schluss: Wie die Klasse heimkam und was sie mitnahm.",
-        hinweis: "Womit endet ein Text?",
-      }
+    - { id: w1, platz: 1, text: "Wann und wohin die Klasse ging.", hinweis: "Was muss der Leser zuerst wissen?" }
+    - { id: w2, platz: 2, text: "Der Weg mit dem Bus zum Wald.", hinweis: "Was war davor?" }
+    - { id: w3, platz: 3, text: "Die Suche nach Tierspuren.", hinweis: "Wann konnte die Klasse im Wald suchen?" }
+    - { id: w4, platz: 4, text: "Das Picknick nach der Suche.", hinweis: "Lies, wann das Picknick war." }
+    - { id: w5, platz: 5, text: "Wie die Klasse heimkam und was sie mitnahm.", hinweis: "Womit endet ein Text?" }
 - id: plan-fest
   auftrag: "Das ist der Schreibplan für die Einladung zum Klassenfest. Die Punkte sind durcheinander."
   saetze:
-    - { id: f1, platz: 1, text: "Anfang: Anrede und wer einlädt.", hinweis: "Womit beginnt eine Einladung?" }
-    - { id: f2, platz: 2, text: "Mitte: Datum, Uhrzeit und Ort.", hinweis: "Wer spricht den Leser zuerst an?" }
-    - { id: f3, platz: 2, text: "Mitte: Was es beim Fest gibt.", hinweis: "Wer spricht den Leser zuerst an?" }
+    - { id: f1, platz: 1, text: "Anrede und wer einlädt.", hinweis: "Womit beginnt eine Einladung?" }
+    - { id: f2, platz: 2, text: "Datum, Uhrzeit und Ort.", hinweis: "Was muss davor schon stehen?" }
+    - { id: f3, platz: 2, text: "Was es beim Fest gibt.", hinweis: "Was muss davor schon stehen?" }
     - {
         id: f4,
         platz: 3,
-        text: "Schluss: Bitte um Antwort bis Freitag.",
+        text: "Bitte um Antwort bis Freitag.",
         hinweis: "Antworten kann man erst, wenn man alles weiß.",
       }
-    - { id: f5, platz: 4, text: "Schluss: Grüße und Namen.", hinweis: "Was steht ganz am Ende?" }
+    - { id: f5, platz: 4, text: "Grüße und Namen.", hinweis: "Was steht ganz am Ende?" }
 - id: plan-tier
   auftrag: "Das ist der Schreibplan für einen Text über das Klassentier für die Schülerzeitung. Die Punkte sind durcheinander."
   saetze:
     - {
         id: t1,
         platz: 1,
-        text: "Anfang: Unser Klassentier ist ein Hamster namens Krümel.",
+        text: "Unser Klassentier ist ein Hamster namens Krümel.",
         hinweis: "Was muss der Leser zuerst wissen, um den Rest zu verstehen?",
       }
-    - { id: t2, platz: 2, text: "Mitte: Wie Krümel aussieht.", hinweis: "Von wem ist hier die Rede?" }
-    - { id: t3, platz: 2, text: "Mitte: Was Krümel frisst und wann er schläft.", hinweis: "Von wem ist hier die Rede?" }
-    - { id: t4, platz: 2, text: "Mitte: Wer ihn in den Ferien füttert.", hinweis: "Von wem ist hier die Rede?" }
-    - { id: t5, platz: 3, text: "Schluss: Warum die Klasse ihn gern hat.", hinweis: "Womit rundet man einen Text ab?" }
+    - { id: t2, platz: 2, text: "Wie Krümel aussieht.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t3, platz: 2, text: "Was Krümel frisst und wann er schläft.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t4, platz: 2, text: "Wer ihn in den Ferien füttert.", hinweis: "Von wem ist hier die Rede?" }
+    - { id: t5, platz: 3, text: "Warum die Klasse ihn gern hat.", hinweis: "Womit rundet man einen Text ab?" }
 # ---------- plan/sammeln: der Weg vom Thema zum Plan
 - id: weg-zum-plan
   auftrag: "Du willst über den Zoobesuch schreiben. In welcher Reihenfolge gehst du vor?"
@@ -60,7 +50,7 @@
         id: z2,
         platz: 2,
         text: "Ich sammle in der Mindmap alle Ideen zum Zoo.",
-        hinweis: "Wen interessieren die Ideen?",
+        hinweis: "Was musst du wissen, bevor du Ideen sammelst?",
       }
     - {
         id: z3,
@@ -104,9 +94,13 @@
         text: "Es hat zwei Räder mit schwarzen Reifen.",
         hinweis: "Was gehört zum Rahmen und den Rädern?",
       }
-    - { id: d3, platz: 3, text: "Am Lenker ist eine silberne Klingel befestigt.", hinweis: "Welches Teil ist kleiner?" }
+    - {
+        id: d3,
+        platz: 3,
+        text: "Am Lenker ist eine silberne Klingel mit einem Kratzer befestigt.",
+        hinweis: "Welches Teil ist kleiner?",
+      }
     - { id: d4, platz: 3, text: "Am Gepäckträger klemmt ein gelbes Band.", hinweis: "Welches Teil ist kleiner?" }
-    - { id: d5, platz: 4, text: "Auf der Klingel ist ein Kratzer.", hinweis: "Von welchem Teil ist der Kratzer?" }
 - id: besch-lampe
   auftrag: "Du beschreibst deine Schreibtischlampe."
   saetze:
@@ -136,7 +130,7 @@
         text: "Auf der Nase sitzt eine runde Brille.",
         hinweis: "Was beschreibt man zuerst von oben?",
       }
-    - { id: p4, platz: 3, text: "Unter der Jacke trägt es eine schwarze Hose.", hinweis: "Kopf oder Kleidung zuerst?" }
+    - { id: p4, platz: 3, text: "Dazu trägt es eine schwarze Hose.", hinweis: "Kopf oder Kleidung zuerst?" }
     - { id: p5, platz: 4, text: "In der Hand hält es ein rotes Heft.", hinweis: "Wann kommen die Gegenstände?" }
 - id: person-hof
   auftrag: "Du beschreibst eine Person vom Pausenhof."
@@ -173,7 +167,7 @@
   auftrag: "Du erklärst, wie man von der Schule zum Schwimmbad kommt."
   saetze:
     - { id: wb1, platz: 1, text: "Geh vom Schultor zur Haltestelle Lindenplatz.", hinweis: "Wo beginnt der Weg?" }
-    - { id: wb2, platz: 2, text: "Steig dort in den Bus Linie 5.", hinweis: "Wo ist „dort“?" }
+    - { id: wb2, platz: 2, text: "Steig dort in den Bus der Linie 5.", hinweis: "Wo ist „dort“?" }
     - { id: wb3, platz: 3, text: "Fahr vier Haltestellen bis zum Stadtpark.", hinweis: "Womit fährt man?" }
     - { id: wb4, platz: 4, text: "Steig aus und geh durch das Parktor.", hinweis: "Wann steigt man aus?" }
     - { id: wb5, platz: 5, text: "Hinter dem Tor siehst du das Schwimmbad.", hinweis: "Hinter welchem Tor?" }
@@ -199,6 +193,6 @@
     - {
         id: hu5,
         platz: 4,
-        text: "Zum Schluss ziehst du den Hut auf.",
+        text: "Zum Schluss setzt du den Hut auf.",
         hinweis: "Was geht erst, wenn alles gefaltet ist?",
       }

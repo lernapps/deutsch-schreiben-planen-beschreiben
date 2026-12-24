@@ -48,6 +48,7 @@ export interface Texte {
   keinAbsatz: string;
   fett: string;
   kursiv: string;
+  normal: string;
   werkzeug: string;
   rueckgaengig: string;
   /** Mit {satz}. */

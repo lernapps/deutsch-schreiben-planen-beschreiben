@@ -99,6 +99,7 @@ blocks:
             runter: Nach unten
             falsch: "„{karte}“ steht zu früh. {hinweis}"
             unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
         examples:
           accepted:
             - { seed: 1, answer: ["h1", "h2", "h3", "h4"] }

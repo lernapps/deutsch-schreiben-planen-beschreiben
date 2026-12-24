@@ -69,7 +69,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Gehört der Eintrag zum Material oder zu den Schritten?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jeden Eintrag zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Einträge
         examples:
@@ -111,6 +111,7 @@ blocks:
             runter: Nach unten
             falsch: "„{karte}“ steht zu früh. {hinweis}"
             unbeantwortet: Verschieb die Schritte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
         examples:
           accepted:
             - { seed: 1, answer: ["hu1", "hu2", "hu4", "hu3", "hu5"] }
@@ -136,7 +137,7 @@ blocks:
       - type: single-choice
         id: vorgang-luecke
         text: |
-          „Falte das Blatt in der Mitte. Zieh die untere Ecke nach oben. Jetzt hast du einen Hut.“ Welcher Schritt fehlt
+          „Falte das Blatt in der Mitte. Zieh den unteren Rand nach oben. Jetzt hast du einen Hut.“ Welcher Schritt fehlt
           wahrscheinlich?
         options:
           - text: Die oberen Ecken zur Mitte falten.
@@ -145,12 +146,12 @@ blocks:
           - text: Ein Foto vom fertigen Hut machen.
             correct: false
             info: "Das ist kein Schritt zum Hut."
-          - text: Den Hut auf den Kopf setzen und lachen.
+          - text: Den fertigen Hut mit Stiften anmalen.
             correct: false
-            info: "Erst muss der Hut entstehen."
-          - text: Das Papier in eine Schublade legen.
+            info: "Das macht den Hut bunt, ist aber kein Faltschritt."
+          - text: Das Blatt vorher in vier Teile schneiden.
             correct: false
-            info: "Damit entsteht nichts."
+            info: "Ein zerschnittenes Blatt ergibt keinen Hut."
         explanation: Zwischen zwei Sätzen darf kein Schritt fehlen.
   - type: section
     id: schreiben

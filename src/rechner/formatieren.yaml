@@ -26,7 +26,7 @@ blocks:
           - text: Weil auf dem Aushang noch ein Bild von der Aula fehlt.
             correct: false
             info: "Ein Bild ändert nichts am überladenen Text."
-          - text: Weil der Satz mit einem Ausrufezeichen endet statt mit Punkt.
+          - text: Weil der Satz mit einem Ausrufezeichen endet statt mit einem Punkt.
             correct: false
             info: "Das Zeichen stört nicht. Sieh dir die Hervorhebungen an."
         explanation: Was überall fett ist, fällt nirgends auf.
@@ -37,7 +37,7 @@ blocks:
       - type: text
         text: |
           **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
-          für Titel und Namen von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
+          für Titel von Büchern, Filmen oder Theaterstücken und für Namen wie den eines Museums. Alles andere bleibt normal. Eine Schrift reicht.
       - type: example
         title: Vorher und nachher
         blocks:
@@ -64,7 +64,7 @@ blocks:
           a: { pick: 1, from: { data: hervorheben } }
         task:
           text: |
-            In einem Zettel an die Eltern steht: „{{a.satz}}“
+            Auf einem Zettel an die Eltern steht: „{{a.satz}}“
 
             Wie schreibst du **{{a.wort}}**?
         answer:
@@ -86,7 +86,8 @@ blocks:
             keinAbsatz: Absatz vor diesem Satz entfernen
             fett: fett
             kursiv: kursiv
-            werkzeug: Werkzeug wählen, dann ein umrandetes Wort antippen
+            normal: normal
+            werkzeug: Stil wählen, dann ein umrandetes Wort antippen
             rueckgaengig: Rückgängig
             zuViel: "{satz}"
             zuWenig: ""
@@ -135,7 +136,7 @@ blocks:
           Stell dir vor, du hast dir für eine Einladung an die Nachbarn diese Notizen gemacht: *Sommerfest ·
           Samstag, 6. Juni · ab 14 Uhr · Schulhof · Kuchen mitbringen · Theaterstück „Der Fuchs und die Trauben“*.
           Schreib die Einladung in einem Textprogramm (oder auf Papier). Gib ihr eine Überschrift, gliedere sie in
-          Absätze und hebe sparsam hervor. Schiebe dabei einen Satz mit Ausschneiden und Einfügen um.
+          Absätze und hebe sparsam hervor. Verschiebe dabei einen Satz mit Ausschneiden und Einfügen.
         answer: [text, photo]
         points:
           - { text: "Überschrift und Absätze zeigen, was zusammengehört.", source: /rechner/gliedern/#regel }

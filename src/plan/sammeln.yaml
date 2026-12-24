@@ -110,7 +110,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Welche Idee hängt an welchem Ast? Was gehört nicht in den Text?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Gib jeder Idee ein Fach. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Ideen
         examples:
@@ -138,6 +138,7 @@ blocks:
             runter: Nach unten
             falsch: "„{karte}“ steht zu früh. {hinweis}"
             unbeantwortet: Verschieb die Schritte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
         examples:
           accepted:
             - { seed: 1, answer: ["z1", "z2", "z3", "z4", "z5"] }

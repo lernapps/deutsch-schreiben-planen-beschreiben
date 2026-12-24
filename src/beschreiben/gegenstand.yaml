@@ -70,10 +70,10 @@ blocks:
           text: |
             „{{a.satz}}“
 
-            Welches Wort ersetzt **{{a.schwach}}** so, dass man den Gegenstand erkennt?
+            Welches Wort für die Form passt statt **{{a.schwach}}**?
         answer:
           value: a.richtig
-          compare: { choice: [eckig, gestreift, aus Metall, schwarz] }
+          compare: { choice: [rund, oval, eckig, spitz] }
         mistakes:
           - { value: a.w1, message: "{{a.m1}}" }
           - { value: a.w2, message: "{{a.m2}}" }
@@ -115,11 +115,12 @@ blocks:
             runter: Nach unten
             falsch: "„{karte}“ steht zu früh. {hinweis}"
             unbeantwortet: Verschieb die Sätze, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
         examples:
           accepted:
-            - { seed: 1, answer: ["d1", "d2", "d4", "d3", "d5"] }
+            - { seed: 1, answer: ["d1", "d2", "d4", "d3"] }
           rejected:
-            - { seed: 1, answer: ["d5", "d2", "d4", "d3", "d1"] }
+            - { seed: 1, answer: ["d4", "d3", "d2", "d1"] }
       - type: single-choice
         id: gegenstand-praesens
         text: Welcher Satz passt in eine Beschreibung?
@@ -149,7 +150,7 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die fünfte Frage: Beschreibe ich sachlich und genau, vom Ganzen zu den Einzelheiten, im Präsens?
+          Die fünfte Frage: Beim Beschreiben: Bin ich sachlich und genau, vom Ganzen zu den Einzelheiten, im Präsens?
       - type: vue-component
         id: gegenstand-zeichnung
         component: Zeichnung

@@ -38,7 +38,7 @@
     wert: eins,
     genau: "Vorn sitzt eine Außentasche.",
     vage: "Vorn ist irgendetwas aufgenäht.",
-    wertet: "Vorn sind richtig praktische Fächer.",
+    wertet: "Vorn ist es richtig praktisch.",
   }
 - {
     art: tasche,
@@ -46,7 +46,7 @@
     wert: zwei,
     genau: "Vorn sitzen zwei Außentaschen.",
     vage: "Vorn ist irgendetwas aufgenäht.",
-    wertet: "Vorn sind richtig praktische Fächer.",
+    wertet: "Vorn ist es richtig praktisch.",
   }
 - {
     art: tasche,
@@ -54,7 +54,7 @@
     wert: drei,
     genau: "Vorn sitzen drei Außentaschen.",
     vage: "Vorn ist irgendetwas aufgenäht.",
-    wertet: "Vorn sind richtig praktische Fächer.",
+    wertet: "Vorn ist es richtig praktisch.",
   }
 - {
     art: tasche,

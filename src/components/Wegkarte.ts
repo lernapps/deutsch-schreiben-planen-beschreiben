@@ -111,7 +111,7 @@ export function generate(seed: number, props: Props): Task {
   for (let x = 0; x < GROESSE; x++) for (let y = 0; y < GROESSE; y++) if (!belegt({ x, y })) frei.push({ x, y });
   const [f1, f2] = mischen(frei, next) as [Punkt, Punkt];
   const t = props.texte;
-  const falsch = 1 + ganz(4);
+  const falsch = 1 + ganz(5);
   const andere = (r: Richtung) => (r === "links" ? "rechts" : "links");
   const dir = (i: number, satz: number) => t[falsch === satz ? andere(abbiegen[i]!) : abbiegen[i]!];
   const saetze = [
@@ -119,7 +119,7 @@ export function generate(seed: number, props: Props): Task {
     fuellen(t.abbiegen, { richtung: dir(0, 2) }),
     `${t.geh} ${falsch === 3 ? e.bis : b.bis}.`,
     fuellen(t.abbiegen, { richtung: dir(1, 4) }),
-    fuellen(t.ziel, { ort: c.der }),
+    fuellen(t.ziel, { ort: falsch === 5 ? e.der : c.der }),
   ];
   return {
     weg,

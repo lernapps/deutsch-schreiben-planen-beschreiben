@@ -70,7 +70,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Welche W-Frage beantwortet die Angabe?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jede Angabe zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Angaben
         examples:
@@ -110,7 +110,7 @@ blocks:
       - type: single-choice
         id: w-fehlt
         text: |
-          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Er rollte hinunter.“ Welche W-Frage bleibt offen?
+          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
         options:
           - text: Wann ist das passiert?
             correct: true
@@ -129,12 +129,12 @@ blocks:
         id: w-notizen
         task: |
           Stell dir vor, du hast dir diese Notizen gemacht: *Mittwoch · große Pause · Schulhof · Fußball in die
-          Regenrinne · Herr Yilmaz · Leiter · Ball wieder da*. Schreib in Stichworten die Antworten auf die W-Fragen und
+          Regenrinne · Herr Yilmaz · Leiter · Ball wieder da*. Schreib zu jeder W-Frage eine kurze Antwort und
           ordne die Geschehnisse nach der Zeit.
         answer: [text, photo]
         points:
           - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
           - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
         solution: |
-          **Wer:** Herr Yilmaz und die Kinder · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
+          **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
           Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da.

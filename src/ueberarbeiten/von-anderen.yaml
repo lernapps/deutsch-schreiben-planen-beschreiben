@@ -77,7 +77,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Hilft jede Rückmeldung dem Schreibenden?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jeder Rückmeldung. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Rückmeldungen
         examples:

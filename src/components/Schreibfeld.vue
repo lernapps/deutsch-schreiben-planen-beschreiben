@@ -21,6 +21,7 @@ const props = defineProps<{
     keinAbsatz: string;
     fett: string;
     kursiv: string;
+    normal: string;
     werkzeug: string;
     rueckgaengig: string;
     zuViel: string;
@@ -39,7 +40,7 @@ const blatt = computed(() => blattVon(props, task.value.blatt));
 const gliedern = computed(() => (blatt.value?.ueberschriften?.length ?? 0) > 0);
 const stand = ref<Answer>(anfang(task.value));
 const verlauf = ref<Answer[]>([]);
-const werkzeug = ref<"fett" | "kursiv">("fett");
+const werkzeug = ref<"fett" | "kursiv" | "normal">("fett");
 
 watch(
   () => props.seed,
@@ -78,6 +79,7 @@ function absatz(i: number): void {
 function stil(i: number): void {
   const k = String(i);
   const neu = stand.value.stile[k] === werkzeug.value ? "normal" : werkzeug.value;
+  if (neu === stand.value.stile[k]) return;
   setze({ ...stand.value, stile: { ...stand.value.stile, [k]: neu } });
 }
 
@@ -131,6 +133,7 @@ const absaetze = computed(() => {
       <label
         ><input v-model="werkzeug" type="radio" value="kursiv" :name="name" /> <em>{{ texte.kursiv }}</em></label
       >
+      <label><input v-model="werkzeug" type="radio" value="normal" :name="name" /> {{ texte.normal }}</label>
     </fieldset>
     <button type="button" class="sf-knopf" :disabled="verlauf.length === 0" @click="zurueck">
       ↶ {{ texte.rueckgaengig }}

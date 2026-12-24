@@ -10,6 +10,7 @@ const texte: Props["texte"] = {
   keinAbsatz: "Kein Absatz",
   fett: "fett",
   kursiv: "kursiv",
+  normal: "normal",
   werkzeug: "Werkzeug",
   rueckgaengig: "Zurück",
   zuViel: "Vor „{satz}“ kein Absatz.",

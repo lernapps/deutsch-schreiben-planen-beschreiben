@@ -83,9 +83,10 @@ blocks:
             keinAbsatz: Absatz vor diesem Satz entfernen
             fett: fett
             kursiv: kursiv
+            normal: normal
             werkzeug: Werkzeug
             rueckgaengig: Rückgängig
-            zuViel: "Vor „{satz}“ braucht es keinen Absatz: Der Satz gehört noch zum Gedanken davor."
+            zuViel: "Vor diesem Satz braucht es keinen Absatz, er gehört noch zum Gedanken davor: {satz}"
             zuWenig: "Es fehlt noch ein Absatz. Lies Satz für Satz: Wo beginnt etwas Neues?"
             stil: "„{wort}“: {hinweis}"
             unbeantwortet: Setz die Absätze und wähle eine Überschrift. Dann kannst du prüfen.
@@ -108,7 +109,7 @@ blocks:
           - text: Die Schule
             correct: false
             info: "Zu weit: Der Text handelt nicht von der Schule insgesamt."
-          - text: Meine Schuhe
+          - text: Die Siegerehrung
             correct: false
-            info: "Davon handelt der Text nicht."
+            info: "Das ist nur der letzte Teil."
         explanation: Die Überschrift passt zum ganzen Text, nicht zu einem Absatz.

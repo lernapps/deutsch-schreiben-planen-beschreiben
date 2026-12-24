@@ -99,7 +99,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Bleibt jeder Satz im Brief, oder streichst du ihn?
-            falsch: "Falsche Sätze: {n}. Der erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Sätze: {n}. Der erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Entscheide bei jedem Satz. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
         examples:
@@ -162,9 +162,9 @@ blocks:
           - text: "„Können Sie uns am Freitag dreißig Brötchen liefern?“"
             correct: true
             info: "„Sie“ groß, höflich, und sie weiß, was, wann und wie viel."
-          - text: "„Liefern Sie uns am Freitag dreißig Brötchen, los.“"
+          - text: "„Ich möchte, dass Sie uns am Freitag dreißig Brötchen liefern.“"
             correct: false
-            info: "Ein Befehl ist unhöflich. Du bittest um etwas."
+            info: "Das klingt fordernd. Eine Bitte als Frage ist höflicher."
         explanation: An eine erwachsene Person, die du nicht gut kennst, schreibst du „Sie“, großgeschrieben, und du bittest höflich.
   - type: section
     id: schreiben

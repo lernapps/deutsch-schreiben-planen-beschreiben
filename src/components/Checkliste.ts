@@ -18,8 +18,10 @@ export interface Mangelstelle {
   /** Der Satz (ab 1), den der Mangel ersetzt. */
   satz: number;
   text: string;
-  /** Weitere Sätze, die als Stelle gelten (z. B. bei Wiederholungen). */
-  auch?: number[] | undefined;
+  /** Der Text wird vor dem Satz eingefügt, statt ihn zu ersetzen. */
+  neu?: boolean | undefined;
+  /** Fragen, bei denen jedes Urteil über diesen Satz gilt. */
+  offen?: string[] | undefined;
 }
 export interface Vorlage {
   /** @verbatim */
@@ -50,6 +52,8 @@ export interface Aufgabe {
   saetze: string[];
   fragen: Frage[];
   maengel: Mangel[];
+  /** Fragen mit Sätzen, bei denen jedes Urteil gilt. */
+  offen: Mangel[];
 }
 export type Urteil = { urteil: "erfuellt" | "nicht-erfuellt"; stelle?: number | undefined };
 export type Antwort = Record<string, Urteil>;
@@ -76,20 +80,32 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
     gewaehlt.push(m);
     frei = frei.filter((x) => x.frage !== m.frage && x.satz !== m.satz);
   }
-  const saetze = [...vorlage.saetze];
-  for (const m of gewaehlt) saetze[m.satz - 1] = m.text;
+  // Ersetzen und Einfügen nach der Stelle im guten Text; die Nummern folgen dem fertigen Text.
+  const teile = vorlage.saetze.flatMap((satz, i) => {
+    const hier = gewaehlt.filter((m) => m.satz === i + 1);
+    const ersatz = hier.find((m) => !m.neu);
+    return [
+      ...hier.filter((m) => m.neu).map((m) => ({ text: m.text, mangel: m })),
+      { text: ersatz?.text ?? satz, mangel: ersatz },
+    ];
+  });
+  for (const m of gewaehlt) if (m.satz > vorlage.saetze.length) teile.push({ text: m.text, mangel: m });
+  const stelle = (m: Mangelstelle) => teile.findIndex((x) => x.mangel === m) + 1;
   return {
     modus: "pruefen",
     auftrag: vorlage.auftrag,
     plan: vorlage.plan,
-    saetze,
+    saetze: teile.map((x) => x.text),
     fragen,
-    maengel: gewaehlt
-      .flatMap((m) => [m.satz, ...(m.auch ?? [])].map((satz) => ({ frage: m.frage, satz })))
-      .sort((a, b) => a.satz - b.satz),
+    maengel: gewaehlt.map((m) => ({ frage: m.frage, satz: stelle(m) })).sort((a, b) => a.satz - b.satz),
+    offen: gewaehlt.flatMap((m) =>
+      (m.offen ?? []).filter((f) => fragen.some((x) => x.id === f)).map((frage) => ({ frage, satz: stelle(m) })),
+    ),
   };
 }
 
+const strittig = (task: Aufgabe, frage: string, u: Urteil) =>
+  u.urteil === "nicht-erfuellt" && task.offen.some((m) => m.frage === frage && m.satz === u.stelle);
 const stellenVon = (task: Aufgabe, frage: string) => task.maengel.filter((m) => m.frage === frage).map((m) => m.satz);
 
 const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
@@ -105,6 +121,7 @@ export function check(task: Aufgabe, answer: Antwort | undefined): boolean {
   return task.fragen.every((f) => {
     const stellen = stellenVon(task, f.id);
     const u = answer[f.id] as Urteil;
+    if (strittig(task, f.id, u)) return true;
     if (stellen.length === 0) return u.urteil === "erfuellt";
     return u.urteil === "nicht-erfuellt" && stellen.includes(u.stelle ?? -1);
   });
@@ -135,6 +152,7 @@ export function reason(task: Aufgabe, answer: Antwort | undefined, d: PropsCheck
     const stellen = stellenVon(task, f.id);
     const u = answer[f.id] as Urteil;
     const werte = { nr: String(f.nr), hinweis: f.hinweis, satz: String(u.stelle ?? "") };
+    if (strittig(task, f.id, u)) continue;
     if (stellen.length === 0 && u.urteil === "nicht-erfuellt") return text(d, "chk.zuviel", werte);
     if (stellen.length > 0 && u.urteil === "erfuellt") return text(d, "chk.uebersehen", werte);
     if (stellen.length > 0 && !stellen.includes(u.stelle ?? -1)) return text(d, "chk.stelle", werte);

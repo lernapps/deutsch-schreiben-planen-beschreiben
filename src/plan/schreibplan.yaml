@@ -55,7 +55,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ordne nach der Zeit oder nach Gruppen. Schreib dann Punkt für Punkt deinen Plan ab.
+              Ordne nach der Zeit oder nach Gruppen. Schreib dann deinen Text Punkt für Punkt nach dem Plan.
 
               Typischer Fehler: Du schreibst ganze Sätze in den Plan und hast damit schon den Text geschrieben.
   - type: section
@@ -91,6 +91,7 @@ blocks:
             runter: Nach unten
             falsch: "„{karte}“ steht zu früh. {hinweis}"
             unbeantwortet: Verschieb die Punkte, bis die Reihenfolge stimmt. Dann kannst du prüfen.
+
         examples:
           accepted:
             - { seed: 1, answer: ["f1", "f2", "f3", "f4", "f5"] }
@@ -105,7 +106,7 @@ blocks:
           anzahl: 6
           texte:
             karte: In welchen Teil des Plans gehört das Stichwort?
-            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ Die Wahl „{gewaehlt}“ stimmt nicht. {hinweis}"
             unbeantwortet: Ordne jedes Stichwort einem Teil zu. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Stichworte
         examples:
@@ -142,7 +143,7 @@ blocks:
           schreibformen: { data: schreibformen }
           anzahl: 5
           texte:
-            aufgabe: An welche Station gehört jeder Schritt?
+            aufgabe: An welche Station gehört jeder Schritt? Tippe zuerst eine Karte an, dann eine Station.
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
@@ -152,11 +153,11 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
             vorrat: Schritte
-            station: "Station {nr}, {name}, {n} Karten"
+            station: "Station {nr}, {name}, Karten: {n}"
             leer: hier ablegen
-            gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
-            zurueck: "„{karte}“ liegt wieder bei den Schritten"
-            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du diesen Schritt machst: bevor du planst, beim Planen, beim Schreiben oder beim Prüfen danach?"
+            gelegt: "An Station {ziel} liegt jetzt: {karte}"
+            zurueck: "Wieder bei den Schritten: {karte}"
+            falsch: "Frag dich, wann du diesen Schritt machst: vor dem Planen, beim Planen, beim Schreiben oder beim Prüfen? Er passt nicht zu Station {gewaehltNr}, {gewaehltName}: {karte}"
             unbeantwortet: Leg jeden Schritt an eine Station. Dann kannst du prüfen.
         examples:
           accepted:

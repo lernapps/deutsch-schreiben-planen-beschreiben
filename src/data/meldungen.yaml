@@ -4,7 +4,7 @@
 - { id: chk.hinweis, text: Woran erkenne ich das? }
 - {
     id: chk.auftrag,
-    text: "Prüfe den Text mit der Checkliste. Urteile bei jeder Frage und zeige bei „nicht erfüllt“ den Satz.",
+    text: "Prüfe den Text mit der Checkliste. Urteile bei jeder Frage und zeige bei „nicht erfüllt“ den Satz. Der Text hat keine Absätze: Bei Frage 3 zählt nur die Überschrift.",
   }
 - { id: chk.plan, text: "Der Plan dazu:" }
 - { id: chk.erfuellt, text: erfüllt }
