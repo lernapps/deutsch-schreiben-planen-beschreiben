@@ -282,12 +282,12 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe vorgang-eigener
 
-- Aufgabe: Beschreibe einem Kind, wie man Kresse sät. Stell dir vor, du hast diese Notizen gemacht: *ans Fenster stellen · Watte · Samen streuen · flache Schale · Watte nass machen · Kressesamen · jeden Tag gießen · Wasser*.
+- Aufgabe: Beschreibe einem Kind, wie man eine Blumenzwiebel einpflanzt. Stell dir vor, du hast diese Notizen gemacht: *Zwiebel mit der Spitze nach oben · Topf · gießen · Gießkanne · Erde auffüllen · Zwiebel · etwas Erde in den Topf · Lieblingsfarbe Gelb*. Eine Notiz gehört nicht dazu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zuerst das Material, dann die Schritte. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
   - P2 (Inhalt) Kein Schritt fehlt, die Reihenfolge stimmt. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
   - P3 (Inhalt) Alles in einer Form (du, man oder ich). Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
-- Musterantwort: Material: eine flache Schale, Watte, Wasser, Kressesamen. Leg zuerst die Watte in die Schale. Mach dann die Watte nass. Streu danach die Samen darauf. Stell die Schale ans Fenster. Gieß zum Schluss jeden Tag ein wenig.
+- Musterantwort: Material: ein Topf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann die Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vorgang-eigener](../?via=tutor#vorgang-eigener)

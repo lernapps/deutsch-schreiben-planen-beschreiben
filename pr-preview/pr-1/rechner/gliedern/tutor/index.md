@@ -103,7 +103,7 @@ Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zus
 
 - Aufgabe: Welcher Befehl passt zu jedem Wunsch?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der letzte Satz soll an den Anfang. – Ausschneiden, dann Einfügen; Eine Zeile soll zweimal im Text stehen. – Kopieren, dann Einfügen; Ein überflüssiger Satz soll weg. – Löschen; Du hast versehentlich etwas gelöscht. – Rückgängig
+- Lösung: Du hast den Gruß ganz oben getippt, er gehört ans Ende. – Ausschneiden, dann Einfügen; Die Grußzeile brauchst du auch in einem zweiten Brief. – Kopieren, dann Einfügen; Ein überflüssiger Satz soll weg. – Löschen; Du hast versehentlich etwas gelöscht. – Rückgängig
 - Erklärung: Ausschneiden und Einfügen verschiebt Text, Kopieren und Einfügen verdoppelt ihn.
 - Link: [../?via=tutor#gliedern-befehl](../?via=tutor#gliedern-befehl)
 

@@ -212,10 +212,10 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“ – Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht.
-  - ✓ „Zahnpasta drauf. Dann putzt du im Kreis, außen, oben und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
+  - ✓ „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
   - ✗ „Du weißt schon, wie man putzt. Mach es so wie immer, dann klappt es.“ – Er weiß es nicht, darum fragt er. Die Schritte fehlen.
   - ✗ „Zähne sind sehr wichtig. Ohne Zähne könntest du gar nichts Gutes essen.“ – Das ist wahr, erklärt aber nicht, wie man putzt.
-- Lösung: „Zahnpasta drauf. Dann putzt du im Kreis, außen, oben und innen.“
+- Lösung: „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“
 - Erklärung: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
 - Link: [../?via=tutor#passend-kind](../?via=tutor#passend-kind)
 

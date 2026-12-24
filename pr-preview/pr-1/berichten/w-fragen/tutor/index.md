@@ -83,9 +83,9 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 
 - Aufgabe `w-fehlt` (unten)
 
-- Aufgabe `w-notizen` (unten)
-
 - Aufgabe `w-wie` (unten)
+
+- Aufgabe `w-notizen` (unten)
 
 ### Aufgabe w-einstieg
 
@@ -214,27 +214,16 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 
 ### Aufgabe w-fehlt
 
-- Aufgabe: „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+- Aufgabe: „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wann ist das passiert? – Keine Angabe zur Zeit.
   - ✗ Wer hat den Kürbis hingestellt? – Ben steht da.
   - ✗ Was geschah mit dem Kürbis? – Er rollte hinunter.
-  - ✗ Wodurch bewegte er sich? – Ein Ball traf ihn.
+  - ✗ Wodurch bewegte er sich? – Ein Ball traf den Kürbis.
 - Lösung: Wann ist das passiert?
 - Erklärung: Prüf jede W-Frage einzeln.
 - Link: [../?via=tutor#w-fehlt](../?via=tutor#w-fehlt)
-
-### Aufgabe w-notizen
-
-- Aufgabe: Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz · Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den Notizen) und ordne die Geschehnisse nach der Zeit.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zu wer, was, wann und wo steht eine Antwort. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-  - P2 (Inhalt) Die Geschehnisse stehen in zeitlicher Folge. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-- Musterantwort: **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#w-notizen](../?via=tutor#w-notizen)
 
 ### Aufgabe w-wie
 
@@ -248,3 +237,14 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 - Lösung: Wie?
 - Erklärung: Wie fragt nach der Art, etwas zu tun.
 - Link: [../?via=tutor#w-wie](../?via=tutor#w-wie)
+
+### Aufgabe w-notizen
+
+- Aufgabe: Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz · Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den Notizen) und ordne die Geschehnisse nach der Zeit.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Zu wer, was, wann und wo steht eine Antwort. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+  - P2 (Inhalt) Die Geschehnisse stehen in zeitlicher Folge. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+- Musterantwort: **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#w-notizen](../?via=tutor#w-notizen)

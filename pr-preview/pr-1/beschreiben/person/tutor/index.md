@@ -57,8 +57,8 @@ Auf dem Schulfest wird eine Person gesucht, die ihren Schlüssel verloren hat.
 
 ### Geordnet und ohne Urteil
 
-Beschreibe Personen in einer festen Reihenfolge: erst den **Gesamteindruck** (etwa: ein Kind mit roter
-Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände** und Besonderheiten. Schreib
+Beschreibe Personen in einer festen Reihenfolge: erst den **Gesamteindruck** (etwa: ein Mädchen, ungefähr
+zehn Jahre alt, klein, mit roter Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände** und Besonderheiten. Schreib
 im Präsens, ohne Meinung und ohne Vermutung über den Charakter.
 
 Meinung oder Beobachtung?:

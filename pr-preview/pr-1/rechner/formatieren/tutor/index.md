@@ -171,7 +171,7 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Überschrift und Absätze zeigen, was zusammengehört. Quelle: [/rechner/gliedern/#regel](../../../rechner/gliedern/#regel)
-  - P2 (Inhalt) Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
+  - P2 (Inhalt) Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen) (auf Papier in Anführungszeichen). Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
   - P3 (Inhalt) Die Einladung sagt den Nachbarn, was sie tun sollen. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
 - Musterantwort: **Einladung zum Sommerfest** Liebe Nachbarn, wir laden Sie herzlich ein! Das Fest ist am **Samstag, 6. Juni**, ab **14 Uhr** auf dem **Schulhof**. Wir spielen *Der Fuchs und die Trauben*. Bitte bringen Sie einen Kuchen mit.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
