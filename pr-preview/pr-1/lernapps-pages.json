@@ -9,6 +9,27 @@
       "competencies": [
         "schreibziel-und-adressat"
       ]
+    },
+    {
+      "path": "ziel/passend-schreiben/",
+      "title": "Passend formulieren",
+      "competencies": [
+        "schreibziel-und-adressat"
+      ]
+    },
+    {
+      "path": "plan/sammeln/",
+      "title": "Ideen sammeln und ordnen",
+      "competencies": [
+        "schreibplan"
+      ]
+    },
+    {
+      "path": "plan/schreibplan/",
+      "title": "Der Schreibplan",
+      "competencies": [
+        "schreibplan"
+      ]
     }
   ]
 }
