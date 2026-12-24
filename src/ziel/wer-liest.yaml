@@ -25,7 +25,7 @@ blocks:
           - text: "„Liebe Kinder, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer von euch nimmt ihn? Sagt bis Freitag Frau Sommer Bescheid.“"
             correct: false
             info: "Falscher Adressat: Ob Krümel kommen darf, entscheiden die Eltern. An sie muss die Nachricht gehen."
-          - text: "„Liebe Eltern, unser Hamster Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
+          - text: "„Liebe Eltern, Krümel braucht zwei Wochen ein Zuhause. Wer nimmt ihn auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
             correct: true
             info: "Die Eltern sind angesprochen und erfahren, was sie tun sollen: sich melden."
           - text: "„Liebe Eltern, unser Hamster Krümel schläft zwei Wochen lang jeden Tag und rennt nachts im Rad. Ist das nicht ein lustiger Kerl?“"

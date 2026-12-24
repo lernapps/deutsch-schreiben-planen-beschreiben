@@ -23,7 +23,7 @@ blocks:
           - text: Ein schöner Schlusssatz darüber, wie lecker der Salat am Ende wird.
             correct: false
             info: "Das hilft beim Nachmachen nicht."
-          - text: Eine lange Erklärung, warum Obstsalat für Kinder gesund ist.
+          - text: Eine lange Erklärung, warum Obstsalat für Kinder und Erwachsene gesund ist.
             correct: false
             info: "Das gehört nicht zur Anleitung."
           - text: Ein Bild der Küche, in der Lea den Salat gemacht hat.
