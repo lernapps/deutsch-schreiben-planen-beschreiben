@@ -49,6 +49,18 @@ bessere Fassung.
 Die Kinder geben mit der Textlupe genaue Rückmeldungen (Lob, Frage, Vorschlag) zu Texten anderer und entscheiden,
 welche Vorschläge sie übernehmen.
 
+## Beschreiben
+
+### Gegenstände beschreiben
+
+Die Kinder beschreiben Gegenstände sachlich und im Präsens, vom Ganzen zu den Einzelheiten, mit treffenden
+Adjektiven, sodass man den Gegenstand wiedererkennt.
+
+### Personen beschreiben
+
+Die Kinder beschreiben eine gezeichnete Person nach sichtbaren Merkmalen, sachlich und geordnet (Gesamteindruck,
+Kopf, Kleidung, Gegenstände), ohne zu werten.
+
 ## Gehört nicht dazu
 
 - Erzählungen schreiben

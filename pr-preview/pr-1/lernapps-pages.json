@@ -58,6 +58,20 @@
       "competencies": [
         "texte-ueberarbeiten"
       ]
+    },
+    {
+      "path": "beschreiben/gegenstand/",
+      "title": "Gegenstände beschreiben",
+      "competencies": [
+        "gegenstand-beschreiben"
+      ]
+    },
+    {
+      "path": "beschreiben/person/",
+      "title": "Personen beschreiben",
+      "competencies": [
+        "personenbeschreibung"
+      ]
     }
   ]
 }
