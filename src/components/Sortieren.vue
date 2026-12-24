@@ -2,7 +2,7 @@
 // Karten in Fächer legen (E10). Je Karte eine Gruppe von Knöpfen, gleich viele bei jeder Karte; nichts ist vorgewählt.
 // Nach einer richtigen Antwort stehen die Erklärungen zu den Grenzfällen darunter.
 import { computed, ref, useId, watch } from "vue";
-import { check, generate, rundeVon, type Answer } from "./Sortieren.ts";
+import { check, generate, rundeVon, zitat, type Answer } from "./Sortieren.ts";
 
 const props = defineProps<{
   runden: {
@@ -78,7 +78,7 @@ const erklaerungen = computed(() =>
         <strong>{{ texte.grenzfall }}</strong>
       </p>
       <ul>
-        <li v-for="k in erklaerungen" :key="k.id">„{{ k.text }}“ {{ k.grenzfall }}</li>
+        <li v-for="k in erklaerungen" :key="k.id">„{{ zitat(k.text) }}“ {{ k.grenzfall }}</li>
       </ul>
     </div>
   </div>

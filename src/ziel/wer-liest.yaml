@@ -19,18 +19,18 @@ blocks:
         id: wer-liest-kruemel
         text: Welche Nachricht schickst du den Eltern?
         options:
-          - text: "„Hallo! Unser Krümel ist soooo süß. Wer will ihn haben?“"
+          - text: "„Liebe Eltern, unser Hamster Krümel braucht in den Ferien zwei Wochen lang ein Zuhause. Wir hoffen, dass alles gut geht.“"
             correct: false
-            info: "Der Ton passt eher zu Freunden. Die Eltern erfahren weder wie lange noch bei wem sie sich melden."
-          - text: "„Liebe Eltern, der Hamster ist ein Nagetier. Er frisst Körner und Gemüse und ist nachts wach.“"
+            info: "Höflich, aber ohne Bitte. Die Eltern wissen nicht, dass sie etwas tun sollen."
+          - text: "„Liebe Eltern, können Sie Krümel nehmen? Sie wissen ja, worum es geht. Vielen Dank für Ihre Hilfe.“"
             correct: false
-            info: "Das sind richtige Informationen über Hamster. Die Eltern erfahren aber nicht, dass Sie etwas für die Klasse tun sollen."
-          - text: "„Liebe Eltern, wer nimmt unseren Hamster Krümel in den Ferien zwei Wochen auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
+            info: "Das hat jemand für sich selbst geschrieben. Die Eltern wissen weder, wie lange Krümel bleiben soll, noch, bei wem sie sich melden sollen."
+          - text: "„Liebe Eltern, wer nimmt unseren Hamster Krümel in den Ferien zwei Wochen lang auf? Bitte melden Sie sich bis Freitag bei Frau Sommer.“"
             correct: true
             info: "Sie sagt, was die Klasse braucht, wie lange, und was die Eltern tun sollen."
-          - text: "„Liebe Eltern, Sie müssen Krümel in den Ferien nehmen. Alles Weitere erfahren Sie später.“"
+          - text: "„Liebe Eltern, Krümel mag Gurken und schläft den ganzen Tag. Ist das nicht lustig? Viele Grüße von der Klasse.“"
             correct: false
-            info: "Eine Bitte ist kein Befehl. Die Eltern wissen auch nicht, was sie jetzt tun sollen."
+            info: "Das unterhält. Die Eltern erfahren nicht, dass die Klasse ein Zuhause für ihn sucht."
         explanation: |
           Die richtige Nachricht passt zu den Eltern und zum Ziel: Die Klasse bittet um Hilfe. Das geht nur, wenn du
           vorher weißt, wer liest und was danach passieren soll.
@@ -38,6 +38,19 @@ blocks:
     id: regel
     title: Die erste Station
     blocks:
+      - type: text
+        text: |
+          Jeder Text hat einen Leser. Beim Schreiben heißt er **Adressat**. Bevor du schreibst, stellst du dir zwei
+          Fragen: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Die Antwort auf die zweite
+          Frage ist dein **Ziel**.
+      - type: definition
+        term: Adressat
+        explanation: Der Adressat ist die Person oder Gruppe, für die du schreibst.
+      - type: text
+        text: |
+          So sieht das am Schreibfahrplan aus. Oben steht der Auftrag: der **Anlass** (warum man schreibt), der
+          **Adressat** und die **Schreibform** (welche Art Text). Das Ziel steckt hier in der Schreibform: eine Bitte.
+          Darunter stehen die vier Stationen. Du bist an Station 1, die anderen lernst du später.
       - type: vue-component
         id: fahrplan-station-1
         component: SchreibfahrplanAnzeige
@@ -60,14 +73,6 @@ blocks:
         nojs: |
           Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten. Hier bist du
           an Station 1: Für wen schreibe ich, und wozu?
-      - type: text
-        text: |
-          Jeder Text hat einen Leser. Beim Schreiben heißt er **Adressat**. Bevor du schreibst, stellst du dir zwei
-          Fragen: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Die zweite Frage ist dein
-          **Ziel**.
-      - type: definition
-        term: Adressat
-        explanation: Der Adressat ist die Person, für die du schreibst.
       - type: table
         caption: Welches Ziel kann ein Text haben?
         header: [Ziel, Der Leser soll …]
@@ -90,7 +95,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Erst **Wer liest das?** und **Was soll mein Leser danach wissen oder tun?** Dann schreiben.
+              Kläre zuerst: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Schreib dann.
 
               Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein Leser weiß es nicht.
   - type: section
@@ -107,10 +112,14 @@ blocks:
 
             **Satz:** „{{a.satz}}“
 
-            Was will der Schreiber mit diesem Satz erreichen?
+            Welches Ziel hat dieser Satz?
         answer:
           value: a.ziel
           compare: { choice: [informieren, anleiten, um etwas bitten, unterhalten] }
+        mistakes:
+          - { value: a.w1, message: "{{a.m1}}" }
+          - { value: a.w2, message: "{{a.m2}}" }
+          - { value: a.w3, message: "{{a.m3}}" }
         hint: "Frag: Was soll der Leser nach diesem Satz wissen oder tun?"
       - type: vue-component
         id: wer-liest-sortieren
@@ -121,7 +130,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Wähle zu jedem Satz das Ziel.
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Falsche Karten: {n}. Die erste: „{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
             unbeantwortet: Wähle zu jedem Satz ein Ziel. Dann kannst du prüfen.
             grenzfall: Knifflig waren diese Sätze
         examples:
@@ -132,41 +141,60 @@ blocks:
           rejected:
             - seed: 1
               answer: { "i2": anleiten, "a1": anleiten, "u1": unterhalten, "b2": bitten, "g2": anleiten, "g1": bitten }
-      - type: multiple-choice
+      - type: single-choice
         id: wer-liest-bruder
         text: |
-          Du willst, dass dein kleiner Bruder dein neues Spiel spielen kann. Du schreibst ihm die Regeln auf. Was folgt
-          daraus für deinen Text?
+          Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was
+          schreibst du ihm?
         options:
-          - text: Ich nehme Wörter, die er kennt.
-            correct: true
-            info: Dein Bruder ist der Adressat. Er muss jedes Wort verstehen.
-          - text: Ich schreibe die Schritte in der Reihenfolge des Spiels auf.
-            correct: true
-            info: Dein Ziel ist anleiten. Er soll der Reihe nach nachmachen können.
-          - text: Ich erzähle ausführlich, wie ich das Spiel bekommen habe.
+          - text: "„Der Startspieler wird durch Würfeln ermittelt.“"
             correct: false
-            info: Das hilft ihm nicht beim Spielen.
-          - text: Ich schreibe, wie toll ich das Spiel finde, und lasse die Regeln weg.
+            info: "Das sagt dasselbe mit noch schwereren Wörtern."
+          - text: "„Das Würfeln am Anfang ist immer sehr spannend für alle.“"
             correct: false
-            info: Dann soll er sich wohl freuen. Spielen kann er so nicht.
-        explanation: Aus Adressat und Ziel folgt, was in den Text gehört und wie es klingt.
+            info: "Das unterhält vielleicht. Was er tun soll, erfährt er nicht."
+          - text: "„Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“"
+            correct: true
+            info: "Kurze Sätze, bekannte Wörter, und er kann es sofort nachmachen."
+          - text: "„Du weißt ja, wie man bei einem neuen Spiel anfängt.“"
+            correct: false
+            info: "Das weiß er nicht, sonst würdest du es nicht aufschreiben."
+        explanation: Der Adressat ist sechs. Der Satz muss für ihn verständlich sein und ihn anleiten.
       - type: single-choice
         id: wer-liest-fehler
         text: |
-          Tim schreibt dem Hausmeister: „Ihr wisst ja, wo das Tor ist. Macht das mal bis morgen auf.“ Was hat Tim vor dem
-          Schreiben nicht geklärt?
+          Tim schreibt dem Hausmeister: „Sehr geehrter Herr Yilmaz, bitte schließen Sie das Tor auf. Viele Grüße, Tim“.
+          Was muss Herr Yilmaz noch wissen?
         options:
-          - text: Dass der Hausmeister ein Erwachsener ist, den man höflich um etwas bittet.
+          - text: Wie man ein großes Tor mit dem Schlüssel aufschließt.
+            correct: false
+            info: "Ein Hausmeister weiß das. Schreib nur, was der Leser nicht weiß."
+          - text: Welches Tor Tim meint und bis wann es offen sein soll.
             correct: true
-            info: "„Ihr“ und „mal auf“ passen zu Freunden. Die Bitte ist ein Befehl geworden."
-          - text: Dass der Hausmeister wissen will, warum es Schulen gibt.
+            info: "Ohne diese Angaben kann er die Bitte nicht erfüllen."
+          - text: Dass Tim sich sehr freuen würde, wenn das Tor offen wäre.
             correct: false
-            info: Das gehört nicht zum Anlass. Es geht um das Tor.
-          - text: Dass er den Zettel mit einem Witz beginnen sollte.
+            info: "Das ist nett, hilft Herrn Yilmaz aber nicht beim Aufschließen."
+          - text: Was Tim heute in der Schule alles erlebt und gelernt hat.
             correct: false
-            info: Ein Witz hilft nicht, wenn der Hausmeister wissen soll, was er tun soll.
-          - text: Dass er besser gar nichts schreibt.
+            info: "Das gehört nicht zum Ziel des Zettels."
+        explanation: "Frag dich beim Schreiben: Was muss mein Leser wissen, damit er tun kann, was ich will?"
+      - type: single-choice
+        id: wer-liest-planen
+        text: |
+          Ihr übt für das Theaterstück auf dem Schulhof und braucht dafür am Mittwochnachmittag Ruhe. Die Nachbarklasse
+          spielt dort sonst Fußball. Welcher Text passt zu Leser und Ziel?
+        options:
+          - text: "„Hallo, ihr Nachbarn, eure Fußballspiele sind wirklich nicht mehr zum Aushalten.“"
             correct: false
-            info: Er braucht Hilfe. Also schreibt er, aber passend zum Leser.
-        explanation: Erst der Leser, dann der Ton. Ein Erwachsener, den man um etwas bittet, bekommt eine höfliche Bitte.
+            info: "Das beschwert sich. Die Leser erfahren nicht, was sie tun sollen."
+          - text: "„Liebe Nachbarklasse, am Mittwochnachmittag proben wir auf dem Hof. Könnt ihr dann bitte woanders spielen?“"
+            correct: true
+            info: "Leser: die Nachbarklasse. Ziel: um etwas bitten. Wann und was sie tun sollen, steht da."
+          - text: "„Liebe Nachbarklasse, wir proben ein Theaterstück. Es geht um einen Drachen, der Angst vor Mäusen hat.“"
+            correct: false
+            info: "Das informiert über das Stück. Die Bitte fehlt."
+          - text: "„Wir bitten um Ruhe. Die Theatergruppe.“"
+            correct: false
+            info: "Wer soll ruhig sein, wann und wo? Die Leser können nichts damit anfangen."
+        explanation: Erst Leser und Ziel klären, dann den Text wählen, der beides trifft.

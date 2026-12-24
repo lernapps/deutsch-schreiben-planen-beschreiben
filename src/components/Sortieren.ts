@@ -37,7 +37,7 @@ export interface Runde {
 export interface Texte {
   /** Vor der ersten Karte, z. B. „Wohin gehört jede Karte?“ */
   karte: string;
-  /** Rückmeldung mit {karte}, {gewaehlt}, {hinweis}. */
+  /** Rückmeldung mit {karte}, {gewaehlt}, {hinweis}, {n} (Zahl der falschen Karten). */
   falsch: string;
   unbeantwortet: string;
   /** Überschrift der Erklärungen zu den Grenzfällen. */
@@ -60,6 +60,9 @@ export interface Task {
 }
 
 export type Answer = Record<string, string>;
+
+/** Der Kartentext als Zitat im Satz: ohne Schlusspunkt (Amtliches Regelwerk: Der Punkt fällt, wenn der Satz weitergeht). */
+export const zitat = (text: string) => text.replace(/\.$/, "");
 
 export function rundeVon(props: Props, id: string): Runde | undefined {
   return props.runden.find((r) => r.id === id);
@@ -110,14 +113,16 @@ export function wrong(task: Task): Answer {
 
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (answer === undefined || answer === null) return undefined;
-  const id = task.karten.find((k) => answer[k] !== task.richtig[k]);
+  const falsche = task.karten.filter((k) => answer[k] !== task.richtig[k]);
+  const id = falsche[0];
   if (id === undefined) return undefined;
   const runde = rundeVon(props, task.runde);
   const karte = runde?.karten.find((k) => k.id === id);
   return fuellen(props.texte.falsch, {
-    karte: karte?.text ?? id,
+    karte: zitat(karte?.text ?? id),
     gewaehlt: runde?.faecher.find((f) => f.id === answer[id])?.name ?? "",
     hinweis: karte?.hinweis ?? "",
+    n: falsche.length,
   });
 }
 

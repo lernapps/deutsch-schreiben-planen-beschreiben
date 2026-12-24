@@ -1,7 +1,7 @@
 # Runden für die Komponente Sortieren. Jede Runde: auftrag, faecher, karten (text, fach, hinweis; grenzfall nur bei
 # Karten, die leicht ins falsche Fach rutschen).
 - id: ziel-saetze
-  auftrag: Was will der Schreiber mit jedem Satz erreichen?
+  auftrag: Welches Ziel hat jeder Satz?
   faecher:
     - { id: informieren, name: informieren }
     - { id: anleiten, name: anleiten }
@@ -28,31 +28,31 @@
       }
     - {
         id: a1,
-        text: "Falte zuerst das Blatt in der Mitte und drück die Kante fest.",
+        text: "Das Blatt wird in der Mitte gefaltet, die Kante fest gedrückt.",
         fach: anleiten,
         hinweis: "Kann der Leser den Satz Schritt für Schritt nachmachen?",
       }
     - {
         id: a2,
-        text: "Gib dann zwei Löffel Mehl in die Schüssel.",
+        text: "Den Teig lässt du jetzt eine halbe Stunde ruhen.",
         fach: anleiten,
         hinweis: "Was macht der Leser mit diesem Satz in der Küche?",
       }
     - {
         id: a3,
-        text: "Leg zum Schluss jede Figur auf ihr Startfeld.",
+        text: "Jede Figur kommt auf ihr Startfeld, dann wird gewürfelt.",
         fach: anleiten,
         hinweis: "Stell dir vor, du spielst. Was tust du nach diesem Satz?",
       }
     - {
         id: b1,
-        text: "Könnt ihr mir bitte bis Freitag eure Bastelreste mitbringen?",
+        text: "Hat jemand noch Bastelreste und bringt sie bis Freitag mit?",
         fach: bitten,
-        hinweis: "Der Leser soll nichts lernen, sondern etwas für den Schreiber tun.",
+        hinweis: "Der Leser soll nichts lernen. Soll er etwas für den tun, der schreibt?",
       }
     - {
         id: b2,
-        text: "Bitte lass mir ein Stück Kuchen übrig.",
+        text: "Mir fehlt ein Zirkel: Leihst du mir deinen?",
         fach: bitten,
         hinweis: "Wer soll hier für wen etwas tun?",
       }
@@ -60,8 +60,8 @@
         id: u1,
         text: "Kennt ihr schon den Hamster, der nachts die ganze Küche umräumt?",
         fach: unterhalten,
-        hinweis: "Will der Schreiber wirklich eine Antwort?",
-        grenzfall: "sieht wie eine Frage nach Wissen aus. Die Antwort ist egal: Der Satz soll neugierig machen und Spaß bringen.",
+        hinweis: "Geht es wirklich um eine Antwort?",
+        grenzfall: "sieht wie eine Frage nach Wissen aus. Ob jemand antwortet, ist egal: Der Satz soll neugierig machen und Spaß bringen.",
       }
     - {
         id: u2,
@@ -74,13 +74,13 @@
         id: g1,
         text: "Der Kuchenstand braucht noch Kuchen: Wer kann einen backen?",
         fach: bitten,
-        hinweis: "Der Satz beginnt wie eine Nachricht. Was will der Schreiber danach?",
+        hinweis: "Der Satz beginnt wie eine Nachricht. Was soll der Leser danach tun?",
         grenzfall: "teilt etwas mit und fragt dann nach Hilfe. Das Ziel ist die Bitte, die Information gehört nur dazu.",
       }
     - {
         id: g2,
-        text: "Du kannst die Karten nur ziehen, wenn du vorher gewürfelt hast.",
+        text: "Nach dem Würfeln ziehst du deine Figur so viele Felder vor, wie du Augen hast.",
         fach: anleiten,
         hinweis: "Stell dir vor, du spielst. Hilft dir der Satz beim nächsten Schritt?",
-        grenzfall: "klingt wie eine Information über das Spiel. Er sagt aber, was der Spieler in welcher Reihenfolge tun muss.",
+        grenzfall: "nennt eine Spielregel und klingt wie eine Nachricht. Er sagt aber, was du nach dem Würfeln tun sollst.",
       }
