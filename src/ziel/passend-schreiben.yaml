@@ -138,7 +138,7 @@ blocks:
           - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
             correct: false
             info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
-          - text: "„Zahnpasta drauf. Dann putzt du im Kreis, außen, oben und innen.“"
+          - text: "„Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“"
             correct: true
             info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
           - text: "„Du weißt schon, wie man putzt. Mach es so wie immer, dann klappt es.“"

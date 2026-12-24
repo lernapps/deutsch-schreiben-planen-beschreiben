@@ -30,7 +30,7 @@
     m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“. Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
   }
 - {
-    satz: "Plötzlich krachte der Stab zu Boden!",
+    satz: "Leider fiel der Stab zu Boden.",
     richtig: "Präteritum, aber nicht sachlich",
     w1: "Präteritum und sachlich",
     m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",
@@ -50,7 +50,7 @@
     m3: "Prüf die Zeitform: Im Präteritum steht kein Hilfsverb wie „hat“, „ist“ oder „wird“ beim Verb, wie bei „ging“ oder „sah“.",
   }
 - {
-    satz: "Oh Schreck, da flog der Hut davon!",
+    satz: "Die tolle zweite Klasse gewann.",
     richtig: "Präteritum, aber nicht sachlich",
     w1: "Präteritum und sachlich",
     m1: "Prüf den Ton: Stehen da Ausrufe, Gefühle oder Wörter wie „arm“ und „toll“?",

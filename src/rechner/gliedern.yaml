@@ -66,8 +66,8 @@ blocks:
         id: gliedern-befehl
         text: Welcher Befehl passt zu jedem Wunsch?
         pairs:
-          - { left: Der letzte Satz soll an den Anfang., right: "Ausschneiden, dann Einfügen" }
-          - { left: Eine Zeile soll zweimal im Text stehen., right: "Kopieren, dann Einfügen" }
+          - { left: "Du hast den Gruß ganz oben getippt, er gehört ans Ende.", right: "Ausschneiden, dann Einfügen" }
+          - { left: "Die Grußzeile brauchst du auch in einem zweiten Brief.", right: "Kopieren, dann Einfügen" }
           - { left: Ein überflüssiger Satz soll weg., right: Löschen }
           - { left: Du hast versehentlich etwas gelöscht., right: Rückgängig }
         explanation: Ausschneiden und Einfügen verschiebt Text, Kopieren und Einfügen verdoppelt ihn.

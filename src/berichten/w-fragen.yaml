@@ -111,7 +111,7 @@ blocks:
       - type: single-choice
         id: w-fehlt
         text: |
-          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf ihn. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
+          „Ben stellte den Kürbis auf die Treppe. Ein Ball traf den Kürbis. Der Kürbis rollte hinunter.“ Welche W-Frage bleibt offen?
         options:
           - text: Wann ist das passiert?
             correct: true
@@ -124,21 +124,8 @@ blocks:
             info: "Er rollte hinunter."
           - text: Wodurch bewegte er sich?
             correct: false
-            info: "Ein Ball traf ihn."
+            info: "Ein Ball traf den Kürbis."
         explanation: Prüf jede W-Frage einzeln.
-      - type: open-task
-        id: w-notizen
-        task: |
-          Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz ·
-          Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den
-          Notizen) und ordne die Geschehnisse nach der Zeit.
-        answer: [text, photo]
-        points:
-          - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
-          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
-        solution: |
-          **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
-          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.
       - type: single-choice
         id: w-wie
         text: "„Herr Yilmaz holte den Ball mit einer Leiter.“ Auf welche W-Frage antwortet „mit einer Leiter“?"
@@ -156,3 +143,16 @@ blocks:
             correct: false
             info: "Wer etwas tut, ist Herr Yilmaz."
         explanation: "Wie fragt nach der Art, etwas zu tun."
+      - type: open-task
+        id: w-notizen
+        task: |
+          Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz ·
+          Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den
+          Notizen) und ordne die Geschehnisse nach der Zeit.
+        answer: [text, photo]
+        points:
+          - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
+          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
+        solution: |
+          **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
+          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.

@@ -16,7 +16,7 @@ blocks:
         id: sach-einstieg
         text: Welcher Text ist ein Bericht?
         options:
-          - text: "„Um halb zehn stieß ein Ball den Kürbis an. Er rollte die Treppe hinunter.“"
+          - text: "„Um halb zehn stieß ein Ball den Kürbis an. Der Kürbis rollte die Treppe hinunter.“"
             correct: true
             info: "Zeit, Ursache, Ablauf, ohne Gefühle."
           - text: "„Plötzlich – oh nein! – flog ein Ball heran, und der arme Kürbis purzelte los.“"

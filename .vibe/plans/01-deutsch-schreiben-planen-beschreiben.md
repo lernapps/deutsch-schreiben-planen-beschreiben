@@ -62,6 +62,13 @@ Absätze, „Hausmeisterin“ statt Herr Yilmaz, widersprüchliche Ursachen beim
 Präsens und Präteritum werden vor der Wiederholung genannt; Figuren ohne Vorstellung; manche Einstiegsfragen ohne
 die Seite lösbar; Zeitstrahl-Sätze teils seltsam; Sammeln ohne gezeichnete Mindmap; Übungen ohne Tutor-Tabelle.
 
+**Fachcheck aller Seiten:** behoben: unklare Pronomen im Kürbisbericht, neuer Stoff zum Schreiben bei den
+Vorgängen, Zähneputzen, Titel auf Papier, ruhige unsachliche Sätze, Gesamteindruck bei Personen, Reihenfolge auf der
+W-Fragen-Seite, zwei Befehlsbeispiele.
+
+**Offen (Fachcheck):** `gegenstand-wort`, Signalwörter in den Bildsätzen, `checkliste-frage`, `sammeln-oberbegriff`,
+einzelne Einstiegs- und Wiederholfragen sind leicht; die Schwierigkeit steigt über die Seiten nicht gleichmäßig.
+
 ## Explore
 
 <!--

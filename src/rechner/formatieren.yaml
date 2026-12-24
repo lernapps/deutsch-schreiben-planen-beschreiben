@@ -177,7 +177,7 @@ blocks:
         points:
           - { text: "Überschrift und Absätze zeigen, was zusammengehört.", source: /rechner/gliedern/#regel }
           - {
-              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv.",
+              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen) (auf Papier in Anführungszeichen).",
               source: /rechner/formatieren/#regel,
             }
           - { text: "Die Einladung sagt den Nachbarn, was sie tun sollen.", source: /ziel/wer-liest/#regel }

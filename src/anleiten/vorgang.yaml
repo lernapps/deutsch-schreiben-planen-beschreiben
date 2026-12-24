@@ -212,13 +212,14 @@ blocks:
       - type: open-task
         id: vorgang-eigener
         task: |
-          Beschreibe einem Kind, wie man Kresse sät. Stell dir vor, du hast diese Notizen gemacht: *ans Fenster stellen ·
-          Watte · Samen streuen · flache Schale · Watte nass machen · Kressesamen · jeden Tag gießen · Wasser*.
+          Beschreibe einem Kind, wie man eine Blumenzwiebel einpflanzt. Stell dir vor, du hast diese Notizen gemacht:
+          *Zwiebel mit der Spitze nach oben · Topf · gießen · Gießkanne · Erde auffüllen · Zwiebel · etwas Erde in den
+          Topf · Lieblingsfarbe Gelb*. Eine Notiz gehört nicht dazu.
         answer: [text, photo]
         points:
           - { text: "Zuerst das Material, dann die Schritte.", source: /anleiten/vorgang/#regel }
           - { text: "Kein Schritt fehlt, die Reihenfolge stimmt.", source: /anleiten/vorgang/#regel }
           - { text: "Alles in einer Form (du, man oder ich).", source: /anleiten/vorgang/#regel }
         solution: |
-          Material: eine flache Schale, Watte, Wasser, Kressesamen. Leg zuerst die Watte in die Schale. Mach dann die
-          Watte nass. Streu danach die Samen darauf. Stell die Schale ans Fenster. Gieß zum Schluss jeden Tag ein wenig.
+          Material: ein Topf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann die
+          Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.
