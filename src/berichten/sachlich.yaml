@@ -6,6 +6,10 @@ scope: |
   Die Kinder schreiben Berichte sachlich und im Präteritum, ohne Spannungsmittel und wörtliche Rede, und prüfen sie mit
   der Checkliste.
 blocks:
+  - type: text
+    text: |
+      Die W-Fragen und die Reihenfolge stehen. Jetzt geht es um den Ton. Ein Bericht in der Schülerzeitung oder für eine
+      Versicherung soll zeigen, **was** geschah. Was der Leser davon hält, entscheidet er selbst.
   - type: section
     id: einstieg
     title: Spannend oder sachlich?
@@ -31,27 +35,18 @@ blocks:
         explanation: Ein Bericht ist sachlich, in der Zeitfolge und im Präteritum.
   - type: section
     id: regel
-    title: Sachlich und im Präteritum
+    title: "Bericht oder spannende Geschichte"
     blocks:
       - type: text
         text: |
-          Ein Bericht ist **sachlich**: keine Ausrufe, keine Gefühle, keine Spannung. Er steht im **Präteritum**. Was
-          jemand gesagt hat, gibst du ohne wörtliche Rede wieder: „Frau Sommer rief die Klasse.“
-      - type: table
-        caption: Erzählend oder sachlich
-        header: [Erzählend, Sachlich]
-        rows:
-          - ["„Oh nein, was für ein Schreck!“", "„Der Kürbis fiel hin.“"]
-          - ["„Plötzlich krachte es wie verrückt!“", "„Um halb zehn fiel der Kürbis.“"]
-          - ["„‚Halt!‘, schrie Ben.“", "„Ben rief, dass alle stehen bleiben sollten.“"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Sachlich, in der Zeitfolge, im Präteritum.
+          Alle vier Texte handeln vom Kürbis, aber nur einer bleibt bei dem, was geschah. „Oh nein!“ und „der arme Kürbis“ sagen,
+          wie man es finden soll. Darum ist ein Bericht **sachlich**: keine Ausrufe, keine Gefühle, keine Spannungswörter wie
+          „plötzlich wie verrückt“, und auch kein kleines Wort wie „zum Glück“, das bewertet.
 
-              Typischer Fehler: Du schreibst wie eine spannende Geschichte.
+          Weil alles schon vorbei ist, steht der Bericht im **Präteritum**: „Der Kürbis fiel hin.“ Was jemand gesagt hat, gibst
+          du ohne wörtliche Rede wieder. Aus „‚Halt!‘, schrie Ben“ wird „Ben rief, dass alle stehen bleiben sollten.“
+
+          **Merke: Frag bei jedem Wort: Ist das geschehen, oder ist es meine Meinung dazu?**
   - type: section
     id: uebung
     title: Übungen
@@ -174,8 +169,11 @@ blocks:
         explanation: "Sachlich heißt: kein Wort, das deine Meinung zeigt."
   - type: section
     id: schreiben
-    title: Du berichtest
+    title: "Du berichtest"
     blocks:
+      - type: text
+        text: |
+          Die siebte Frage macht die Checkliste vollständig:
       - type: vue-component
         id: sach-liste
         component: ChecklisteAnzeige
@@ -188,14 +186,26 @@ blocks:
       - type: open-task
         id: sach-bericht
         task: |
-          Stell dir vor, du hast dir für die Schülerzeitung diese Notizen gemacht: *Ali gewinnt · Bücherei · Jury aus drei
-          Kindern · Dienstag, 10 Uhr · Urkunde · sechs Kinder lesen vor · Vorlesewettbewerb*. Schreib daraus einen Bericht
-          von fünf bis sieben Sätzen.
+          Ben will das für die Schülerzeitung einreichen:
+
+          „Boah, der Vorlesewettbewerb am Dienstag war der Hammer! Um 10 Uhr ging’s in der Bücherei los. Sechs Kinder lesen vor,
+          und drei aus der Jury hören zu, total streng! Dann ruft Frau Sommer: ‚Gewonnen hat Ali!‘ Ali kriegt eine Urkunde.“
+
+          Schreib daraus einen Bericht von vier bis sechs Sätzen.
         answer: [text, photo]
         points:
-          - { text: "Die W-Fragen wer, was, wann und wo sind beantwortet.", source: /berichten/w-fragen/#regel }
-          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
-          - { text: "Sachlich und im Präteritum.", source: /berichten/sachlich/#regel }
+          - text: |-
+              Wann, wo, was: Dienstag, 10 Uhr, Bücherei, Vorlesewettbewerb.
+            source: /berichten/w-fragen/#regel
+          - text: |-
+              In der Zeitfolge: Sechs Kinder lasen vor, die Jury aus drei Personen hörte zu, Ali gewann und erhielt eine Urkunde.
+            source: /berichten/w-fragen/#regel
+          - text: |-
+              „Der Hammer“, „total streng“ und die Ausrufe sind weg: Das ist Bens Meinung, nicht, was geschah.
+            source: /berichten/sachlich/#regel
+          - text: |-
+              Frau Sommers Ruf steht ohne wörtliche Rede, und alles steht im Präteritum.
+            source: /berichten/sachlich/#regel
         solution: |
-          Am Dienstag um 10 Uhr fand in der Bücherei der Vorlesewettbewerb statt. Sechs Kinder lasen vor. Eine Jury aus
-          drei Kindern hörte zu. Am Ende gewann Ali. Er erhielt eine Urkunde.
+          Am Dienstag um 10 Uhr fand in der Bücherei der Vorlesewettbewerb statt. Sechs Kinder lasen vor. Eine Jury aus drei
+          Personen hörte zu. Dann verkündete Frau Sommer, dass Ali gewonnen hatte. Ali erhielt eine Urkunde.
