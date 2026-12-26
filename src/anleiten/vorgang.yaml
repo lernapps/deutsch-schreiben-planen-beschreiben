@@ -6,6 +6,10 @@ scope: |
   Die Kinder nennen zuerst das Material, beschreiben die Schritte in der richtigen Reihenfolge, lückenlos und in
   gleicher Form (du, man oder ich) und nutzen Wörter für die Reihenfolge.
 blocks:
+  - type: text
+    text: |
+      Beim Weg folgt jemand deinen Sätzen durch die Straßen. Ebenso folgt ihnen jemand mit den Händen, wenn du erklärst, wie
+      man etwas macht. Fehlt ein Schritt, steht er mitten in der Arbeit und weiß nicht weiter.
   - type: section
     id: einstieg
     title: Das Rezept, das nicht gelingt
@@ -32,30 +36,21 @@ blocks:
         explanation: Eine Vorgangsbeschreibung nennt Material und alle Schritte.
   - type: section
     id: regel
-    title: Material, dann Schritte
+    title: "Was der andere nicht wissen kann"
     blocks:
       - type: text
         text: |
-          Zuerst steht das **Material** (oder die Zutaten). Dann folgen die **Schritte**, einer nach dem anderen, ohne
-          Lücke. Bleib bei einer Form: **du** („Schäle …“), **man** („Man schält …“) oder **ich** („Ich schäle …“).
-          Wörter wie **zuerst**, **dann**, **danach** und **zum Schluss** zeigen die Reihenfolge.
-      - type: example
-        title: Obstsalat, gut beschrieben
-        blocks:
-          - type: text
-            text: |
-              Zutaten: eine Banane, ein Apfel, etwas Saft.
+          Leas Rezept scheitert, weil sie beim Schreiben vor sich sah, was zu tun ist, und deshalb manches nicht aufschrieb. Wer
+          es nachmacht, sieht das nicht. Darum steht zuerst das **Material** (oder die Zutaten): So kann der andere alles holen,
+          bevor er anfängt. Dann folgt **jeder** Schritt in der Reihenfolge, in der man ihn tut. **Zuerst**, **dann**,
+          **danach** und **zum Schluss** zeigen diese Reihenfolge.
 
-              Schäle zuerst die Banane. Schneide dann Banane und Apfel in Stücke. Gib alles in eine Schüssel. Gieß zum
-              Schluss den Saft darüber und rühr um.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Erst Material, dann Schritte. Alles in einer Form.
+          Damit klar bleibt, wer etwas tun soll, bleibst du bei einer Form: **du** („Schäle …“), **man** („Man schält …“) oder
+          **ich** („Ich schäle …“). So wird es ein Rezept: „Zutaten: eine Banane, ein Apfel, etwas Saft. Schäle zuerst die
+          Banane. Schneide dann Banane und Apfel in Stücke. Gib alles in eine Schüssel. Gieß zum Schluss den Saft darüber und
+          rühr um.“
 
-              Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder lässt einen Schritt aus.
+          **Merke: Geh deine Anleitung durch, als wüsstest du nichts. Wo musst du raten?**
   - type: section
     id: uebung
     title: Übungen
@@ -222,19 +217,34 @@ blocks:
         explanation: "Bleib bei einer Form, auch wenn sie verschieden aussehen kann."
   - type: section
     id: schreiben
-    title: Du leitest an
+    title: "Du leitest an"
     blocks:
       - type: open-task
         id: vorgang-eigener
         task: |
-          Beschreibe einem Kind, wie man eine Blumenzwiebel einpflanzt. Stell dir vor, du hast diese Notizen gemacht:
-          *Zwiebel mit der Spitze nach oben · Topf · gießen · Gießkanne · Erde auffüllen · Zwiebel · etwas Erde in den
-          Topf · Lieblingsfarbe Gelb*. Eine Notiz gehört nicht dazu.
+          Lisa (6) will mit dir eine Blumenzwiebel einpflanzen. Auf dem Tisch liegen ein Blumentopf, Erde, eine Blumenzwiebel und
+          eine Gießkanne. In den Topf kommt zuerst etwas Erde, die Zwiebel muss mit der Spitze nach oben hinein. Ben hat Lisa
+          schon aufgeschrieben:
+
+          „Man setzt die Zwiebel rein. Dann kommt Erde drauf. Gieß sie. Gelb ist meine Lieblingsfarbe.“
+
+          1. Was kann Lisa mit Bens Text nicht richtig machen? Nenne eine Stelle.
+          2. Schreib die Anleitung neu.
         answer: [text, photo]
         points:
-          - { text: "Zuerst das Material, dann die Schritte.", source: /anleiten/vorgang/#regel }
-          - { text: "Kein Schritt fehlt, die Reihenfolge stimmt.", source: /anleiten/vorgang/#regel }
-          - { text: "Alles in einer Form (du, man oder ich).", source: /anleiten/vorgang/#regel }
+          - text: |-
+              Zuerst steht das Material: Topf, Erde, Blumenzwiebel, Gießkanne.
+            source: /anleiten/vorgang/#regel
+          - text: |-
+              Vor der Zwiebel kommt etwas Erde in den Topf. Diesen Schritt hat Ben vergessen.
+            source: /anleiten/vorgang/#regel
+          - text: |-
+              Die Zwiebel kommt mit der Spitze nach oben hinein, dann Erde darüber, dann Wasser.
+            source: /anleiten/vorgang/#regel
+          - text: |-
+              Alle Schritte stehen in einer Form, und die Lieblingsfarbe ist weg.
+            source: /anleiten/vorgang/#regel
         solution: |
-          Material: ein Topf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann die
-          Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.
+          1. Lisa weiß nicht, wie herum die Zwiebel hineingehört.
+          2. Material: ein Blumentopf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann
+          die Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.

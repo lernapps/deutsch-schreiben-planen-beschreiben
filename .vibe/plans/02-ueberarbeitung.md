@@ -151,7 +151,7 @@ page, which a link. -->
 - [x] ueberarbeiten/checkliste, ueberarbeiten/von-anderen (texte-ueberarbeiten) nach Nachtrag 7; kein Sub-Agent
 - [x] beschreiben/gegenstand (gegenstand-beschreiben) nach Nachtrag 7; kein Sub-Agent
 - [x] beschreiben/person (personenbeschreibung) nach Nachtrag 7; kein Sub-Agent
-- [ ] anleiten/weg mit eigenem Stadtplan (wegbeschreibung) nach Nachtrag 7; kein Sub-Agent
+- [x] anleiten/weg mit eigenem Stadtplan (wegbeschreibung) nach Nachtrag 7; kein Sub-Agent
 - [ ] anleiten/vorgang (vorgangsbeschreibung) nach Nachtrag 7; kein Sub-Agent
 - [ ] berichten/das-brauchst-du, w-fragen, sachlich (bericht) nach Nachtrag 7; kein Sub-Agent
 <!-- tasks: slices (9 added): one per competency, as written in Plan -->
