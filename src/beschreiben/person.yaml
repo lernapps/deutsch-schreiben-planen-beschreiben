@@ -6,6 +6,10 @@ scope: |
   Die Kinder beschreiben eine gezeichnete Person nach sichtbaren Merkmalen, sachlich und geordnet (Gesamteindruck,
   Kopf, Kleidung, Gegenstände), ohne zu werten.
 blocks:
+  - type: text
+    text: |
+      Eine Tasche hält still, und du darfst sie drehen. Eine Person, die jemand in einem Gewimmel sucht, etwa auf dem
+      Schulfest, sieht man oft nur kurz und von Weitem.
   - type: section
     id: einstieg
     title: Wer ist gemeint?
@@ -31,28 +35,20 @@ blocks:
         explanation: Man beschreibt, was man sehen kann.
   - type: section
     id: regel
-    title: Geordnet und ohne Urteil
+    title: "Was man beim Suchen sieht"
     blocks:
       - type: text
         text: |
-          Beschreibe Personen in einer festen Reihenfolge: erst den **Gesamteindruck** (etwa: ein Mädchen, ungefähr
-          zehn Jahre alt, klein, mit roter Jacke), dann den **Kopf** (Haare, Brille, Mütze), dann die **Kleidung** und zuletzt **Gegenstände** und Besonderheiten. Schreib
-          im Präsens, ohne Meinung und ohne Vermutung über den Charakter.
-      - type: table
-        caption: Meinung oder Beobachtung?
-        header: [Meinung, Beobachtung]
-        rows:
-          - ["„coole Jacke“", "„gelbe Jacke“"]
-          - ["„sieht nett aus“", "„lächelt“"]
-          - ["„hübsche Haare“", "„braune, kurze Haare“"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Schreib nur, was man sehen kann. Erst der Gesamteindruck, dann von oben nach unten.
+          Nur die erste Beschreibung nennt Dinge, die man auf dem Schulfest sehen kann. „Sympathisch“ oder „isst gern Pizza“
+          steht niemandem ins Gesicht geschrieben, und eine Vermutung kann falsch sein. Darum gilt wie bei Gegenständen:
+          sachlich, genau, im Präsens. „Coole Jacke“ wird zu „gelbe Jacke“, „sieht nett aus“ zu „lächelt“.
 
-              Typischer Fehler: Du schreibst, was du über die Person denkst.
+          Auch hier geht es vom Ganzen zum Einzelnen, in fester Folge. Zuerst der **Gesamteindruck**, den man schon von Weitem
+          hat (etwa: ein Mädchen, ungefähr zehn Jahre alt, klein, mit roter Jacke). Dann der **Kopf** mit Haaren, Brille und
+          Mütze, dann die **Kleidung**, zuletzt **Gegenstände** und Besonderheiten. Wer so liest, sortiert erst grob aus und
+          schaut dann genauer hin.
+
+          **Merke: Schreib, was du siehst, nicht, was du daraus schließt.**
   - type: section
     id: uebung
     title: Übungen
@@ -172,7 +168,7 @@ blocks:
         explanation: "Schreib, was man sieht, nicht, was du daraus schließt."
   - type: section
     id: schreiben
-    title: Du beschreibst
+    title: "Du beschreibst"
     blocks:
       - type: vue-component
         id: person-zeichnung
@@ -192,15 +188,27 @@ blocks:
       - type: open-task
         id: person-eigener
         task: |
-          Beschreibe das Kind auf der Zeichnung in vier bis sechs Sätzen, damit man es auf dem Schulfest findet.
+          Das Kind auf der Zeichnung hat beim Schulfest seinen Schlüssel liegen lassen. Frau Lang an der Kasse soll es
+          ansprechen. Am Eingang stehen noch zwei Kinder mit gelber Jacke: Eines trägt einen braunen Hut, eines hat keine Brille.
+          Ben hat ihr aufgeschrieben: „Ein nettes Kind mit cooler Jacke, das wohl gern draußen ist.“
+
+          1. Warum findet Frau Lang das Kind mit Bens Satz nicht? Schreib einen Satz.
+          2. Beschreib das Kind in vier bis sechs Sätzen.
         answer: [text, photo]
         points:
-          - {
-              text: "Gesamteindruck, Kopf, Kleidung, Gegenstände in dieser Reihenfolge.",
-              source: /beschreiben/person/#regel,
-            }
-          - { text: "Nur Beobachtungen, keine Meinung.", source: /beschreiben/person/#regel }
-          - { text: "Alles im Präsens.", source: /beschreiben/gegenstand/#regel }
+          - text: |-
+              Bens Satz passt auf alle drei Kinder, denn „nett“, „cool“ und „wohl gern draußen“ kann Frau Lang nicht sehen.
+            source: /beschreiben/person/#regel
+          - text: |-
+              Die graue Mütze und die Brille stehen drin: Sie unterscheiden das Kind von den beiden anderen.
+            source: /beschreiben/person/#regel
+          - text: |-
+              Zuerst kommt der Gesamteindruck mit der gelben Jacke, dann der Kopf mit schwarzen Haaren, Brille und Mütze.
+            source: /beschreiben/person/#regel
+          - text: |-
+              Dann folgen die blaue Hose und der blaue Regenschirm.
+            source: /beschreiben/person/#regel
         solution: |
-          Gesucht wird ein Kind mit gelber Jacke. Es hat schwarze Haare, trägt eine Brille und eine graue Mütze. Zur
-          gelben Jacke trägt es eine blaue Hose. In der Hand hält es einen blauen Regenschirm.
+          1. Bens Satz nennt nichts, was die drei Kinder unterscheidet.
+          2. Gesucht wird ein Kind mit gelber Jacke. Es hat schwarze Haare und trägt eine Brille und eine graue Mütze. Seine
+          Hose ist blau. In der Hand hält es einen blauen Regenschirm.

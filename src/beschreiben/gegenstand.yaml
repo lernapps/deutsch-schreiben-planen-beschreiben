@@ -6,6 +6,11 @@ scope: |
   Die Kinder beschreiben Gegenstände sachlich und im Präsens, vom Ganzen zu den Einzelheiten, mit treffenden
   Adjektiven, sodass man den Gegenstand wiedererkennt.
 blocks:
+  - type: text
+    text: |
+      Bis jetzt ging es darum, wie jeder Text entsteht. Nun kommen drei Arten von Texten: beschreiben, anleiten, berichten.
+      Zuerst das Beschreiben. Du brauchst es, wenn etwas weg ist: Wer es sucht oder gefunden hat, muss es erkennen, ohne es
+      je bei dir gesehen zu haben.
   - type: section
     id: einstieg
     title: Im Fundbüro
@@ -31,33 +36,20 @@ blocks:
         explanation: Eine Beschreibung nennt Merkmale, die man sehen kann.
   - type: section
     id: regel
-    title: Sachlich, genau, vom Ganzen zum Einzelnen
+    title: "Woran man eine Sache wiedererkennt"
     blocks:
       - type: text
         text: |
-          Du beschreibst **sachlich** (keine Meinung), **genau** (mit treffenden Adjektiven und Zahlen) und im
-          **Präsens** (Gegenwart). Du beginnst beim **Ganzen** und gehst zu den **Einzelheiten**.
-      - type: table
-        caption: Wertend, ungenau, genau
-        header: [So nicht, So besser]
-        rows:
-          - ["„eine tolle Farbe“", "„blau“"]
-          - ["„so ein Ding an der Seite“", "„ein Stern als Anhänger“"]
-          - ["„ein paar Fächer“", "„zwei Außentaschen“"]
-      - type: example
-        title: Vom Ganzen zum Einzelnen
-        blocks:
-          - type: text
-            text: |
-              „Die Tasche ist ein blauer Rucksack. Vorn hat sie zwei Außentaschen. Rechts hängt ein Stern.“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Erst das Ganze, dann die Teile. Schreib, was man sehen kann.
+          Nur eine der vier Meldungen nennt Dinge, die man im Fundbüro **sehen** und prüfen kann: die Farbe, die Zahl der
+          Außentaschen, den Anhänger. „Schön“ und „praktisch“ sind Jonas’ Meinung, die man der Tasche nicht ansieht. Darum
+          schreibst du beim Beschreiben **sachlich**, also ohne Meinung, und **genau**, mit treffenden Wörtern und Zahlen: nicht
+          „ein paar Fächer“, sondern „zwei Außentaschen“.
 
-              Typischer Fehler: „schön“ beschreibt nichts.
+          Du beginnst beim **Ganzen** und gehst dann zu den **Einzelheiten**. So weiß der Leser zuerst, wonach er greifen soll:
+          „Die Tasche ist ein blauer Rucksack. Vorn hat sie zwei Außentaschen. Rechts hängt ein Stern.“ Weil die Sache jetzt so
+          aussieht, stehen die Sätze im **Präsens**.
+
+          **Merke: Schreib nur, was ein Fremder an der Sache selbst nachprüfen kann.**
   - type: section
     id: uebung
     title: Übungen
@@ -157,8 +149,11 @@ blocks:
         explanation: "Probe: Kann ein Fremder es am Gegenstand nachprüfen?"
   - type: section
     id: schreiben
-    title: Du beschreibst
+    title: "Du beschreibst"
     blocks:
+      - type: text
+        text: |
+          Für solche Texte kommt die fünfte Frage zur Checkliste:
       - type: vue-component
         id: gegenstand-liste
         component: ChecklisteAnzeige
@@ -183,13 +178,28 @@ blocks:
       - type: open-task
         id: gegenstand-fundmeldung
         task: |
-          Diese Tasche ist im Fundbüro abgegeben worden. Schreib eine Fundmeldung von drei bis fünf Sätzen, damit die
-          Besitzerin oder der Besitzer sie erkennt.
+          Die Tasche auf der Zeichnung gehört dir, und sie ist weg. Die Hausmeisterin, Frau Otto, hat im Fundbüro zwei, die ihr
+          ähnlich sehen:
+
+          - **Tasche A:** grün, drei Außentaschen, Anhänger Ball
+          - **Tasche B:** grün, zwei Außentaschen, Anhänger Herz
+
+          Schreib Frau Otto eine Suchmeldung von drei bis fünf Sätzen, sodass sie weiß: Keine der beiden ist deine, und woran
+          sie deine erkennt.
         answer: [text, photo]
         points:
-          - { text: "Zuerst das Ganze, dann die Einzelheiten.", source: /beschreiben/gegenstand/#regel }
-          - { text: "Farbe, Zahl der Außentaschen und Anhänger sind genannt.", source: /beschreiben/gegenstand/#regel }
-          - { text: "Sachlich, ohne Meinung, im Präsens.", source: /beschreiben/gegenstand/#regel }
+          - text: |-
+              Zuerst steht das Ganze: Ich suche eine grüne Tasche.
+            source: /beschreiben/gegenstand/#regel
+          - text: |-
+              „Drei Außentaschen“ steht drin: Daran unterscheidet Frau Otto meine Tasche von Tasche B.
+            source: /beschreiben/gegenstand/#regel
+          - text: |-
+              „Anhänger in Form eines Herzens, rechts“ steht drin: Daran unterscheidet sie meine Tasche von Tasche A.
+            source: /beschreiben/gegenstand/#regel
+          - text: |-
+              Kein Satz sagt nur, wie ich die Tasche finde, etwa „meine Lieblingstasche“: Daran erkennt Frau Otto nichts.
+            source: /beschreiben/gegenstand/#regel
         solution: |
-          Gefunden: eine grüne Tasche mit einem Tragegriff. Vorn hat sie drei kleine Außentaschen. Rechts hängt ein
-          Anhänger in Form eines Herzens. Wer sie vermisst, meldet sich im Fundbüro.
+          Sehr geehrte Frau Otto, ich suche meine grüne Tasche. Sie hat vorn drei Außentaschen. Rechts hängt ein Anhänger in
+          Form eines Herzens. Die beiden Taschen im Fundbüro sind also nicht meine. Viele Grüße, Jonas

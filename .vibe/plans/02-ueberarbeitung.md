@@ -149,8 +149,8 @@ page, which a link. -->
 - [x] plan/sammeln, plan/schreibplan (schreibplan) nach Nachtrag 7; kein Sub-Agent
 - [x] rechner/gliedern, rechner/formatieren (textverarbeitung) nach Nachtrag 7; kein Sub-Agent
 - [x] ueberarbeiten/checkliste, ueberarbeiten/von-anderen (texte-ueberarbeiten) nach Nachtrag 7; kein Sub-Agent
-- [ ] beschreiben/gegenstand (gegenstand-beschreiben) nach Nachtrag 7; kein Sub-Agent
-- [ ] beschreiben/person (personenbeschreibung) nach Nachtrag 7; kein Sub-Agent
+- [x] beschreiben/gegenstand (gegenstand-beschreiben) nach Nachtrag 7; kein Sub-Agent
+- [x] beschreiben/person (personenbeschreibung) nach Nachtrag 7; kein Sub-Agent
 - [ ] anleiten/weg mit eigenem Stadtplan (wegbeschreibung) nach Nachtrag 7; kein Sub-Agent
 - [ ] anleiten/vorgang (vorgangsbeschreibung) nach Nachtrag 7; kein Sub-Agent
 - [ ] berichten/das-brauchst-du, w-fragen, sachlich (bericht) nach Nachtrag 7; kein Sub-Agent
