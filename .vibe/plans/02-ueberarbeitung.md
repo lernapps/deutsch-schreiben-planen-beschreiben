@@ -155,10 +155,10 @@ page, which a link. -->
 - [x] anleiten/vorgang (vorgangsbeschreibung) nach Nachtrag 7; kein Sub-Agent
 - [x] berichten/das-brauchst-du, w-fragen, sachlich (bericht) nach Nachtrag 7; kein Sub-Agent
 <!-- tasks: slices (9 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: übernimmt der Fable-Prüfer nach dem Bau (Vorgabe Auftrag, Schritt 6)) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: übernimmt der Fable-Prüfer über alle geänderten Seiten (Vorgabe Auftrag, Schritt 6)) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] (skipped: übernimmt der Fable-Prüfer, Fachlichkeit (Vorgabe Auftrag, Schritt 6)) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
