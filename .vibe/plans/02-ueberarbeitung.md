@@ -146,7 +146,7 @@ page, which a link. -->
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite ziel/wer-liest und ziel/passend-schreiben (schreibziel-und-adressat) nach Nachtrag 7; kein Sub-Agent
-- [ ] plan/sammeln, plan/schreibplan (schreibplan) nach Nachtrag 7; kein Sub-Agent
+- [x] plan/sammeln, plan/schreibplan (schreibplan) nach Nachtrag 7; kein Sub-Agent
 - [ ] rechner/gliedern, rechner/formatieren (textverarbeitung) nach Nachtrag 7; kein Sub-Agent
 - [ ] ueberarbeiten/checkliste, ueberarbeiten/von-anderen (texte-ueberarbeiten) nach Nachtrag 7; kein Sub-Agent
 - [ ] beschreiben/gegenstand (gegenstand-beschreiben) nach Nachtrag 7; kein Sub-Agent
