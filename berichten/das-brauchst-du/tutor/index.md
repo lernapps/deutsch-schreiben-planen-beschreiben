@@ -51,6 +51,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Präsens und Präteritum auf dem Zeitstrahl wiederholen.
 
+Du kannst jetzt beschreiben und anleiten. Als Nächstes **berichtest** du: Du sagst jemandem, der nicht dabei war,
+was geschehen ist. Weil es dann schon vorbei ist, brauchst du die Zeitform der Vergangenheit. Die frischst du hier auf.
+
 ### Jetzt oder vorher?
 
 Das **Präsens** sagt, was jetzt ist oder immer gilt: „Ich laufe.“ Das **Präteritum** erzählt, was vorher war:

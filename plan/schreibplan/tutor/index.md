@@ -49,6 +49,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ideen in eine Reihenfolge mit Anfang, Mitte und Schluss bringen.
 
+Deine Mindmap sagt, **was** in den Text kommt. Sie sagt noch nicht, **in welcher Reihenfolge**. Wer deinen Text liest,
+kann nicht zurückfragen, was zuerst war.
+
 ### Ein Text springt hin und her
 
 Anton hat geschrieben: „Wir haben eine Fuchsspur gesehen. Am Abend waren wir zu Hause. Morgens fuhren wir mit
@@ -56,24 +59,20 @@ dem Bus los. Die Spur führte zum Bach. Im Bus haben wir gesungen.“
 
 - Aufgabe `plan-einstieg` (unten)
 
-### Anfang, Mitte, Schluss
+### Warum der Leser eine Reihenfolge braucht
 
-Nach dem Sammeln ordnest du die Ideen. Dein **Schreibplan** hat drei Teile. Du schreibst nur Stichworte, noch
-keine ganzen Sätze.
+Bei Anton sind die Sätze richtig, aber der Leser springt mit: erst die Fuchsspur, dann der Abend, dann die Busfahrt.
+Er muss selbst zusammensetzen, was wann war. Ein **Schreibplan** verhindert das, bevor der erste Satz steht. Er hat
+drei Teile. Im **Anfang** erfährt der Leser, wer, wann und wohin, denn ohne das versteht er den Rest nicht. In der
+**Mitte** folgt das Wichtigste der Reihe nach. Der **Schluss** sagt, wie es endet.
+
+Für die Reihenfolge nimmst du die **Zeit**, wenn etwas nacheinander geschah. Geschah nichts nacheinander, etwa bei
+der Beschreibung eines Raums, ordnest du nach **Gruppen** oder einen Weg entlang. In den Plan kommen nur
+**Stichworte**: „Rückfahrt, Lied im Bus“. Ganze Sätze schreibst du erst später.
+
+**Merke: Plane so, dass der Leser nie zurückspringen muss.**
 
 - **Schreibplan**: Ein Schreibplan hält in Stichworten fest, was du in welcher Reihenfolge schreibst.
-
-Der Plan für den Ausflug in den Wald:
-- Teil | Was steht darin | Stichworte
-- Anfang | wer, wann, wohin | Klasse, Dienstag, Waldausflug
-- Mitte | das Wichtigste, der Reihe nach | Busfahrt – Fuchsspur – Picknick
-- Schluss | wie es endet | Rückfahrt, Fazit
-
-**Merke: Merke**
-
-Ordne nach der Zeit oder nach Gruppen. Schreib dann deinen Text Punkt für Punkt nach dem Plan.
-
-Typischer Fehler: Du schreibst ganze Sätze in den Plan und hast damit schon den Text geschrieben.
 
 ### Übungen
 
@@ -89,7 +88,7 @@ Typischer Fehler: Du schreibst ganze Sätze in den Plan und hast damit schon den
 
 ### Du planst
 
-Die zweite Frage der Checkliste prüft, ob dein Text deinem Plan folgt.
+Zur ersten Frage kommt die zweite. Du brauchst sie, sobald du nach deinem Plan schreibst.
 
 Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu? 2. Folgt mein Text meinem Plan, mit Anfang, Mitte und Schluss?
 
@@ -153,8 +152,7 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
   - Nr. 21: Das ist der Schreibplan für die Einladung zum Klassenfest. Die Punkte sind durcheinander. - Grüße und Namen. - Anrede und wer einlädt. - Bitte um Antwort bis Freitag. - Datum, Uhrzeit und Ort. - Was es beim Fest gibt. → Lösung: 1. Anrede und wer einlädt. 2. Datum, Uhrzeit und Ort. 3. Was es beim Fest gibt. 4. Bitte um Antwort bis Freitag. 5. Grüße und Namen.
   - Nr. 22: Das ist der Schreibplan für den Bericht über den Waldausflug. Die Punkte sind durcheinander. - Der Weg mit dem Bus zum Wald. - Das Picknick nach der Suche. - Wie die Klasse heimkam und was sie mitnahm. - Die Suche nach Tierspuren. - Wann und wohin die Klasse ging. → Lösung: 1. Wann und wohin die Klasse ging. 2. Der Weg mit dem Bus zum Wald. 3. Die Suche nach Tierspuren. 4. Das Picknick nach der Suche. 5. Wie die Klasse heimkam und was sie mitnahm.
   - Nr. 23: Das ist der Schreibplan für den Bericht über den Waldausflug. Die Punkte sind durcheinander. - Die Suche nach Tierspuren. - Das Picknick nach der Suche. - Wann und wohin die Klasse ging. - Der Weg mit dem Bus zum Wald. - Wie die Klasse heimkam und was sie mitnahm. → Lösung: 1. Wann und wohin die Klasse ging. 2. Der Weg mit dem Bus zum Wald. 3. Die Suche nach Tierspuren. 4. Das Picknick nach der Suche. 5. Wie die Klasse heimkam und was sie mitnahm.
-  - Nr. 24: Das ist der Schreibplan für die Einladung zum Klassenfest. Die Punkte sind durcheinander. - Was es beim Fest gibt. - Datum, Uhrzeit und Ort. - Bitte um Antwort bis Freitag. - Grüße und Namen. - Anrede und wer einlädt. → Lösung: 1. Anrede und wer einlädt. 2. Was es beim Fest gibt. 3. Datum, Uhrzeit und Ort. 4. Bitte um Antwort bis Freitag. 5. Grüße und Namen.
-- Hier stehen die Nummern 1 bis 24 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 23 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe plan-teile
 
@@ -187,8 +185,7 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
   - Nr. 20: Ihr berichtet den Eltern vom Besuch in der Feuerwache. Ordne die Stichworte. Anfang · Mitte · Schluss - Rundgang durch die Fahrzeughalle - Klasse, Donnerstagvormittag, Feuerwache - Fazit: Notrufnummer 112 kennt jetzt jeder - Vorher: Thema Feuer im Unterricht - Unser Wunsch: das Löschfahrzeug sehen - Heimweg, Dank an die Feuerwache → Lösung: - Rundgang durch die Fahrzeughalle → Mitte - Klasse, Donnerstagvormittag, Feuerwache → Anfang - Fazit: Notrufnummer 112 kennt jetzt jeder → Schluss - Vorher: Thema Feuer im Unterricht → Anfang - Unser Wunsch: das Löschfahrzeug sehen → Anfang - Heimweg, Dank an die Feuerwache → Schluss
   - Nr. 21: Ihr berichtet den Eltern vom Besuch in der Feuerwache. Ordne die Stichworte. Anfang · Mitte · Schluss - Klasse, Donnerstagvormittag, Feuerwache - Unser Wunsch: das Löschfahrzeug sehen - Heimweg, Dank an die Feuerwache - Fragen an die Feuerwehrfrau - Rundgang durch die Fahrzeughalle - Fazit: Notrufnummer 112 kennt jetzt jeder → Lösung: - Klasse, Donnerstagvormittag, Feuerwache → Anfang - Unser Wunsch: das Löschfahrzeug sehen → Anfang - Heimweg, Dank an die Feuerwache → Schluss - Fragen an die Feuerwehrfrau → Mitte - Rundgang durch die Fahrzeughalle → Mitte - Fazit: Notrufnummer 112 kennt jetzt jeder → Schluss
   - Nr. 22: Ihr berichtet den Eltern vom Besuch in der Feuerwache. Ordne die Stichworte. Anfang · Mitte · Schluss - Heimweg, Dank an die Feuerwache - Klasse, Donnerstagvormittag, Feuerwache - Rundgang durch die Fahrzeughalle - Fragen an die Feuerwehrfrau - Übung mit dem Wasserschlauch - Unser Wunsch: das Löschfahrzeug sehen → Lösung: - Heimweg, Dank an die Feuerwache → Schluss - Klasse, Donnerstagvormittag, Feuerwache → Anfang - Rundgang durch die Fahrzeughalle → Mitte - Fragen an die Feuerwehrfrau → Mitte - Übung mit dem Wasserschlauch → Mitte - Unser Wunsch: das Löschfahrzeug sehen → Anfang
-  - Nr. 23: Ihr berichtet den Eltern vom Besuch in der Feuerwache. Ordne die Stichworte. Anfang · Mitte · Schluss - Rundgang durch die Fahrzeughalle - Vorher: Thema Feuer im Unterricht - Fazit: Notrufnummer 112 kennt jetzt jeder - Unser Wunsch: das Löschfahrzeug sehen - Übung mit dem Wasserschlauch - Heimweg, Dank an die Feuerwache → Lösung: - Rundgang durch die Fahrzeughalle → Mitte - Vorher: Thema Feuer im Unterricht → Anfang - Fazit: Notrufnummer 112 kennt jetzt jeder → Schluss - Unser Wunsch: das Löschfahrzeug sehen → Anfang - Übung mit dem Wasserschlauch → Mitte - Heimweg, Dank an die Feuerwache → Schluss
-- Hier stehen die Nummern 1 bis 23 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 22 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe plan-fahrplan
 
@@ -239,13 +236,13 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und pa
 
 ### Aufgabe plan-eigener
 
-- Aufgabe: Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Stell dir vor, du hast dir diese Notizen gemacht: *Picknick · neue Jacke · zurück um 14 Uhr · Regenschauer · Treffpunkt Schule, 8 Uhr · Unterstand · Wanderweg am Bach*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die Eltern nicht brauchen.
+- Aufgabe: Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Du hast dir gemerkt: „Am Dienstag trafen wir uns um 8 Uhr an der Schule. Wir liefen am Bach entlang. Dann kam ein Schauer, und wir stellten uns unter. Als es aufhörte, gab es Picknick. Um 14 Uhr waren wir zurück.“ Ben hat daraus diesen Plan gemacht: - **Anfang:** Tschüss, bis bald - **Mitte:** Picknick, meine neue Jacke, Treffpunkt 8 Uhr, Unterstand, Weg am Bach, Regenschauer - **Schluss:** Wir waren beim Wandertag Schreib den Plan richtig. Begründe zwei Stellen, die du geändert hast.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Plan hat Anfang, Mitte und Schluss. Quelle: [/plan/schreibplan/#regel](../../../plan/schreibplan/#regel)
-  - P2 (Inhalt) Die Punkte stehen in einer sinnvollen Reihenfolge. Quelle: [/plan/schreibplan/#regel](../../../plan/schreibplan/#regel)
-  - P3 (Inhalt) Was nicht zum Ziel passt, ist gestrichen. Quelle: [/plan/sammeln/#regel](../../../plan/sammeln/#regel)
-  - P4 (Form) Der Plan hat Stichworte, keine ganzen Sätze.
-- Musterantwort: **Anfang:** Wandertag, 8 Uhr, Treffpunkt Schule **Mitte:** Weg am Bach – Regenschauer – Unterstand – Picknick **Schluss:** 14 Uhr zurück *Gestrichen:* die neue Jacke. Sie sagt den Eltern nichts über den Wandertag.
+  - P1 (Inhalt) Im Anfang stehen Wandertag, Dienstag, 8 Uhr, Schule: Das müssen die Eltern zuerst wissen. Quelle: [/plan/schreibplan/#regel](../../../plan/schreibplan/#regel)
+  - P2 (Inhalt) In der Mitte steht: Weg am Bach, Regenschauer, Unterstand, Picknick. Picknick gab es erst nach dem Regen. Quelle: [/plan/schreibplan/#regel](../../../plan/schreibplan/#regel)
+  - P3 (Inhalt) Im Schluss steht die Rückkehr um 14 Uhr, die bei Ben ganz fehlt. Quelle: [/plan/schreibplan/#regel](../../../plan/schreibplan/#regel)
+  - P4 (Inhalt) Die neue Jacke ist gestrichen, weil sie den Eltern nichts über den Wandertag sagt. Quelle: [/plan/sammeln/#regel](../../../plan/sammeln/#regel)
+- Musterantwort: **Anfang:** Wandertag, Dienstag, 8 Uhr, Treffpunkt Schule **Mitte:** Weg am Bach, Regenschauer, Unterstand, Picknick **Schluss:** 14 Uhr zurück Der Treffpunkt gehört an den Anfang, weil damit der Tag beginnt. Das Picknick steht am Ende der Mitte, weil wir erst nach dem Regen gegessen haben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#plan-eigener](../?via=tutor#plan-eigener)

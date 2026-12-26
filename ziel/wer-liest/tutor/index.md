@@ -49,6 +49,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Vor dem Schreiben klären, wer liest und was der Leser danach wissen oder tun soll.
 
+Du schreibst eine Nachricht, und niemand tut, was du wolltest. Oft liegt das nicht an der Rechtschreibung. Beim
+Schreiben war nicht klar, **wer** liest und **was** dann passieren soll. Wie du das klärst, probierst du hier an einem
+Hamster aus.
+
 ### Krümel braucht ein Zuhause
 
 Die Ferien beginnen. Der Klassenhamster Krümel braucht zwei Wochen lang ein Zuhause. Die Klasse möchte, dass
@@ -56,38 +60,22 @@ Eltern ihn aufnehmen. Vier Nachrichten stehen zur Wahl.
 
 - Aufgabe `wer-liest-kruemel` (unten)
 
-### Die erste Station
+### Warum nur eine Nachricht hilft
 
-Jeder Text hat einen Leser. Beim Schreiben heißt er **Adressat**. Bevor du schreibst, stellst du dir zwei
-Fragen: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Die Antwort auf die zweite
-Frage ist dein **Ziel**.
+Die drei anderen Nachrichten sind freundlich, und trotzdem bekommt Krümel damit kein Zuhause: Einmal lesen
+Kinder, die nicht entscheiden dürfen, einmal fehlt die Bitte, einmal erfahren die Eltern nur, was er frisst.
+
+Darum fragst du vor dem Schreiben zweierlei. **Wer liest das?** Diese Person heißt **Adressat**. Und: **Was soll
+sie danach wissen oder tun?** Das ist dein **Ziel**: informieren, anleiten, um etwas bitten oder unterhalten.
+„Der Ausflug endet um 15 Uhr“ informiert die Eltern, „Bitte holen Sie uns ab“ bittet sie.
+
+**Merke: Schreib erst, wenn du weißt, wer liest und was er danach wissen oder tun soll.**
 
 - **Adressat**: Der Adressat ist die Person oder Gruppe, für die du schreibst.
 
-So sieht das am Schreibfahrplan aus. Oben steht der Auftrag: der **Anlass** (warum man schreibt), der
-**Adressat** und die **Schreibform** (welche Art Text). Das Ziel steckt hier in der Schreibform: eine Bitte.
-Dieser Plan vom Auftrag bis zum fertigen Text heißt **Schreibfahrplan**. Darunter stehen seine vier Stationen. Du bist an Station 1, die anderen lernst du später.
+Das ist die erste von vier Stationen im **Schreibfahrplan**:
 
 Interaktiv: Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten. Hier bist du an Station 1: Für wen schreibe ich, und wozu?
-
-Welches Ziel kann ein Text haben?:
-- Ziel | Der Leser soll …
-- informieren | etwas wissen.
-- anleiten | etwas nachmachen können.
-- um etwas bitten | etwas für dich tun.
-- unterhalten | Spaß haben oder staunen.
-
-**Beispiel: Ein Leser, zwei Ziele**
-
-An die Eltern: „Der Ausflug endet um 15 Uhr am Bahnhof.“ Das Ziel ist **informieren**.
-
-An dieselben Eltern: „Bitte holen Sie uns dort ab.“ Das Ziel ist **um etwas bitten**.
-
-**Merke: Merke**
-
-Kläre zuerst: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Schreib dann.
-
-Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein Leser weiß es nicht.
 
 ### Übungen
 
@@ -206,7 +194,7 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
   - ✓ Welches Tor Tim meint und bis wann es offen sein soll. – Ohne beides kann er die Bitte nicht erfüllen.
   - ✗ In welche Klasse Tim geht und wer seine Lehrerin ist. – Damit kann er nicht aufschließen.
   - ✗ Dass Tim sich schon jetzt herzlich für die Mühe bedankt. – Höflich, aber welches Tor?
-  - ✗ Dass Tim die Bitte selbst geschrieben und unterschrieben hat. – Der Name steht da. Es fehlt, was er tun soll.
+  - ✗ Dass Tim die Bitte selbst geschrieben und unterschrieben hat. – Der Name steht da. Es fehlt, welches Tor und bis wann.
 - Lösung: Welches Tor Tim meint und bis wann es offen sein soll.
 - Erklärung: Frag: Kann der Leser mit diesem Text handeln?
 - Link: [../?via=tutor#wer-liest-fehler](../?via=tutor#wer-liest-fehler)
@@ -229,7 +217,7 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 - Aufgabe: Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was schreibst du ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“ – Kürzer ist es nicht leichter: „ermittelt“ kennt er vielleicht nicht.
+  - ✗ „Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“ – Andere Wörter, aber nicht leichter: „ermittelt“ kennt er vielleicht nicht.
   - ✗ „Der Jüngste darf anfangen. Dann geht es reihum.“ – Leicht zu verstehen, aber es ist eine andere Regel.
   - ✓ „Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“ – Bekannte Wörter, und die Regel bleibt gleich.
   - ✗ „Würfelt aus, wer von euch der Startspieler ist.“ – „Würfelt aus“ ist genau das, was er nicht versteht.
@@ -239,11 +227,13 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 
 ### Aufgabe wer-liest-eigene
 
-- Aufgabe: Dein Fahrrad hat einen Platten, und du kommst deshalb später zum Treffen. Schreib eine kurze Nachricht an die Leiterin deiner Gruppe, Frau Kaya.
+- Aufgabe: Um 14:40 Uhr hat Tims Fahrrad einen Platten. Seine Wandergruppe fährt um **15:10 Uhr** mit dem Bus los, die Leiterin, Frau Kaya, wartet an der Haltestelle. Tim tippt: „Hallo, mein Rad ist kaputt. So ein Pech! Bis dann, Tim“ Tims Notizen: *zu Fuß erst um 15:25 an der Haltestelle · nächster Bus 15:40 Uhr, um 16 Uhr an der Waldhaltestelle · jemand muss mich dort abholen · neue Wanderschuhe* 1. Was kann Frau Kaya nach Tims Nachricht nicht entscheiden? Schreib einen Satz. 2. Schreib die Nachricht für Tim neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Anrede passt zu einer Erwachsenen. Quelle: [/ziel/passend-schreiben/#regel](../../../ziel/passend-schreiben/#regel)
-  - P2 (Inhalt) Frau Kaya erfährt, warum du später kommst und wann. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
-- Musterantwort: Liebe Frau Kaya, mein Fahrrad hat einen Platten. Ich komme deshalb erst um halb vier zum Treffen. Viele Grüße, Mia
+  - P1 (Inhalt) Frau Kaya erfährt, dass ich den Bus um 15:10 Uhr nicht schaffe und sie nicht auf mich warten soll. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+  - P2 (Inhalt) Sie erfährt, wie ich nachkomme: mit dem Bus um 15:40 Uhr, um 16 Uhr an der Waldhaltestelle. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+  - P3 (Inhalt) Ich bitte um etwas Bestimmtes: Jemand soll mich um 16 Uhr dort abholen. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+  - P4 (Inhalt) Die Wanderschuhe und „So ein Pech“ habe ich weggelassen, weil Frau Kaya damit nichts entscheiden kann. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+- Musterantwort: 1. Frau Kaya weiß nicht, ob sie mit der Gruppe warten soll. 2. „Sehr geehrte Frau Kaya, mein Fahrrad hat einen Platten, ich schaffe den Bus um 15:10 Uhr nicht. Bitte warten Sie nicht auf mich. Ich nehme den Bus um 15:40 Uhr und bin um 16 Uhr an der Waldhaltestelle. Kann mich dort jemand abholen? Viele Grüße, Tim“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#wer-liest-eigene](../?via=tutor#wer-liest-eigene)

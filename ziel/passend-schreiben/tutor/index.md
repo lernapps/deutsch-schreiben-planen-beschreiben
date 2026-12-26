@@ -49,36 +49,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Anrede, Wörter und Genauigkeit richten sich nach dem, der liest.
 
+Du weißt jetzt, wer liest und was dann passieren soll. Damit ist noch nicht entschieden, **wie** du es sagst. Eine
+Bitte, über die deine Freundin lacht, kann bei der Schulleitung schiefgehen.
+
 ### Wie fragt Lea Frau Demir?
 
 Lea möchte im Flur eine Wand für die Bilder der Klasse. Dafür muss die Schulleiterin, Frau Demir, Ja sagen.
 
 - Aufgabe `passend-einstieg` (unten)
 
-### So passt ein Text zum Leser
+### Der Leser bestimmt Anrede, Wörter und Inhalt
 
-Du schreibst für einen **Adressaten**. Nach ihm richten sich drei Dinge: die **Anrede**, die **Wörter** und die
-**Genauigkeit**.
+Lea will von Frau Demir ein Ja. „Hi“ und „okay“ klingen, als spräche Lea mit einer Freundin. Und eine höfliche
+Nachricht ohne Bitte oder ohne die Angabe, um welche Wand es geht, hilft Frau Demir auch nicht. Nach dem **Adressaten**
+richten sich also drei Dinge:
 
-Anrede und Wörter für drei Leser:
-- Leser | Anrede | So sprichst du
-- deine Freundin | Hallo Mia, | du; kurze Sätze, eure Wörter
-- eine erwachsene Person | Sehr geehrter Herr Kaya, | Sie, Ihnen; höflich und genau
-- ein jüngeres Kind | Hallo Ben, | du; bekannte Wörter, ein Schritt je Satz
+- Die **Anrede:** „Hallo Mia“ für die Freundin, „Sehr geehrter Herr Kaya“ für einen Erwachsenen, den du kaum kennst.
+- Die **Wörter:** Einem jüngeren Kind schreibst du Wörter, die es kennt, und einen Schritt je Satz.
+- Der **Inhalt:** Was der Leser braucht, um dein Ziel zu erfüllen, steht drin. Alles andere lenkt ihn ab.
+
+An Mia schreibst du: „Kommst du am Samstag? Bring was zu essen mit!“ An Herrn Kaya: „Kommen Sie am Samstag? Bitte
+bringen Sie etwas zu essen mit.“ Die Bitte ist dieselbe, nur der Leser ist ein anderer.
+
+**Merke: Stell dir beim Lesen deines Satzes vor, du wärst der Adressat.**
 
 - **Höflichkeitsanrede**: Wenn du „Sie“ zu einer erwachsenen Person sagst, schreibst du „Sie“, „Ihr“ und „Ihnen“ groß.
-
-**Beispiel: Dieselbe Bitte zweimal**
-
-An Mia: „Kommst du am Samstag? Bring was zu essen mit!“
-
-An Herrn Kaya: „Kommen Sie am Samstag? Bitte bringen Sie etwas zu essen mit.“
-
-**Merke: Merke**
-
-Passt die Anrede? Versteht der Leser jedes Wort? Steht da alles, was er braucht, und nichts Überflüssiges?
-
-Typischer Fehler: Du schreibst jedem gleich, so wie du sprichst.
 
 ### Übungen
 
@@ -92,7 +87,8 @@ Typischer Fehler: Du schreibst jedem gleich, so wie du sprichst.
 
 ### Du schreibst
 
-Die Schreib-Checkliste wächst mit jedem Kapitel. Hier ist die erste Frage. Prüfe damit deine eigene Bitte.
+Ab jetzt sammelst du Fragen, mit denen du deine eigenen Texte prüfst. Jedes Kapitel bringt eine dazu. Prüfe mit der
+ersten deine Bitte.
 
 Interaktiv: Die erste Frage der Checkliste: Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu?
 
@@ -126,17 +122,17 @@ Interaktiv: Die erste Frage der Checkliste: Weiß ich, für wen und wozu ich sch
 ```
 Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 1 | deine Freundin Mia | verabreden | Kommst du morgen um drei zu mir? | Unter Freundinnen ist „kommst du“ in Ordnung. | Tag, Zeit und Ort stehen da. | Jedes Wort ist leicht. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | passt | zu locker | es fehlt etwas | zu schwer zu verstehen
-2 | die Schulleiterin Frau Demir | um einen Raum bitten | Ey, können wir am Freitag um 14 Uhr den Musikraum kriegen? | „Ey“ und „kriegen“ sagt man unter Freunden, nicht zur Schulleiterin. | Jedes Wort ist leicht zu verstehen. Schau auf den Ton. | Es wird um einen Raum gebeten. Schau zuerst auf den Ton. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | zu schwer zu verstehen | es fehlt etwas
-3 | ein Kind aus der ersten Klasse | den Weg zur Bücherei erklären | Frequentiere die Bibliothek über den westlichen Seitentrakt. | Würde ein Erstklässler „frequentiere“ verstehen? | Der Satz klingt sogar sehr förmlich. Schau auf die Wörter. | Ein Weg steht da. Schau auf die Wörter. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu schwer zu verstehen | passt | zu locker | es fehlt etwas
+2 | die Schulleiterin Frau Demir | um einen Raum bitten | Ey, können wir am Freitag um 14 Uhr den Musikraum kriegen? | „Ey“ und „kriegen“ sagt man unter Freunden, nicht zur Schulleiterin. | Jedes Wort ist leicht zu verstehen. Würdest du so mit diesem Leser sprechen? | Es wird um einen Raum gebeten. Würdest du so mit diesem Leser sprechen? | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | zu schwer zu verstehen | es fehlt etwas
+3 | ein Kind aus der ersten Klasse | den Weg zur Bücherei erklären | Frequentiere die Bibliothek über den westlichen Seitentrakt. | Würde ein Erstklässler „frequentiere“ verstehen? | Der Satz klingt sogar sehr förmlich. Würde dieser Leser jedes Wort kennen? | Ein Weg steht da. Würde dieser Leser jedes Wort kennen? | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu schwer zu verstehen | passt | zu locker | es fehlt etwas
 4 | ein neues Kind in der Klasse | die Pausenregel erklären | Die Pausenaufsicht sanktioniert das Verlassen des Areals. | Versteht ein neues Kind „sanktioniert“ und „Areal“? | Der Satz klingt sehr amtlich, nicht locker. | Zuerst müsste das Kind die Wörter verstehen. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu schwer zu verstehen | passt | zu locker | es fehlt etwas
 5 | die Bäckerin Frau Otto | Brötchen bestellen | Könnten Sie uns bitte 30 Brötchen liefern? | Wann und wohin sollen die Brötchen kommen? | „Bitte“ und „Sie“ sind höflich. | Die Wörter sind leicht. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
-6 | der Hausmeister Herr Yilmaz | um Hilfe beim Aufbau bitten | Los, helfen Sie mal am Freitag um acht in der Aula mit den Bänken, ist ja wohl nicht so schwer. | Würdest du Herrn Yilmaz so um Hilfe bitten? | Tag, Zeit und Ort stehen da. Schau, wie der Satz klingt. | Die Wörter sind leicht. Der Ton stimmt nicht. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
+6 | der Hausmeister Herr Yilmaz | um Hilfe beim Aufbau bitten | Los, helfen Sie mal am Freitag um acht in der Aula mit den Bänken, ist ja wohl nicht so schwer. | Würdest du Herrn Yilmaz so um Hilfe bitten? | Tag, Zeit und Ort stehen da. Schau, wie der Satz klingt. | Die Wörter sind leicht. Würdest du so mit diesem Leser sprechen? | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
 7 | ein Kind aus der ersten Klasse | den Weg zur Bücherei erklären | Geh die Treppe hoch. Dann die erste Tür links. | Kurze Sätze mit „du“ sind für ein Kind genau richtig. | Treppe, Tür und Richtung stehen da. | Treppe, Tür, links: Das kennt ein Erstklässler. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | passt | zu locker | es fehlt etwas | zu schwer zu verstehen
-8 | die Eltern | über den Ausflug informieren | Leute, der Bus kommt um fünf, checkt das mal. | „Leute“ und „checkt das mal“ sagt man nicht zu Eltern. | Die Uhrzeit steht da. Schau zuerst auf den Ton. | Die Wörter sind leicht, nur zu locker. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
+8 | die Eltern | über den Ausflug informieren | Leute, der Bus kommt um fünf, checkt das mal. | „Leute“ und „checkt das mal“ sagt man nicht zu Eltern. | Die Uhrzeit steht da. Würdest du so mit diesem Leser sprechen? | Die Wörter sind leicht, nur zu locker. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu locker | passt | es fehlt etwas | zu schwer zu verstehen
 9 | die Eltern | zum Fest einladen | Am Samstag um 15 Uhr feiern wir in der Aula ein Fest, kommen Sie vorbei! | „Kommen Sie vorbei“ ist eine freundliche Einladung. | Tag, Uhrzeit, Ort und Bitte stehen da. | Alle Wörter sind bekannt. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | passt | zu locker | es fehlt etwas | zu schwer zu verstehen
 10 | deine Freundin Mia | verabreden | Die Terminierung unserer Zusammenkunft obliegt dir. | So spricht niemand mit einer Freundin. | Im Gegenteil: Der Satz ist viel zu förmlich. | Das Problem sind hier zuerst die Wörter und die Anrede. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | zu schwer zu verstehen | passt | zu locker | es fehlt etwas
 11 | die Schulleiterin Frau Demir | um einen Raum bitten | Dürfen wir am Freitag von 14 bis 16 Uhr den Musikraum für die Probe nutzen? | Der Satz ist höflich. „Dürfen wir …?“ passt zu einer Schulleiterin. | Alle Wörter sind bekannt. | Tag, Zeit, Raum und Zweck stehen da. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | passt | zu locker | zu schwer zu verstehen | es fehlt etwas
-12 | die Eltern | zum Fest einladen | Wir feiern ein Fest und würden uns freuen. | Würdest du wissen, wann und wo du hinkommen sollst? | Der Ton ist freundlich. Such nach den Angaben, die fehlen. | Jedes Wort ist leicht. Aber der Leser kann nichts tun. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
+12 | die Eltern | zum Fest einladen | Wir feiern ein Fest und würden uns freuen. | Würdest du wissen, wann und wo du hinkommen sollst? | Der Ton ist freundlich. Könnte der Leser mit dem Satz schon handeln? | Jedes Wort ist leicht. Aber der Leser kann nichts tun. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
 13 | der Hausmeister Herr Yilmaz | um Hilfe beim Aufbau bitten | Können Sie uns beim Aufbau helfen? | Höflich ist der Satz. Aber wann und wo soll er helfen? | „Können Sie“ ist höflich genug. | Jedes Wort ist leicht. Dem Leser fehlen Angaben. | passt; zu locker; zu schwer zu verstehen; es fehlt etwas | es fehlt etwas | passt | zu locker | zu schwer zu verstehen
 ```
 
@@ -159,10 +155,10 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“ – Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht.
-  - ✓ „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
+  - ✓ „Zahnpasta drauf. Putz oben auf den Zähnen hin und her, dann außen und innen.“ – Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen.
   - ✗ „Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“ – Richtig, aber er versteht „schräg“ und „von Rot nach Weiß“ noch nicht ohne Erklärung.
   - ✗ „Putz alle Zähne gründlich zwei Minuten lang, dann bist du fertig.“ – Er erfährt, wie lange, aber nicht, wie er putzt.
-- Lösung: „Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“
+- Lösung: „Zahnpasta drauf. Putz oben auf den Zähnen hin und her, dann außen und innen.“
 - Erklärung: Ein jüngeres Kind braucht bekannte Wörter und jeden Schritt.
 - Link: [../?via=tutor#passend-kind](../?via=tutor#passend-kind)
 
@@ -229,17 +225,17 @@ Nr. | a.leser | a.ziel | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 |
   - Nr. 52: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Am Samstag um 15 Uhr ist unser Klassenfest. - Die Aula wurde 1998 gebaut. - Gestern habe ich in Mathe eine Zwei geschrieben. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. - Es findet in der Aula der Schule statt. - Mein Zimmer habe ich immer noch nicht aufgeräumt. → Lösung: - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Die Aula wurde 1998 gebaut. → streichen - Gestern habe ich in Mathe eine Zwei geschrieben. → streichen - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt - Es findet in der Aula der Schule statt. → bleibt - Mein Zimmer habe ich immer noch nicht aufgeräumt. → streichen
   - Nr. 53: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. - Gestern habe ich in Mathe eine Zwei geschrieben. - Kommst du? Sag mir bis Donnerstag Bescheid. - Es findet in der Aula der Schule statt. - Am Samstag um 15 Uhr ist unser Klassenfest. - Mein Zimmer habe ich immer noch nicht aufgeräumt. → Lösung: - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt - Gestern habe ich in Mathe eine Zwei geschrieben. → streichen - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Es findet in der Aula der Schule statt. → bleibt - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Mein Zimmer habe ich immer noch nicht aufgeräumt. → streichen
   - Nr. 54: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Die Aula wurde 1998 gebaut. - Am Samstag um 15 Uhr ist unser Klassenfest. - Gestern habe ich in Mathe eine Zwei geschrieben. - Kommst du? Sag mir bis Donnerstag Bescheid. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. - Liebe Oma, → Lösung: - Die Aula wurde 1998 gebaut. → streichen - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Gestern habe ich in Mathe eine Zwei geschrieben. → streichen - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt - Liebe Oma, → bleibt
-  - Nr. 55: Du schreibst deiner Oma, sie soll am Samstag zum Klassenfest kommen. Was bleibt im Brief? bleibt · streichen - Am Samstag um 15 Uhr ist unser Klassenfest. - Liebe Oma, - Kommst du? Sag mir bis Donnerstag Bescheid. - Mein Zimmer habe ich immer noch nicht aufgeräumt. - Es findet in der Aula der Schule statt. - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → Lösung: - Am Samstag um 15 Uhr ist unser Klassenfest. → bleibt - Liebe Oma, → bleibt - Kommst du? Sag mir bis Donnerstag Bescheid. → bleibt - Mein Zimmer habe ich immer noch nicht aufgeräumt. → streichen - Es findet in der Aula der Schule statt. → bleibt - Die Aula erreichst du über den Seiteneingang, denn vorn ist eine Baustelle. → bleibt
-- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe passend-bitte
 
-- Aufgabe: Du fährst zwei Wochen weg. Deine Nachbarin Frau Lang soll in der Zeit deine Blumen gießen. Schreib ihr eine Bitte von drei bis fünf Sätzen.
+- Aufgabe: Du hast deinem Freund Ben geschrieben: „Yo Ben! Unser Seifenkistenrennen braucht den Hof, sonst fällt es flach. Frag ich die Stein morgen. Nächsten Samstag ab 10 wär mega. Übrigens hat mein Kaninchen Junge!“ Jetzt schreibst du selbst an die Schulleiterin, Frau Demir. Mach aus der Nachricht an Ben eine Bitte an sie.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Frau Lang weiß, was sie tun soll, wann und wie oft. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
-  - P2 (Inhalt) Die Anrede passt, und „Sie“ und „Ihnen“ sind großgeschrieben. Quelle: [/ziel/passend-schreiben/#regel](../../../ziel/passend-schreiben/#regel)
-  - P3 (Inhalt) Jeder Satz dient der Bitte. Nichts Überflüssiges steht da. Quelle: [/ziel/passend-schreiben/#regel](../../../ziel/passend-schreiben/#regel)
-- Musterantwort: Liebe Frau Lang, vom 2. bis zum 16. August bin ich verreist. Könnten Sie in dieser Zeit meine Blumen auf dem Balkon gießen, am besten jeden zweiten Tag? Den Schlüssel bringe ich Ihnen am 1. August vorbei. Vielen Dank! Viele Grüße, Lea
+  - P1 (Inhalt) Ich bitte Frau Demir, dass wir den Schulhof für unser Seifenkistenrennen benutzen dürfen. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+  - P2 (Inhalt) „Nächsten Samstag ab 10 Uhr“ steht drin, damit sie prüfen kann, ob der Hof dann frei ist. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
+  - P3 (Inhalt) „Yo“, „die Stein“ und „mega“ sind weg: Ich schreibe „Sehr geehrte Frau Demir“ und „Sie“ groß. Quelle: [/ziel/passend-schreiben/#regel](../../../ziel/passend-schreiben/#regel)
+  - P4 (Inhalt) Das Kaninchen fehlt: Für ihr Ja braucht Frau Demir es nicht. Quelle: [/ziel/passend-schreiben/#regel](../../../ziel/passend-schreiben/#regel)
+- Musterantwort: Sehr geehrte Frau Demir, wir planen ein Seifenkistenrennen. Dürfen wir dafür nächsten Samstag ab 10 Uhr den Schulhof benutzen? Bitte sagen Sie uns, ob das geht. Viele Grüße, …
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#passend-bitte](../?via=tutor#passend-bitte)

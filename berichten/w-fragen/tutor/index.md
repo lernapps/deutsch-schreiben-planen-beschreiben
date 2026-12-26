@@ -49,31 +49,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Bericht beantwortet die W-Fragen und folgt der Zeit.
 
+Eine Anleitung sagt, was jemand tun soll. Ein **Bericht** sagt, was geschehen ist, und zwar für jemanden, der nicht
+dabei war: Die Lehrerin will wissen, warum der Ball auf dem Dach liegt, oder die Eltern, wie der Unfall mit dem Fahrrad
+passiert ist. Nachfragen können sie in deinem Text nicht.
+
 ### Ein Kürbis rollt
 
 Beim Herbstfest ist ein Kürbis über den Schulhof gerollt. Frau Sommer möchte wissen, was passiert ist.
 
 - Aufgabe `w-einstieg` (unten)
 
-### Die W-Fragen
+### Was jemand wissen will, der nicht dabei war
 
-Ein **Bericht** sagt genau, was geschehen ist. Er beantwortet die **W-Fragen**: **Wer?** **Was?** **Wann?**
-**Wo?** **Wie?** **Warum?** Dann folgt er der **Zeit**: zuerst, was zuerst geschah.
+Die Farbe des Kürbisses braucht Frau Sommer nicht. Sie will sich vorstellen können, was passiert ist, und dafür fragt
+sie: **Wer** war beteiligt? **Was** geschah? **Wann?** **Wo?** **Wie** lief es ab? Und **warum**? Das sind die
+**W-Fragen**. Beim Kürbis: **wer** Ben, **wann** um halb zehn, **wo** auf der Treppe zum Schulhof, **was** der Kürbis
+rollte, **wie** Stufe für Stufe, **warum** ein Ball stieß ihn an.
 
-Die W-Fragen zum Kürbis:
-- W-Frage | Antwort
-- Wer | Ben
-- Was | Der Kürbis rollte die Treppe hinunter.
-- Wann | um halb zehn
-- Wo | auf dem Schulhof
-- Wie | schnell, Stufe für Stufe
-- Warum | Ein Ball stieß ihn an.
+Damit Frau Sommer nichts verwechselt, erzählst du in der Reihenfolge, in der es **geschah**, nicht in der, in der es
+dir einfällt. Die Ursache kommt vor der Folge. Was nur spannend war, aber nichts erklärt, lässt du weg.
 
-**Merke: Merke**
-
-W-Fragen klären, dann nach der Zeit ordnen.
-
-Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
+**Merke: Prüf am Ende jede W-Frage einzeln: Steht die Antwort im Text?**
 
 ### Übungen
 
@@ -86,6 +82,8 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 - Aufgabe `w-bericht` (unten)
 
 - Aufgabe `w-grenzfall` (unten)
+
+### Du berichtest
 
 - Aufgabe `w-notizen` (unten)
 
@@ -174,9 +172,7 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 40: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - um halb zehn - der Hausmeister Herr Yilmaz - neben dem Fahrradständer - weil ein Ball dagegen flog - wegen eines Torschusses am Morgen - nach der zweiten Stunde → Lösung: - um halb zehn → Wann? - der Hausmeister Herr Yilmaz → Wer? - neben dem Fahrradständer → Wo? - weil ein Ball dagegen flog → Warum? - wegen eines Torschusses am Morgen → Warum? - nach der zweiten Stunde → Wann?
   - Nr. 41: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - neben dem Fahrradständer - weil ein Ball dagegen flog - wegen eines Torschusses am Morgen - um halb zehn - der Hausmeister Herr Yilmaz - Ben aus der Klasse → Lösung: - neben dem Fahrradständer → Wo? - weil ein Ball dagegen flog → Warum? - wegen eines Torschusses am Morgen → Warum? - um halb zehn → Wann? - der Hausmeister Herr Yilmaz → Wer? - Ben aus der Klasse → Wer?
   - Nr. 42: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - nach der zweiten Stunde - Ben aus der Klasse - um halb zehn - wegen eines Torschusses am Morgen - neben dem Fahrradständer - weil Ben ein Tor schießen wollte → Lösung: - nach der zweiten Stunde → Wann? - Ben aus der Klasse → Wer? - um halb zehn → Wann? - wegen eines Torschusses am Morgen → Warum? - neben dem Fahrradständer → Wo? - weil Ben ein Tor schießen wollte → Warum?
-  - Nr. 43: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - der Hausmeister Herr Yilmaz - nach der zweiten Stunde - weil Ben ein Tor schießen wollte - neben dem Fahrradständer - wegen eines Torschusses am Morgen - weil ein Ball dagegen flog → Lösung: - der Hausmeister Herr Yilmaz → Wer? - nach der zweiten Stunde → Wann? - weil Ben ein Tor schießen wollte → Warum? - neben dem Fahrradständer → Wo? - wegen eines Torschusses am Morgen → Warum? - weil ein Ball dagegen flog → Warum?
-  - Nr. 44: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - um halb zehn - auf der Treppe zum Schulhof - wegen eines Torschusses am Morgen - Ben aus der Klasse - weil Ben ein Tor schießen wollte - weil ein Ball dagegen flog → Lösung: - um halb zehn → Wann? - auf der Treppe zum Schulhof → Wo? - wegen eines Torschusses am Morgen → Warum? - Ben aus der Klasse → Wer? - weil Ben ein Tor schießen wollte → Warum? - weil ein Ball dagegen flog → Warum?
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-bericht
 
@@ -231,8 +227,7 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
   - Nr. 40: Ein Kürbis rollte über den Schulhof. Ordne den Bericht nach der Zeit. - Unten fing ihn Frau Sommer auf. - Um halb zehn stellte Ben den Kürbis auf die Treppe. - Der Kürbis rollte die Stufen hinunter. - Kurz darauf stieß ein Ball gegen den Kürbis. - Nach der Pause lag er wieder im Klassenzimmer. → Lösung: 1. Um halb zehn stellte Ben den Kürbis auf die Treppe. 2. Kurz darauf stieß ein Ball gegen den Kürbis. 3. Der Kürbis rollte die Stufen hinunter. 4. Unten fing ihn Frau Sommer auf. 5. Nach der Pause lag er wieder im Klassenzimmer.
   - Nr. 41: Ein Kürbis rollte über den Schulhof. Ordne den Bericht nach der Zeit. - Um halb zehn stellte Ben den Kürbis auf die Treppe. - Nach der Pause lag er wieder im Klassenzimmer. - Unten fing ihn Frau Sommer auf. - Der Kürbis rollte die Stufen hinunter. - Kurz darauf stieß ein Ball gegen den Kürbis. → Lösung: 1. Um halb zehn stellte Ben den Kürbis auf die Treppe. 2. Kurz darauf stieß ein Ball gegen den Kürbis. 3. Der Kürbis rollte die Stufen hinunter. 4. Unten fing ihn Frau Sommer auf. 5. Nach der Pause lag er wieder im Klassenzimmer.
   - Nr. 42: Ein Kürbis rollte über den Schulhof. Ordne den Bericht nach der Zeit. - Unten fing ihn Frau Sommer auf. - Der Kürbis rollte die Stufen hinunter. - Um halb zehn stellte Ben den Kürbis auf die Treppe. - Kurz darauf stieß ein Ball gegen den Kürbis. - Nach der Pause lag er wieder im Klassenzimmer. → Lösung: 1. Um halb zehn stellte Ben den Kürbis auf die Treppe. 2. Kurz darauf stieß ein Ball gegen den Kürbis. 3. Der Kürbis rollte die Stufen hinunter. 4. Unten fing ihn Frau Sommer auf. 5. Nach der Pause lag er wieder im Klassenzimmer.
-  - Nr. 43: Beim Wandertag kam ein Regenschauer. Ordne den Bericht nach der Zeit. - Gleich nach dem Frühstück liefen wir los. - Wir warteten unter einem Dach, bis der Regen aufhörte. - Kurz darauf begann es stark zu regnen. - Am Nachmittag kamen wir trocken zurück. - Gegen zehn Uhr zogen dunkle Wolken auf. → Lösung: 1. Gleich nach dem Frühstück liefen wir los. 2. Gegen zehn Uhr zogen dunkle Wolken auf. 3. Kurz darauf begann es stark zu regnen. 4. Wir warteten unter einem Dach, bis der Regen aufhörte. 5. Am Nachmittag kamen wir trocken zurück.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-grenzfall
 
@@ -249,11 +244,13 @@ Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
 
 ### Aufgabe w-notizen
 
-- Aufgabe: Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz · Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den Notizen) und ordne die Geschehnisse nach der Zeit.
+- Aufgabe: In der Regenrinne lag ein Ball, und Frau Sommer will wissen, was los war. Du hast drei Leute gefragt: - **Mia:** „In der großen Pause am Mittwoch hat Ben den Ball hochgeschossen. Er landete in der Regenrinne.“ - **Ali:** „Herr Yilmaz kam mit der Leiter. Ich glaube, das war vor der Pause.“ - **Herr Yilmaz:** „Ben hat mich nach der Pause geholt. Ich habe die Leiter an die Turnhalle gestellt.“ Schreib für Frau Sommer Stichworte zu wer, was, wann, wo und warum und bring die Ereignisse in die richtige Reihenfolge. Zwei Aussagen passen nicht zusammen: Welche übernimmst du nicht, und warum?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zu wer, was, wann und wo steht eine Antwort. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-  - P2 (Inhalt) Die Geschehnisse stehen in zeitlicher Folge. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-- Musterantwort: **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.
+  - P1 (Inhalt) Wer, was, wann, wo: Ben und Herr Yilmaz; ein Ball in der Regenrinne; Mittwoch, große Pause; an der Turnhalle. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+  - P2 (Inhalt) Reihenfolge: Ball landet in der Regenrinne, Ben holt Herrn Yilmaz, Herr Yilmaz stellt die Leiter an. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+  - P3 (Inhalt) Alis „vor der Pause“ übernehme ich nicht: Da lag der Ball noch gar nicht oben, und Ali ist unsicher („ich glaube“). Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+  - P4 (Inhalt) Warum der Ball dort lag: Ben schoss ihn in der Pause hoch. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+- Musterantwort: **Wer:** Ben, Herr Yilmaz · **Was:** Ball in der Regenrinne · **Wann:** Mittwoch, große Pause · **Wo:** Turnhalle · **Warum:** Ben schoss den Ball hoch. **Reihenfolge:** Ben schoss den Ball in die Regenrinne. Nach der Pause holte er Herrn Yilmaz. Herr Yilmaz stellte die Leiter an die Turnhalle. *Nicht übernommen:* Alis „vor der Pause“. Vor der Pause lag der Ball noch nicht oben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#w-notizen](../?via=tutor#w-notizen)

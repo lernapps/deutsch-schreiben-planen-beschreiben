@@ -49,6 +49,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 In Textlupe und Schreibkonferenz genaue Rückmeldungen geben und daraus auswählen.
 
+Mit der Checkliste findest du viel selbst. Was nur in deinem Kopf steht, merkst du aber oft nicht: Du weißt, wen du mit
+„er“ meinst. Jemand, der deinen Text zum ersten Mal liest, weiß es nicht.
+
 ### „Ist gut“ hilft wenig
 
 Mia gibt Ben ihren Bericht. Ben sagt: „Ist gut.“ Ali sagt: „Ich habe nicht verstanden, wann ihr losgefahren
@@ -56,24 +59,19 @@ seid. Schreib die Uhrzeit dazu.“
 
 - Aufgabe `anderen-einstieg` (unten)
 
-### Die Textlupe
+### Was eine Rückmeldung brauchbar macht
 
-In einer **Schreibkonferenz** liest ein Kind seinen Text vor, die anderen fragen und machen Vorschläge, und es
-notiert, was es ändern will. Mit der **Textlupe** schreibst du drei Dinge
-auf: ein **Lob**, eine **Frage** und einen **Vorschlag**. Du nennst immer die Stelle.
+Mit Bens „Ist gut“ kann Mia nichts anfangen: Sie erfährt nicht, **welche** Stelle gemeint ist und **was** sie dort tun
+könnte. Alis Antwort nennt beides. Genau darauf achtet die **Textlupe**. Du schreibst drei Dinge auf: ein **Lob**
+(was ist gelungen, etwa „Dein Anfang sagt gleich, wer, wann und wo“), eine **Frage** (was ist unklar, etwa „Was meinst
+du im dritten Satz mit ‚es‘?“) und einen **Vorschlag** (was könnte anders sein, etwa „Setz die Uhrzeit in den zweiten
+Satz“). In einer **Schreibkonferenz** liest ein Kind seinen Text vor, die anderen fragen und schlagen vor, und es
+notiert, was es ändern will.
 
-Die Textlupe:
-- Teil | So klingt das
-- Lob | „Dein Anfang sagt gleich, wer, wann und wo.“
-- Frage | „Was meinst du im dritten Satz mit ‚es‘?“
-- Vorschlag | „Setz die Uhrzeit in den zweiten Satz.“
+Dabei sprichst du über den Text, nicht über die Person. Und wer den Text geschrieben hat, entscheidet: Ein Vorschlag
+kann auch falsch sein.
 
-**Merke: Merke**
-
-Nenne die Stelle. Sprich über den Text, nicht über die Person. Wer seinen Text zurückbekommt, wählt selbst,
-was er übernimmt.
-
-Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
+**Merke: Nenne die Stelle und sag, was dir dort fehlt oder gefällt.**
 
 ### Übungen
 
@@ -82,6 +80,8 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
 - Aufgabe `anderen-hilfreich` (unten)
 
 - Aufgabe `anderen-nutzen` (unten)
+
+### Du bist dran
 
 - Aufgabe `anderen-textlupe` (unten)
 
@@ -100,10 +100,15 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
 
 ### Aufgabe anderen-arten
 
-- Aufgabe: Lob, Frage oder Vorschlag? Achte darauf, was der Satz will, nicht nur auf das Satzzeichen.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Lass den Schluss genau so, er fasst alles zusammen.“ – Lob; „Wen du mit ‚sie‘ meinst, habe ich nicht verstanden.“ – Frage; „Könntest du am Anfang noch den Tag nennen?“ – Vorschlag
-- Erklärung: Lob sagt, was gelungen ist. Eine Frage zeigt Unklares, auch ohne Fragezeichen. Ein Vorschlag sagt, was zu ändern ist, auch als Frage.
+- Aufgabe: Mia hat geschrieben: „Dann kam er und fing an.“ Welche Rückmeldung hilft ihr, diesen Satz zu verbessern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Wer ist ‚er‘ in deinem Satz, und womit fängt er denn an?“ – Die Frage zeigt zwei Stellen, an denen dem Leser etwas fehlt.
+  - ✗ „Schreib den Satz etwas schöner, dann liest man ihn gern.“ – Was soll Mia ändern? „Schöner“ nennt keine Stelle.
+  - ✗ „Du vergisst beim Schreiben immer, an deine Leser zu denken.“ – Das spricht über Mia, nicht über den Satz.
+  - ✗ „Der Satz ist nicht gut, streich ihn am besten ganz weg.“ – Ohne Grund weiß Mia nicht, was nicht gut ist, und der Schritt fehlt dann.
+- Lösung: „Wer ist ‚er‘ in deinem Satz, und womit fängt er denn an?“
+- Erklärung: Eine gute Rückmeldung zeigt, was dem Leser an einer Stelle fehlt.
 - Link: [../?via=tutor#anderen-arten](../?via=tutor#anderen-arten)
 
 ### Aufgabe anderen-hilfreich
@@ -168,8 +173,7 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
   - Nr. 51: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Irgendwie passt das nicht. - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. - Beim Schluss hatte ich noch eine Frage: Wann wart ihr wieder an der Schule? - Toll gemacht! - Du schreibst immer langweilig. → Lösung: - Irgendwie passt das nicht. → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → hilft beim Verbessern - Beim Schluss hatte ich noch eine Frage: Wann wart ihr wieder an der Schule? → hilft beim Verbessern - Toll gemacht! → hilft nicht - Du schreibst immer langweilig. → hilft nicht
   - Nr. 52: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Toll gemacht! - Satz 2: Wann kamt ihr an? - Der Text ist super, super, super. - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. - Irgendwie passt das nicht. - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → Lösung: - Toll gemacht! → hilft nicht - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Der Text ist super, super, super. → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern - Irgendwie passt das nicht. → hilft nicht - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → hilft beim Verbessern
   - Nr. 53: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Der Text ist super, super, super. - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. - Toll gemacht! - Satz 2: Wann kamt ihr an? - Du schreibst immer langweilig. → Lösung: - Der Text ist super, super, super. → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern - Im zweiten Satz fehlt, wann ihr ankamt. Schreib die Uhrzeit dazu. → hilft beim Verbessern - Toll gemacht! → hilft nicht - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Du schreibst immer langweilig. → hilft nicht
-  - Nr. 54: Ali bekommt diese Rückmeldungen zu seinem Text über den Zoo. hilft beim Verbessern · hilft nicht - Irgendwie passt das nicht. - Der Text ist super, super, super. - Ich finde deinen Text irgendwie ganz anders als meinen, und meiner gefällt mir ehrlich gesagt besser. - Satz 2: Wann kamt ihr an? - Toll gemacht! - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → Lösung: - Irgendwie passt das nicht. → hilft nicht - Der Text ist super, super, super. → hilft nicht - Ich finde deinen Text irgendwie ganz anders als meinen, und meiner gefällt mir ehrlich gesagt besser. → hilft nicht - Satz 2: Wann kamt ihr an? → hilft beim Verbessern - Toll gemacht! → hilft nicht - Wer ist mit ‚er‘ im dritten Satz gemeint? Ich habe es nicht verstanden. → hilft beim Verbessern
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe anderen-nutzen
 
@@ -186,12 +190,13 @@ Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
 
 ### Aufgabe anderen-textlupe
 
-- Aufgabe: Lies diesen Text: „Wir waren im Zoo. Es war toll. Dann sind wir gegangen.“ Schreib mit der Textlupe ein Lob, eine Frage und einen Vorschlag dazu.
+- Aufgabe: Mia zeigt dir ihren Bericht für die Schülerzeitung: „Wir waren im Zoo. Der Pfleger warf dem Elefanten Heu hin, und er hob es mit dem Rüssel auf und legte es sich auf den Rücken. Dann war es toll. Er ging weg. Am Ende gab es Eis.“ Ben hat ihr schon geschrieben: „Schlecht. Schreib alles neu.“ Schreib Mia mit der Textlupe ein Lob, eine Frage und einen Vorschlag. Schreib danach einen Satz dazu, was Mia mit Bens Rückmeldung machen kann.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Lob, Frage und Vorschlag sind alle da. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
-  - P2 (Inhalt) Jeder Teil nennt eine Stelle oder ein Wort aus dem Text. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
-  - P3 (Inhalt) Die Rückmeldung spricht über den Text, nicht über die Person. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
-- Musterantwort: **Lob:** Der erste Satz sagt gleich, wo ihr wart. **Frage:** Was genau war „toll“? **Vorschlag:** Erzähle im zweiten Satz, was ihr gesehen habt, etwa die Pinguine beim Füttern.
+  - P1 (Inhalt) Mein Lob nennt den Elefantensatz: Man sieht vor sich, wie das Heu mit dem Rüssel auf den Rücken kommt. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
+  - P2 (Inhalt) Meine Frage zeigt eine unklare Stelle: Wer ging weg, der Pfleger oder der Elefant? Oder: Was war toll? Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
+  - P3 (Inhalt) Mein Vorschlag nennt eine Stelle und was dort stehen soll, zum Beispiel wann ihr im Zoo wart oder „Der Elefant ging weg“. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
+  - P4 (Inhalt) Mit Bens Satz kann Mia nichts ändern, weil er keine Stelle nennt. Sie kann nachfragen, welche Stelle er meint. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
+- Musterantwort: **Lob:** Den Satz mit dem Heu sehe ich richtig vor mir. **Frage:** Wer ging weg, der Pfleger oder der Elefant? **Vorschlag:** Schreib in den ersten Satz, wann ihr mit der Klasse im Zoo wart. Mit Bens Rückmeldung kann Mia wenig anfangen; sie kann ihn fragen, welche Stelle er meint.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#anderen-textlupe](../?via=tutor#anderen-textlupe)

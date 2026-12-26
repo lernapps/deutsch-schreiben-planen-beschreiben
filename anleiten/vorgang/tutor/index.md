@@ -49,30 +49,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Material und Schritte so beschreiben, dass jemand den Vorgang nachmachen kann.
 
+Beim Weg folgt jemand deinen Sätzen durch die Straßen. Ebenso folgt ihnen jemand mit den Händen, wenn du erklärst, wie
+man etwas macht. Fehlt ein Schritt, steht er mitten in der Arbeit und weiß nicht weiter.
+
 ### Das Rezept, das nicht gelingt
 
 Lea schreibt ein Rezept für Obstsalat: „Schäle die Banane. Stell die Schüssel auf den Tisch. Rühr alles um.“
 
 - Aufgabe `vorgang-einstieg` (unten)
 
-### Material, dann Schritte
+### Was der andere nicht wissen kann
 
-Zuerst steht das **Material** (oder die Zutaten). Dann folgen die **Schritte**, einer nach dem anderen, ohne
-Lücke. Bleib bei einer Form: **du** („Schäle …“), **man** („Man schält …“) oder **ich** („Ich schäle …“).
-Wörter wie **zuerst**, **dann**, **danach** und **zum Schluss** zeigen die Reihenfolge.
+Leas Rezept scheitert, weil sie beim Schreiben vor sich sah, was zu tun ist, und deshalb manches nicht aufschrieb. Wer
+es nachmacht, sieht das nicht. Darum steht zuerst das **Material** (oder die Zutaten): So kann der andere alles holen,
+bevor er anfängt. Dann folgt **jeder** Schritt in der Reihenfolge, in der man ihn tut. **Zuerst**, **dann**,
+**danach** und **zum Schluss** zeigen diese Reihenfolge.
 
-**Beispiel: Obstsalat, gut beschrieben**
+Damit klar bleibt, wer etwas tun soll, bleibst du bei einer Form: **du** („Schäle …“), **man** („Man schält …“) oder
+**ich** („Ich schäle …“). So wird es ein Rezept: „Zutaten: eine Banane, ein Apfel, etwas Saft. Schäle zuerst die
+Banane. Schneide dann Banane und Apfel in Stücke. Gib alles in eine Schüssel. Gieß zum Schluss den Saft darüber und
+rühr um.“
 
-Zutaten: eine Banane, ein Apfel, etwas Saft.
-
-Schäle zuerst die Banane. Schneide dann Banane und Apfel in Stücke. Gib alles in eine Schüssel. Gieß zum
-Schluss den Saft darüber und rühr um.
-
-**Merke: Merke**
-
-Erst Material, dann Schritte. Alles in einer Form.
-
-Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder lässt einen Schritt aus.
+**Merke: Geh deine Anleitung durch, als wüsstest du nichts. Wo musst du raten?**
 
 ### Übungen
 
@@ -213,8 +211,7 @@ Typischer Fehler: Du springst zwischen „du“, „man“ und „ich“ oder l�
   - Nr. 34: Du erklärst, wie man einen Papierhut faltet. - Klapp den unteren Rand hinten nach oben. - Falte die beiden oberen Ecken zur Mitte. - Klapp den unteren Rand vorn nach oben. - Setz zum Schluss den Hut auf. - Falte ein großes Blatt einmal in der Mitte. → Lösung: 1. Falte ein großes Blatt einmal in der Mitte. 2. Falte die beiden oberen Ecken zur Mitte. 3. Klapp den unteren Rand hinten nach oben. 4. Klapp den unteren Rand vorn nach oben. 5. Setz zum Schluss den Hut auf.
   - Nr. 35: Du erklärst, wie man ein Käsebrot macht. - Streich Butter darauf. - Leg eine Scheibe Brot auf den Teller. - Leg den Käse auf die Butter. - Belege den Käse mit Gurkenscheiben. → Lösung: 1. Leg eine Scheibe Brot auf den Teller. 2. Streich Butter darauf. 3. Leg den Käse auf die Butter. 4. Belege den Käse mit Gurkenscheiben.
   - Nr. 36: Du erklärst, wie man ein Käsebrot macht. - Leg eine Scheibe Brot auf den Teller. - Leg den Käse auf die Butter. - Streich Butter darauf. - Belege den Käse mit Gurkenscheiben. → Lösung: 1. Leg eine Scheibe Brot auf den Teller. 2. Streich Butter darauf. 3. Leg den Käse auf die Butter. 4. Belege den Käse mit Gurkenscheiben.
-  - Nr. 37: Du erklärst, wie man einen Papierhut faltet. - Setz zum Schluss den Hut auf. - Klapp den unteren Rand vorn nach oben. - Klapp den unteren Rand hinten nach oben. - Falte die beiden oberen Ecken zur Mitte. - Falte ein großes Blatt einmal in der Mitte. → Lösung: 1. Falte ein großes Blatt einmal in der Mitte. 2. Falte die beiden oberen Ecken zur Mitte. 3. Klapp den unteren Rand vorn nach oben. 4. Klapp den unteren Rand hinten nach oben. 5. Setz zum Schluss den Hut auf.
-- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vorgang-luecke
 
@@ -294,12 +291,13 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe vorgang-eigener
 
-- Aufgabe: Beschreibe einem Kind, wie man eine Blumenzwiebel einpflanzt. Stell dir vor, du hast diese Notizen gemacht: *Zwiebel mit der Spitze nach oben · Topf · gießen · Gießkanne · Erde auffüllen · Zwiebel · etwas Erde in den Topf · Lieblingsfarbe Gelb*. Eine Notiz gehört nicht dazu.
+- Aufgabe: Lisa (6) will mit dir eine Blumenzwiebel einpflanzen. Auf dem Tisch liegen ein Blumentopf, Erde, eine Blumenzwiebel und eine Gießkanne. In den Topf kommt zuerst etwas Erde, die Zwiebel muss mit der Spitze nach oben hinein. Ben hat Lisa schon aufgeschrieben: „Man setzt die Zwiebel rein. Dann kommt Erde drauf. Gieß sie. Gelb ist meine Lieblingsfarbe.“ 1. Was kann Lisa mit Bens Text nicht richtig machen? Nenne eine Stelle. 2. Schreib die Anleitung neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zuerst das Material, dann die Schritte. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
-  - P2 (Inhalt) Kein Schritt fehlt, die Reihenfolge stimmt. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
-  - P3 (Inhalt) Alles in einer Form (du, man oder ich). Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
-- Musterantwort: Material: ein Topf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann die Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.
+  - P1 (Inhalt) Zuerst steht das Material: Topf, Erde, Blumenzwiebel, Gießkanne. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
+  - P2 (Inhalt) Vor der Zwiebel kommt etwas Erde in den Topf. Diesen Schritt hat Ben vergessen. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
+  - P3 (Inhalt) Die Zwiebel kommt mit der Spitze nach oben hinein, dann Erde darüber, dann Wasser. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
+  - P4 (Inhalt) Alle Schritte stehen in einer Form, und die Lieblingsfarbe ist weg. Quelle: [/anleiten/vorgang/#regel](../../../anleiten/vorgang/#regel)
+- Musterantwort: 1. Lisa weiß nicht, wie herum die Zwiebel hineingehört. 2. Material: ein Blumentopf, Erde, eine Blumenzwiebel, eine Gießkanne. Füll zuerst etwas Erde in den Topf. Setz dann die Zwiebel mit der Spitze nach oben hinein. Füll danach Erde darüber. Gieß zum Schluss ein wenig.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vorgang-eigener](../?via=tutor#vorgang-eigener)
