@@ -88,7 +88,7 @@ der Beschreibung eines Raums, ordnest du nach **Gruppen** oder einen Weg entlang
 
 ### Du planst
 
-Zur ersten Frage kommt die zweite: Folgt dein Text deinem Plan?
+Zur ersten Frage kommt die zweite. Du brauchst sie, sobald du nach deinem Plan schreibst.
 
 Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe, und passt jeder Satz dazu? 2. Folgt mein Text meinem Plan, mit Anfang, Mitte und Schluss?
 

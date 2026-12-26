@@ -63,8 +63,8 @@ Beim Herbstfest ist ein Kürbis über den Schulhof gerollt. Frau Sommer möchte 
 
 Die Farbe des Kürbisses braucht Frau Sommer nicht. Sie will sich vorstellen können, was passiert ist, und dafür fragt
 sie: **Wer** war beteiligt? **Was** geschah? **Wann?** **Wo?** **Wie** lief es ab? Und **warum**? Das sind die
-**W-Fragen**. Beim Kürbis: Ben stellte ihn um halb zehn auf die Treppe zum Schulhof, ein Ball stieß ihn an, und er
-rollte Stufe für Stufe hinunter.
+**W-Fragen**. Beim Kürbis: **wer** Ben, **wann** um halb zehn, **wo** auf der Treppe zum Schulhof, **was** der Kürbis
+rollte, **wie** Stufe für Stufe, **warum** ein Ball stieß ihn an.
 
 Damit Frau Sommer nichts verwechselt, erzählst du in der Reihenfolge, in der es **geschah**, nicht in der, in der es
 dir einfällt. Die Ursache kommt vor der Folge. Was nur spannend war, aber nichts erklärt, lässt du weg.
@@ -172,8 +172,7 @@ dir einfällt. Die Ursache kommt vor der Folge. Was nur spannend war, aber nicht
   - Nr. 40: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - um halb zehn - der Hausmeister Herr Yilmaz - neben dem Fahrradständer - weil ein Ball dagegen flog - wegen eines Torschusses am Morgen - nach der zweiten Stunde → Lösung: - um halb zehn → Wann? - der Hausmeister Herr Yilmaz → Wer? - neben dem Fahrradständer → Wo? - weil ein Ball dagegen flog → Warum? - wegen eines Torschusses am Morgen → Warum? - nach der zweiten Stunde → Wann?
   - Nr. 41: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - neben dem Fahrradständer - weil ein Ball dagegen flog - wegen eines Torschusses am Morgen - um halb zehn - der Hausmeister Herr Yilmaz - Ben aus der Klasse → Lösung: - neben dem Fahrradständer → Wo? - weil ein Ball dagegen flog → Warum? - wegen eines Torschusses am Morgen → Warum? - um halb zehn → Wann? - der Hausmeister Herr Yilmaz → Wer? - Ben aus der Klasse → Wer?
   - Nr. 42: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - nach der zweiten Stunde - Ben aus der Klasse - um halb zehn - wegen eines Torschusses am Morgen - neben dem Fahrradständer - weil Ben ein Tor schießen wollte → Lösung: - nach der zweiten Stunde → Wann? - Ben aus der Klasse → Wer? - um halb zehn → Wann? - wegen eines Torschusses am Morgen → Warum? - neben dem Fahrradständer → Wo? - weil Ben ein Tor schießen wollte → Warum?
-  - Nr. 43: Beim Herbstfest rollte ein Kürbis. Ordne jede Angabe ihrer Frage zu. Wer? · Wann? · Wo? · Warum? - der Hausmeister Herr Yilmaz - nach der zweiten Stunde - weil Ben ein Tor schießen wollte - neben dem Fahrradständer - wegen eines Torschusses am Morgen - weil ein Ball dagegen flog → Lösung: - der Hausmeister Herr Yilmaz → Wer? - nach der zweiten Stunde → Wann? - weil Ben ein Tor schießen wollte → Warum? - neben dem Fahrradständer → Wo? - wegen eines Torschusses am Morgen → Warum? - weil ein Ball dagegen flog → Warum?
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe w-bericht
 
@@ -248,10 +247,10 @@ dir einfällt. Die Ursache kommt vor der Folge. Was nur spannend war, aber nicht
 - Aufgabe: In der Regenrinne lag ein Ball, und Frau Sommer will wissen, was los war. Du hast drei Leute gefragt: - **Mia:** „In der großen Pause am Mittwoch hat Ben den Ball hochgeschossen. Er landete in der Regenrinne.“ - **Ali:** „Herr Yilmaz kam mit der Leiter. Ich glaube, das war vor der Pause.“ - **Herr Yilmaz:** „Ben hat mich nach der Pause geholt. Ich habe die Leiter an die Turnhalle gestellt.“ Schreib für Frau Sommer Stichworte zu wer, was, wann, wo und warum und bring die Ereignisse in die richtige Reihenfolge. Zwei Aussagen passen nicht zusammen: Welche übernimmst du nicht, und warum?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Wer, wann, wo: Ben und Herr Yilmaz, Mittwoch in der großen Pause, an der Turnhalle. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+  - P1 (Inhalt) Wer, was, wann, wo: Ben und Herr Yilmaz; ein Ball in der Regenrinne; Mittwoch, große Pause; an der Turnhalle. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
   - P2 (Inhalt) Reihenfolge: Ball landet in der Regenrinne, Ben holt Herrn Yilmaz, Herr Yilmaz stellt die Leiter an. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
   - P3 (Inhalt) Alis „vor der Pause“ übernehme ich nicht: Da lag der Ball noch gar nicht oben, und Ali ist unsicher („ich glaube“). Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-  - P4 (Inhalt) Warum die Leiter kam: Der Ball lag in der Regenrinne. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
-- Musterantwort: **Wer:** Ben, Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Turnhalle · **Warum:** Der Ball lag in der Regenrinne. **Reihenfolge:** Ben schoss den Ball in die Regenrinne. Nach der Pause holte er Herrn Yilmaz. Herr Yilmaz stellte die Leiter an die Turnhalle. *Nicht übernommen:* Alis „vor der Pause“. Vor der Pause lag der Ball noch nicht oben.
+  - P4 (Inhalt) Warum der Ball dort lag: Ben schoss ihn in der Pause hoch. Quelle: [/berichten/w-fragen/#regel](../../../berichten/w-fragen/#regel)
+- Musterantwort: **Wer:** Ben, Herr Yilmaz · **Was:** Ball in der Regenrinne · **Wann:** Mittwoch, große Pause · **Wo:** Turnhalle · **Warum:** Ben schoss den Ball hoch. **Reihenfolge:** Ben schoss den Ball in die Regenrinne. Nach der Pause holte er Herrn Yilmaz. Herr Yilmaz stellte die Leiter an die Turnhalle. *Nicht übernommen:* Alis „vor der Pause“. Vor der Pause lag der Ball noch nicht oben.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#w-notizen](../?via=tutor#w-notizen)

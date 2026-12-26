@@ -194,7 +194,7 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
   - ✓ Welches Tor Tim meint und bis wann es offen sein soll. – Ohne beides kann er die Bitte nicht erfüllen.
   - ✗ In welche Klasse Tim geht und wer seine Lehrerin ist. – Damit kann er nicht aufschließen.
   - ✗ Dass Tim sich schon jetzt herzlich für die Mühe bedankt. – Höflich, aber welches Tor?
-  - ✗ Dass Tim die Bitte selbst geschrieben und unterschrieben hat. – Der Name steht da. Es fehlt, was er tun soll.
+  - ✗ Dass Tim die Bitte selbst geschrieben und unterschrieben hat. – Der Name steht da. Es fehlt, welches Tor und bis wann.
 - Lösung: Welches Tor Tim meint und bis wann es offen sein soll.
 - Erklärung: Frag: Kann der Leser mit diesem Text handeln?
 - Link: [../?via=tutor#wer-liest-fehler](../?via=tutor#wer-liest-fehler)
@@ -217,7 +217,7 @@ Nr. | a.anlass | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
 - Aufgabe: Dein Bruder ist sechs Jahre alt. Er versteht den Satz „Der Startspieler wird ausgewürfelt.“ nicht. Was schreibst du ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“ – Kürzer ist es nicht leichter: „ermittelt“ kennt er vielleicht nicht.
+  - ✗ „Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“ – Andere Wörter, aber nicht leichter: „ermittelt“ kennt er vielleicht nicht.
   - ✗ „Der Jüngste darf anfangen. Dann geht es reihum.“ – Leicht zu verstehen, aber es ist eine andere Regel.
   - ✓ „Jeder würfelt einmal. Wer die höchste Zahl hat, fängt an.“ – Bekannte Wörter, und die Regel bleibt gleich.
   - ✗ „Würfelt aus, wer von euch der Startspieler ist.“ – „Würfelt aus“ ist genau das, was er nicht versteht.

@@ -65,8 +65,8 @@ weil die anderen normal sind. Ist alles hervorgehoben, sucht das Auge wieder Wor
 
 Darum nutzt du **Fett** nur für das, was der Leser sofort finden muss, oft Tag, Uhrzeit und Ort. *Kursiv* steht für
 Titel von Büchern, Filmen oder Theaterstücken; auf Papier setzt du sie in Anführungszeichen. Alles andere bleibt
-normal, und eine Schriftart reicht. Aus „**Kommt** **alle** **am** **Freitag** **in** **die** **Aula**!“ wird so:
-„Kommt alle am **Freitag** in die **Aula**!“
+normal, und eine Schriftart reicht. Aus „**Kommt** **alle** **am** **Freitag** **um** **15 Uhr** **in** **die** **Aula**!“ wird so:
+„Kommt alle am **Freitag** um **15 Uhr** in die **Aula**!“
 
 **Merke: Frag bei jedem Wort, das du hervorheben willst: Sucht der Leser genau das?**
 
@@ -157,8 +157,8 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
   - F1: Einen neuen Gedanken nicht in einen eigenen Absatz gesetzt, oder zu viel hervorgehoben.
 - Link zu Nummer n: `../?formatieren-feld=n&via=tutor#formatieren-feld`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Liebe Eltern, bald ist unser toller Ausflug. Wir sehen am 12. Mai das Stück Der Froschkönig. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Der Froschkönig (normal), 8 Uhr (normal), Bahnhof (normal), leckeres (kursiv) → Lösung: toller: normal 12. Mai: fett Der Froschkönig: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal
-  - Nr. 2: Im Aushang ist zu viel hervorgehoben. Fett: nur Tag, Uhrzeit und Ort. Kursiv: nur der Titel des Theaterstücks. Alles andere normal. Wir laden euch ganz herzlich zu unserer Aufführung ein. Wir spielen das Stück Der Löwe und die Maus. Sie findet am Freitag um 15 Uhr in der Aula statt. Kommt bitte alle, es wird sehr schön. herzlich (fett), Der Löwe und die Maus (normal), Freitag (normal), 15 Uhr (normal), Aula (normal), alle (kursiv), sehr schön (fett) → Lösung: herzlich: normal Der Löwe und die Maus: kursiv Freitag: fett 15 Uhr: fett Aula: fett alle: normal sehr schön: normal
+  - Nr. 1: Räum den Zettel an die Eltern auf: Hebe nur hervor, was sie suchen. Manche Wörter stimmen schon. Liebe Eltern, bald ist unser toller Ausflug. Wir sehen am 12. Mai das Stück Der Froschkönig. Treffpunkt ist um 8 Uhr am Bahnhof. Bitte geben Sie jedem Kind ein leckeres Brot mit. toller (fett), 12. Mai (normal), Der Froschkönig (normal), 8 Uhr (normal), Bahnhof (fett), leckeres (kursiv), sehen (normal), Brot (normal) → Lösung: toller: normal 12. Mai: fett Der Froschkönig: kursiv 8 Uhr: fett Bahnhof: fett leckeres: normal sehen: normal Brot: normal
+  - Nr. 2: Räum den Aushang auf: Hebe nur hervor, was der Leser sucht. Manche Wörter stimmen schon. Wir laden euch ganz herzlich zu unserer Aufführung ein. Wir spielen das Stück Der Löwe und die Maus. Sie findet am Freitag um 15 Uhr in der Aula statt. Kommt bitte alle, es wird sehr schön. herzlich (fett), Der Löwe und die Maus (normal), Freitag (normal), 15 Uhr (normal), Aula (fett), alle (kursiv), sehr schön (fett), spielen (normal), bitte (normal) → Lösung: herzlich: normal Der Löwe und die Maus: kursiv Freitag: fett 15 Uhr: fett Aula: fett alle: normal sehr schön: normal spielen: normal bitte: normal
 
 ### Aufgabe formatieren-grenzfall
 
@@ -178,10 +178,10 @@ Nr. | a.satz | a.wort | a.m1 | a.m2 | Zur Wahl | Lösung | F1 | F2
 - Aufgabe: Die Klasse hängt für Eltern und Kinder diesen Text an die Tür: „**Lesenacht!** *Am* **Freitag**, *3. März*, **ab** 18 Uhr **lesen** wir in der Aula aus dem Buch Momo. **Achtung:** Diesmal ist der Eingang nicht vorn, sondern an der Turnhalle. *Wir bringen Kissen mit.* **Es wird richtig gemütlich.**“ Schreib den Aushang neu (im Textprogramm oder auf Papier), mit Überschrift und Absätzen. Hebe nur hervor, was die Leser suchen, und begründe in einem Satz eine Stelle, bei der du überlegen musstest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Fett sind „3. März“, „18 Uhr“ und „Aula“: Danach sucht, wer kommen will. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
+  - P1 (Inhalt) Fett sind „Freitag, 3. März“, „18 Uhr“ und „Aula“: Danach sucht, wer kommen will. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
   - P2 (Inhalt) Auch „Turnhalle“ ist fett, weil der Eingang anders ist als sonst und man sonst vor der falschen Tür steht. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
-  - P3 (Inhalt) „Momo“ ist kursiv oder steht in Anführungszeichen, weil es ein Buchtitel ist. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
-  - P4 (Inhalt) „Achtung“, „lesen“ und „richtig gemütlich“ sind normal, weil niemand nach ihnen sucht. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
-- Musterantwort: **Einladung zur Lesenacht** Am Freitag, **3. März**, ab **18 Uhr** lesen wir in der **Aula** aus dem Buch *Momo*. Diesmal ist der Eingang nicht vorn, sondern an der **Turnhalle**. Wir bringen Kissen mit. Es wird richtig gemütlich. *Überlegt habe ich bei „Turnhalle“: Sie ist wichtig, weil der Eingang neu ist.*
+  - P3 (Inhalt) „Momo“ ist kursiv oder in Anführungszeichen; „Achtung“ und „richtig gemütlich“ sind normal, weil niemand danach sucht. Quelle: [/rechner/formatieren/#regel](../../../rechner/formatieren/#regel)
+  - P4 (Inhalt) Der Aushang hat eine Überschrift, und Termin, Eingang und Mitbringen stehen in eigenen Absätzen. Quelle: [/rechner/gliedern/#regel](../../../rechner/gliedern/#regel)
+- Musterantwort: **Einladung zur Lesenacht** Am **Freitag, 3. März**, ab **18 Uhr** lesen wir in der **Aula** aus dem Buch *Momo*. Diesmal ist der Eingang nicht vorn, sondern an der **Turnhalle**. Wir bringen Kissen mit. Es wird richtig gemütlich. *Überlegt habe ich bei „Turnhalle“: Sie ist wichtig, weil der Eingang neu ist.*
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#formatieren-programm](../?via=tutor#formatieren-programm)

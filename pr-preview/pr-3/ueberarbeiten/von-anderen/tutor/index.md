@@ -71,7 +71,7 @@ notiert, was es ändern will.
 Dabei sprichst du über den Text, nicht über die Person. Und wer den Text geschrieben hat, entscheidet: Ein Vorschlag
 kann auch falsch sein.
 
-**Merke: Nenne die Stelle und sag, was sie mit dem Leser macht.**
+**Merke: Nenne die Stelle und sag, was dir dort fehlt oder gefällt.**
 
 ### Übungen
 
@@ -195,7 +195,7 @@ kann auch falsch sein.
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mein Lob nennt den Elefantensatz: Man sieht vor sich, wie das Heu mit dem Rüssel auf den Rücken kommt. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
   - P2 (Inhalt) Meine Frage zeigt eine unklare Stelle: Wer ging weg, der Pfleger oder der Elefant? Oder: Was war toll? Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
-  - P3 (Inhalt) Mein Vorschlag nennt, was der Leser am Anfang braucht: wer „wir“ ist oder wann ihr im Zoo wart. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
+  - P3 (Inhalt) Mein Vorschlag nennt eine Stelle und was dort stehen soll, zum Beispiel wann ihr im Zoo wart oder „Der Elefant ging weg“. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
   - P4 (Inhalt) Mit Bens Satz kann Mia nichts ändern, weil er keine Stelle nennt. Sie kann nachfragen, welche Stelle er meint. Quelle: [/ueberarbeiten/von-anderen/#regel](../../../ueberarbeiten/von-anderen/#regel)
 - Musterantwort: **Lob:** Den Satz mit dem Heu sehe ich richtig vor mir. **Frage:** Wer ging weg, der Pfleger oder der Elefant? **Vorschlag:** Schreib in den ersten Satz, wann ihr mit der Klasse im Zoo wart. Mit Bens Rückmeldung kann Mia wenig anfangen; sie kann ihn fragen, welche Stelle er meint.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

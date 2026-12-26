@@ -61,14 +61,15 @@ Theater, wird gut.“
 
 ### Eine Frage nach der anderen
 
-In Jonas’ Einladung steckt mehr als ein Fehler. Beim bloßen Durchlesen sieht man oft nur einen Teil. Darum ist
-die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: jedes Mal mit nur **einer** Frage der
+In Jonas’ Einladung steckt mehr als ein Fehler, und beim bloßen Durchlesen sieht man oft nur einen Teil. Darum
+ist die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: jedes Mal mit nur **einer** Frage der
 Checkliste.
 
-Jede Frage hat ihre Probe. Zu *Leser und Ziel* fragst du bei jedem Satz: Braucht die Person das? Zum *Plan* legst du
-deine Stichworte daneben und hakst ab, was im Text steht. Zur *Überschrift* prüfst du, ob sie zum ganzen Text passt.
-Ob alles *verständlich* ist, hörst du, wenn du laut liest: Du stockst, oder dasselbe Wort klingt immer wieder. „Der
-Hamster ist klein. Der Hamster frisst.“ wird zu „Unser Hamster ist klein. Er frisst gern.“
+Jede Frage hat ihre Probe. Zu *Leser und Ziel* fragst du bei jedem Satz: Braucht die Person das, und passt er
+zu ihr? Dabei fällt „Hallo Leute“ auf, das zu Großeltern nicht passt. Zum *Plan* legst du deine Stichworte
+daneben und hakst ab: Der Ort steht im Plan, aber nicht im Text. Zur *Überschrift* prüfst du, ob sie zum ganzen
+Text passt. Jonas hat noch keine. Ob alles *verständlich* ist, hörst du, wenn du laut liest: „Theater Theater,
+wird gut“ stockt. Besser ist: „Liebe Oma, lieber Opa, am Freitag spielen wir in der Aula Theater.“
 
 **Merke: Such zu jedem Mangel die Stelle, ändere sie und lies sie noch einmal.**
 
@@ -135,7 +136,7 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Fol
 
 ### Aufgabe checkliste-frage
 
-- Aufgabe: „In einem Text an **{a.leser}** steht: „{a.satz}“ Bei welcher Frage fällt dieser Satz durch?“
+- Aufgabe: „Dieser Entwurf geht an **{a.leser}**: „{a.satz}“ Bei welcher Frage fällt der Entwurf durch?“
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Frag: Passt er zum Leser? Steht er an der richtigen Stelle? Ist es eine Überschrift? Verstehe ich ihn, und klingt nichts doppelt?“
 - Typische Fehler und was die App sagt:
@@ -147,14 +148,14 @@ Interaktiv: Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Fol
 
 ```
 Nr. | a.leser | a.satz | a.m1 | a.m2 | a.m3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | die Schülerzeitung | Warum wir losgingen, steht ganz unten, nach dem Heimweg. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Plan | Leser und Ziel | Überschrift | verständlich, ohne Wiederholung
-2 | die Eltern | Ganz oben steht groß „Die Kuchentheke“, darunter lädt der Text zum ganzen Sommerfest ein. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
-3 | die Eltern | Mein Fahrrad hat eine neue Klingel. | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift | verständlich, ohne Wiederholung
-4 | ein neues Kind | Ben gab Ali das Buch, weil er es ihm geben wollte, als er es hatte. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift
-5 | die Schulleiterin | Na, was geht? Wir wollen die Aula. | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift | verständlich, ohne Wiederholung
-6 | die Klasse | Ganz oben steht groß „Der Staffelstab“, darunter berichtet der Text vom ganzen Sporttag. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
-7 | die Eltern | Der Ausflug war schön, und der Ausflug war lang, und der Ausflug war gut. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift
-8 | die Eltern | Nach dem Gruß: Das Fest ist übrigens in der Aula. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Plan | Leser und Ziel | Überschrift | verständlich, ohne Wiederholung
+1 | die Schülerzeitung | Überschrift: Bei der Feuerwache. Text: Um 12 Uhr gingen wir heim. Um 8 Uhr waren wir an der Schule losgegangen, weil wir die Autos sehen wollten. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Plan | Leser und Ziel | Überschrift | verständlich, ohne Wiederholung
+2 | die Eltern | Überschrift: Die Kuchentheke. Text: Wir laden Sie zum Sommerfest mit Spielen, Musik und Kuchen ein. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
+3 | die Eltern | Überschrift: Elternabend. Text: Wir laden Sie zum Elternabend ein. Mein Fahrrad hat eine neue Klingel. | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift | verständlich, ohne Wiederholung
+4 | ein neues Kind | Überschrift: Unser Lesetag. Text: Ben gab Ali das Buch, weil er es ihm geben wollte, als er es hatte. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift
+5 | die Schulleiterin | Überschrift: Bitte um die Aula. Text: Na, was geht? Wir wollen die Aula. | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift | verständlich, ohne Wiederholung
+6 | die Klasse | Überschrift: Der Staffelstab. Text: Am Sporttag liefen, sprangen und warfen wir. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Überschrift | Leser und Ziel | Plan | verständlich, ohne Wiederholung
+7 | die Eltern | Überschrift: Unser Ausflug. Text: Der Ausflug war schön, und der Ausflug war lang, und der Ausflug war gut. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Steht der Satz an der richtigen Stelle im Text? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | verständlich, ohne Wiederholung | Leser und Ziel | Plan | Überschrift
+8 | die Eltern | Überschrift: Klassenfest. Text: Viele Grüße, Ihre Klasse. Das Fest ist in der Aula. | Frag: Passt der Satz zu diesem Leser und braucht er ihn? | Frag: Sagt die Überschrift, worum es im ganzen Text geht? | Frag: Verstehst du den Satz beim ersten Lesen, und klingt kein Wort zu oft? | Leser und Ziel; Plan; Überschrift; verständlich, ohne Wiederholung | Plan | Leser und Ziel | Überschrift | verständlich, ohne Wiederholung
 ```
 
 ### Aufgabe checkliste-pruefen
@@ -263,6 +264,6 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - P2 (Inhalt) Zu Frage 4: „die Katze“ klingt dreimal hintereinander; im neuen Text schreibe ich danach „sie“. Quelle: [/ueberarbeiten/checkliste/#regel](../../../ueberarbeiten/checkliste/#regel)
   - P3 (Inhalt) Herr Baum erfährt, dass er die Katze von Freitag bis Sonntag morgens und abends füttern soll. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
   - P4 (Inhalt) Er weiß, dass das Futter im Flur steht und dass ich ihm am Donnerstag den Schlüssel bringe. Quelle: [/ziel/wer-liest/#regel](../../../ziel/wer-liest/#regel)
-- Musterantwort: *Frage 1:* „Mach mal“ sagt Herrn Baum nicht, was er tun soll. *Frage 4:* „die Katze“ klingt dreimal. „Lieber Herr Baum, ich bin von Freitag bis Sonntag weg. Könnten Sie bitte morgens und abends meine Katze füttern? Ihr Futter steht im Flur. Den Schlüssel bringe ich Ihnen am Donnerstag. Vielen Dank! Lea“
+- Musterantwort: *Frage 1:* „Mach mal“ sagt Herrn Baum nicht, was er tun soll. *Frage 4:* „die Katze“ klingt dreimal. „Lieber Herr Baum, ich bin von Freitag bis Sonntag weg. Könnten Sie bitte meine Katze versorgen? Füttern Sie sie morgens und abends. Das Futter steht im Flur. Den Schlüssel bringe ich Ihnen am Donnerstag. Vielen Dank! Viele Grüße, …“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#checkliste-eigener](../?via=tutor#checkliste-eigener)
