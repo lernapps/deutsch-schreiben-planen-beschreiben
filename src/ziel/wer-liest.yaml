@@ -7,6 +7,11 @@ scope: |
   unterhalten. Sie erkennen an einem Satz, welches Ziel er hat, und leiten aus Adressat und Ziel ab, wie der Text sein
   muss.
 blocks:
+  - type: text
+    text: |
+      Du schreibst eine Nachricht, und niemand tut, was du wolltest. Oft liegt das nicht an der Rechtschreibung. Beim
+      Schreiben war nicht klar, **wer** liest und **was** dann passieren soll. Wie du das klärst, probierst du hier an einem
+      Hamster aus.
   - type: section
     id: einstieg
     title: Krümel braucht ein Zuhause
@@ -36,21 +41,24 @@ blocks:
           vorher weißt, wer liest und was danach passieren soll.
   - type: section
     id: regel
-    title: Die erste Station
+    title: "Warum nur eine Nachricht hilft"
     blocks:
       - type: text
         text: |
-          Jeder Text hat einen Leser. Beim Schreiben heißt er **Adressat**. Bevor du schreibst, stellst du dir zwei
-          Fragen: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Die Antwort auf die zweite
-          Frage ist dein **Ziel**.
+          Die drei anderen Nachrichten sind freundlich, und trotzdem bekommt Krümel damit kein Zuhause: Einmal lesen
+          Kinder, die nicht entscheiden dürfen, einmal fehlt die Bitte, einmal erfahren die Eltern nur, was er frisst.
+
+          Darum fragst du vor dem Schreiben zweierlei. **Wer liest das?** Diese Person heißt **Adressat**. Und: **Was soll
+          sie danach wissen oder tun?** Das ist dein **Ziel**: informieren, anleiten, um etwas bitten oder unterhalten.
+          „Der Ausflug endet um 15 Uhr“ informiert die Eltern, „Bitte holen Sie uns ab“ bittet sie.
+
+          **Merke: Schreib erst, wenn du weißt, wer liest und was er danach wissen oder tun soll.**
       - type: definition
         term: Adressat
         explanation: Der Adressat ist die Person oder Gruppe, für die du schreibst.
       - type: text
         text: |
-          So sieht das am Schreibfahrplan aus. Oben steht der Auftrag: der **Anlass** (warum man schreibt), der
-          **Adressat** und die **Schreibform** (welche Art Text). Das Ziel steckt hier in der Schreibform: eine Bitte.
-          Dieser Plan vom Auftrag bis zum fertigen Text heißt **Schreibfahrplan**. Darunter stehen seine vier Stationen. Du bist an Station 1, die anderen lernst du später.
+          Das ist die erste von vier Stationen im **Schreibfahrplan**:
       - type: vue-component
         id: fahrplan-station-1
         component: SchreibfahrplanAnzeige
@@ -73,31 +81,6 @@ blocks:
         nojs: |
           Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten. Hier bist du
           an Station 1: Für wen schreibe ich, und wozu?
-      - type: table
-        caption: Welches Ziel kann ein Text haben?
-        header: [Ziel, Der Leser soll …]
-        rowHeaders: true
-        rows:
-          - [informieren, "etwas wissen."]
-          - [anleiten, "etwas nachmachen können."]
-          - [um etwas bitten, "etwas für dich tun."]
-          - [unterhalten, "Spaß haben oder staunen."]
-      - type: example
-        title: Ein Leser, zwei Ziele
-        blocks:
-          - type: text
-            text: |
-              An die Eltern: „Der Ausflug endet um 15 Uhr am Bahnhof.“ Das Ziel ist **informieren**.
-
-              An dieselben Eltern: „Bitte holen Sie uns dort ab.“ Das Ziel ist **um etwas bitten**.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Kläre zuerst: **Wer liest das?** Und: **Was soll mein Leser danach wissen oder tun?** Schreib dann.
-
-              Typischer Fehler: Du schreibst für dich selbst. Du weißt, was du meinst. Dein Leser weiß es nicht.
   - type: section
     id: uebung
     title: Übungen
@@ -176,7 +159,7 @@ blocks:
             info: "Höflich, aber welches Tor?"
           - text: "Dass Tim die Bitte selbst geschrieben und unterschrieben hat."
             correct: false
-            info: "Der Name steht da. Es fehlt, was er tun soll."
+            info: "Der Name steht da. Es fehlt, welches Tor und bis wann."
         explanation: "Frag: Kann der Leser mit diesem Text handeln?"
       - type: single-choice
         id: wer-liest-planen
@@ -203,7 +186,7 @@ blocks:
         options:
           - text: "„Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“"
             correct: false
-            info: "Kürzer ist es nicht leichter: „ermittelt“ kennt er vielleicht nicht."
+            info: "Andere Wörter, aber nicht leichter: „ermittelt“ kennt er vielleicht nicht."
           - text: "„Der Jüngste darf anfangen. Dann geht es reihum.“"
             correct: false
             info: "Leicht zu verstehen, aber es ist eine andere Regel."
@@ -216,13 +199,35 @@ blocks:
         explanation: "Für den Leser leichter schreiben, ohne den Inhalt zu ändern."
   - type: section
     id: schreiben
-    title: Du bist dran
+    title: "Du bist dran"
     blocks:
       - type: open-task
         id: wer-liest-eigene
-        task: "Dein Fahrrad hat einen Platten, und du kommst deshalb später zum Treffen. Schreib eine kurze Nachricht an die Leiterin deiner Gruppe, Frau Kaya."
+        task: |
+          Um 14:40 Uhr hat Tims Fahrrad einen Platten. Seine Wandergruppe fährt um **15:10 Uhr** mit dem Bus los, die Leiterin,
+          Frau Kaya, wartet an der Haltestelle. Tim tippt: „Hallo, mein Rad ist kaputt. So ein Pech! Bis dann, Tim“
+
+          Tims Notizen: *zu Fuß erst um 15:25 an der Haltestelle · nächster Bus 15:40 Uhr, um 16 Uhr an der Waldhaltestelle ·
+          jemand muss mich dort abholen · neue Wanderschuhe*
+
+          1. Was kann Frau Kaya nach Tims Nachricht nicht entscheiden? Schreib einen Satz.
+          2. Schreib die Nachricht für Tim neu.
         answer: [text, photo]
         points:
-          - { text: "Die Anrede passt zu einer Erwachsenen.", source: /ziel/passend-schreiben/#regel }
-          - { text: "Frau Kaya erfährt, warum du später kommst und wann.", source: /ziel/wer-liest/#regel }
-        solution: "Liebe Frau Kaya, mein Fahrrad hat einen Platten. Ich komme deshalb erst um halb vier zum Treffen. Viele Grüße, Mia"
+          - text: |-
+              Frau Kaya erfährt, dass ich den Bus um 15:10 Uhr nicht schaffe und sie nicht auf mich warten soll.
+            source: /ziel/wer-liest/#regel
+          - text: |-
+              Sie erfährt, wie ich nachkomme: mit dem Bus um 15:40 Uhr, um 16 Uhr an der Waldhaltestelle.
+            source: /ziel/wer-liest/#regel
+          - text: |-
+              Ich bitte um etwas Bestimmtes: Jemand soll mich um 16 Uhr dort abholen.
+            source: /ziel/wer-liest/#regel
+          - text: |-
+              Die Wanderschuhe und „So ein Pech“ habe ich weggelassen, weil Frau Kaya damit nichts entscheiden kann.
+            source: /ziel/wer-liest/#regel
+        solution: |
+          1. Frau Kaya weiß nicht, ob sie mit der Gruppe warten soll.
+          2. „Sehr geehrte Frau Kaya, mein Fahrrad hat einen Platten, ich schaffe den Bus um 15:10 Uhr nicht. Bitte warten Sie
+          nicht auf mich. Ich nehme den Bus um 15:40 Uhr und bin um 16 Uhr an der Waldhaltestelle. Kann mich dort jemand
+          abholen? Viele Grüße, Tim“

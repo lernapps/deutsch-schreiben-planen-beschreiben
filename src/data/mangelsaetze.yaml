@@ -1,8 +1,8 @@
-# Ein Satz mit Mangel und die Frage, an der er durchfällt (generated checkliste-frage). Für diese App geschrieben
+# Ein kurzer Text mit genau einem Mangel und die Frage, an der er durchfällt (generated checkliste-frage). Für diese App geschrieben
 # (CC BY 4.0). Vier Fragen, je zwei Sätze.
 - {
     leser: die Schulleiterin,
-    satz: "Na, was geht? Wir wollen die Aula.",
+    satz: "Überschrift: Bitte um die Aula. Text: Na, was geht? Wir wollen die Aula.",
     frage: "Leser und Ziel",
     w1: "Plan",
     m1: "Frag: Steht der Satz an der richtigen Stelle im Text?",
@@ -13,7 +13,7 @@
   }
 - {
     leser: die Eltern,
-    satz: "Mein Fahrrad hat eine neue Klingel.",
+    satz: "Überschrift: Elternabend. Text: Wir laden Sie zum Elternabend ein. Mein Fahrrad hat eine neue Klingel.",
     frage: "Leser und Ziel",
     w1: "Plan",
     m1: "Frag: Steht der Satz an der richtigen Stelle im Text?",
@@ -24,7 +24,7 @@
   }
 - {
     leser: die Schülerzeitung,
-    satz: "Warum wir losgingen, steht ganz unten, nach dem Heimweg.",
+    satz: "Überschrift: Bei der Feuerwache. Text: Um 12 Uhr gingen wir heim. Um 8 Uhr waren wir an der Schule losgegangen, weil wir die Autos sehen wollten.",
     frage: "Plan",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
@@ -35,7 +35,7 @@
   }
 - {
     leser: die Eltern,
-    satz: "Nach dem Gruß: Das Fest ist übrigens in der Aula.",
+    satz: "Überschrift: Klassenfest. Text: Viele Grüße, Ihre Klasse. Das Fest ist in der Aula.",
     frage: "Plan",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
@@ -46,7 +46,7 @@
   }
 - {
     leser: die Eltern,
-    satz: "Ganz oben steht groß „Die Kuchentheke“, darunter lädt der Text zum ganzen Sommerfest ein.",
+    satz: "Überschrift: Die Kuchentheke. Text: Wir laden Sie zum Sommerfest mit Spielen, Musik und Kuchen ein.",
     frage: "Überschrift",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
@@ -57,7 +57,7 @@
   }
 - {
     leser: die Klasse,
-    satz: "Ganz oben steht groß „Der Staffelstab“, darunter berichtet der Text vom ganzen Sporttag.",
+    satz: "Überschrift: Der Staffelstab. Text: Am Sporttag liefen, sprangen und warfen wir.",
     frage: "Überschrift",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
@@ -68,7 +68,7 @@
   }
 - {
     leser: ein neues Kind,
-    satz: "Ben gab Ali das Buch, weil er es ihm geben wollte, als er es hatte.",
+    satz: "Überschrift: Unser Lesetag. Text: Ben gab Ali das Buch, weil er es ihm geben wollte, als er es hatte.",
     frage: "verständlich, ohne Wiederholung",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",
@@ -79,7 +79,7 @@
   }
 - {
     leser: die Eltern,
-    satz: "Der Ausflug war schön, und der Ausflug war lang, und der Ausflug war gut.",
+    satz: "Überschrift: Unser Ausflug. Text: Der Ausflug war schön, und der Ausflug war lang, und der Ausflug war gut.",
     frage: "verständlich, ohne Wiederholung",
     w1: "Leser und Ziel",
     m1: "Frag: Passt der Satz zu diesem Leser und braucht er ihn?",

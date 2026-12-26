@@ -6,6 +6,10 @@ scope: |
   Die Kinder geben mit der Textlupe genaue Rückmeldungen (Lob, Frage, Vorschlag) zu Texten anderer und entscheiden,
   welche Vorschläge sie übernehmen.
 blocks:
+  - type: text
+    text: |
+      Mit der Checkliste findest du viel selbst. Was nur in deinem Kopf steht, merkst du aber oft nicht: Du weißt, wen du mit
+      „er“ meinst. Jemand, der deinen Text zum ersten Mal liest, weiß es nicht.
   - type: section
     id: einstieg
     title: "„Ist gut“ hilft wenig"
@@ -33,42 +37,42 @@ blocks:
         explanation: Eine gute Rückmeldung nennt die Stelle und sagt, was fehlt oder gut ist.
   - type: section
     id: regel
-    title: Die Textlupe
+    title: "Was eine Rückmeldung brauchbar macht"
     blocks:
       - type: text
         text: |
-          In einer **Schreibkonferenz** liest ein Kind seinen Text vor, die anderen fragen und machen Vorschläge, und es
-          notiert, was es ändern will. Mit der **Textlupe** schreibst du drei Dinge
-          auf: ein **Lob**, eine **Frage** und einen **Vorschlag**. Du nennst immer die Stelle.
-      - type: table
-        caption: Die Textlupe
-        header: [Teil, So klingt das]
-        rowHeaders: true
-        rows:
-          - [Lob, "„Dein Anfang sagt gleich, wer, wann und wo.“"]
-          - [Frage, "„Was meinst du im dritten Satz mit ‚es‘?“"]
-          - [Vorschlag, "„Setz die Uhrzeit in den zweiten Satz.“"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Nenne die Stelle. Sprich über den Text, nicht über die Person. Wer seinen Text zurückbekommt, wählt selbst,
-              was er übernimmt.
+          Mit Bens „Ist gut“ kann Mia nichts anfangen: Sie erfährt nicht, **welche** Stelle gemeint ist und **was** sie dort tun
+          könnte. Alis Antwort nennt beides. Genau darauf achtet die **Textlupe**. Du schreibst drei Dinge auf: ein **Lob**
+          (was ist gelungen, etwa „Dein Anfang sagt gleich, wer, wann und wo“), eine **Frage** (was ist unklar, etwa „Was meinst
+          du im dritten Satz mit ‚es‘?“) und einen **Vorschlag** (was könnte anders sein, etwa „Setz die Uhrzeit in den zweiten
+          Satz“). In einer **Schreibkonferenz** liest ein Kind seinen Text vor, die anderen fragen und schlagen vor, und es
+          notiert, was es ändern will.
 
-              Typischer Fehler: „Ist gut“ oder „Ist schlecht“.
+          Dabei sprichst du über den Text, nicht über die Person. Und wer den Text geschrieben hat, entscheidet: Ein Vorschlag
+          kann auch falsch sein.
+
+          **Merke: Nenne die Stelle und sag, was dir dort fehlt oder gefällt.**
   - type: section
     id: uebung
     title: Übungen
     blocks:
-      - type: matching
+      - type: single-choice
         id: anderen-arten
-        text: Lob, Frage oder Vorschlag? Achte darauf, was der Satz will, nicht nur auf das Satzzeichen.
-        pairs:
-          - { left: "„Lass den Schluss genau so, er fasst alles zusammen.“", right: Lob }
-          - { left: "„Wen du mit ‚sie‘ meinst, habe ich nicht verstanden.“", right: Frage }
-          - { left: "„Könntest du am Anfang noch den Tag nennen?“", right: Vorschlag }
-        explanation: Lob sagt, was gelungen ist. Eine Frage zeigt Unklares, auch ohne Fragezeichen. Ein Vorschlag sagt, was zu ändern ist, auch als Frage.
+        text: "Mia hat geschrieben: „Dann kam er und fing an.“ Welche Rückmeldung hilft ihr, diesen Satz zu verbessern?"
+        options:
+          - text: "„Wer ist ‚er‘ in deinem Satz, und womit fängt er denn an?“"
+            correct: true
+            info: "Die Frage zeigt zwei Stellen, an denen dem Leser etwas fehlt."
+          - text: "„Schreib den Satz etwas schöner, dann liest man ihn gern.“"
+            correct: false
+            info: "Was soll Mia ändern? „Schöner“ nennt keine Stelle."
+          - text: "„Du vergisst beim Schreiben immer, an deine Leser zu denken.“"
+            correct: false
+            info: "Das spricht über Mia, nicht über den Satz."
+          - text: "„Der Satz ist nicht gut, streich ihn am besten ganz weg.“"
+            correct: false
+            info: "Ohne Grund weiß Mia nicht, was nicht gut ist, und der Schritt fehlt dann."
+        explanation: Eine gute Rückmeldung zeigt, was dem Leser an einer Stelle fehlt.
       - type: vue-component
         id: anderen-hilfreich
         component: Sortieren
@@ -112,22 +116,38 @@ blocks:
             correct: false
             info: "Anrede und Gruß gehören zu einer Einladung."
         explanation: "Ein Vorschlag kann halb richtig sein. Du entscheidest mit Blick auf Leser und Ziel."
+  - type: section
+    id: schreiben
+    title: "Du bist dran"
+    blocks:
       - type: open-task
         id: anderen-textlupe
         task: |
-          Lies diesen Text: „Wir waren im Zoo. Es war toll. Dann sind wir gegangen.“ Schreib mit der Textlupe ein Lob,
-          eine Frage und einen Vorschlag dazu.
+          Mia zeigt dir ihren Bericht für die Schülerzeitung:
+
+          „Wir waren im Zoo. Der Pfleger warf dem Elefanten Heu hin, und er hob es mit dem Rüssel auf und legte es sich auf den
+          Rücken. Dann war es toll. Er ging weg. Am Ende gab es Eis.“
+
+          Ben hat ihr schon geschrieben: „Schlecht. Schreib alles neu.“
+
+          Schreib Mia mit der Textlupe ein Lob, eine Frage und einen Vorschlag. Schreib danach einen Satz dazu, was Mia mit Bens
+          Rückmeldung machen kann.
         answer: [text, photo]
         points:
-          - { text: "Lob, Frage und Vorschlag sind alle da.", source: /ueberarbeiten/von-anderen/#regel }
-          - {
-              text: "Jeder Teil nennt eine Stelle oder ein Wort aus dem Text.",
-              source: /ueberarbeiten/von-anderen/#regel,
-            }
-          - {
-              text: "Die Rückmeldung spricht über den Text, nicht über die Person.",
-              source: /ueberarbeiten/von-anderen/#regel,
-            }
+          - text: |-
+              Mein Lob nennt den Elefantensatz: Man sieht vor sich, wie das Heu mit dem Rüssel auf den Rücken kommt.
+            source: /ueberarbeiten/von-anderen/#regel
+          - text: |-
+              Meine Frage zeigt eine unklare Stelle: Wer ging weg, der Pfleger oder der Elefant? Oder: Was war toll?
+            source: /ueberarbeiten/von-anderen/#regel
+          - text: |-
+              Mein Vorschlag nennt eine Stelle und was dort stehen soll, zum Beispiel wann ihr im Zoo wart oder „Der Elefant ging weg“.
+            source: /ueberarbeiten/von-anderen/#regel
+          - text: |-
+              Mit Bens Satz kann Mia nichts ändern, weil er keine Stelle nennt. Sie kann nachfragen, welche Stelle er meint.
+            source: /ueberarbeiten/von-anderen/#regel
         solution: |
-          **Lob:** Der erste Satz sagt gleich, wo ihr wart. **Frage:** Was genau war „toll“? **Vorschlag:** Erzähle
-          im zweiten Satz, was ihr gesehen habt, etwa die Pinguine beim Füttern.
+          **Lob:** Den Satz mit dem Heu sehe ich richtig vor mir. **Frage:** Wer ging weg, der Pfleger oder der Elefant?
+          **Vorschlag:** Schreib in den ersten Satz, wann ihr mit der Klasse im Zoo wart.
+
+          Mit Bens Rückmeldung kann Mia wenig anfangen; sie kann ihn fragen, welche Stelle er meint.

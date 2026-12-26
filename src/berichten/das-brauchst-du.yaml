@@ -5,6 +5,10 @@ recap: deutsch/tempus-praesens-praeteritum
 scope: |
   Wiederholung: Die Kinder erkennen Präsens und Präteritum und ordnen Sätze auf dem Zeitstrahl ein.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt beschreiben und anleiten. Als Nächstes **berichtest** du: Du sagst jemandem, der nicht dabei war,
+      was geschehen ist. Weil es dann schon vorbei ist, brauchst du die Zeitform der Vergangenheit. Die frischst du hier auf.
   - type: section
     id: regel
     title: Jetzt oder vorher?

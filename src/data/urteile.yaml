@@ -8,9 +8,9 @@
     w1: passt,
     m1: "„Ey“ und „kriegen“ sagt man unter Freunden, nicht zur Schulleiterin.",
     w2: zu schwer zu verstehen,
-    m2: "Jedes Wort ist leicht zu verstehen. Schau auf den Ton.",
+    m2: "Jedes Wort ist leicht zu verstehen. Würdest du so mit diesem Leser sprechen?",
     w3: es fehlt etwas,
-    m3: "Es wird um einen Raum gebeten. Schau zuerst auf den Ton.",
+    m3: "Es wird um einen Raum gebeten. Würdest du so mit diesem Leser sprechen?",
   }
 - {
     leser: die Schulleiterin Frau Demir,
@@ -32,7 +32,7 @@
     w1: passt,
     m1: "Würdest du wissen, wann und wo du hinkommen sollst?",
     w2: zu locker,
-    m2: "Der Ton ist freundlich. Such nach den Angaben, die fehlen.",
+    m2: "Der Ton ist freundlich. Könnte der Leser mit dem Satz schon handeln?",
     w3: zu schwer zu verstehen,
     m3: "Jedes Wort ist leicht. Aber der Leser kann nichts tun.",
   }
@@ -56,9 +56,9 @@
     w1: passt,
     m1: "Würde ein Erstklässler „frequentiere“ verstehen?",
     w2: zu locker,
-    m2: "Der Satz klingt sogar sehr förmlich. Schau auf die Wörter.",
+    m2: "Der Satz klingt sogar sehr förmlich. Würde dieser Leser jedes Wort kennen?",
     w3: es fehlt etwas,
-    m3: "Ein Weg steht da. Schau auf die Wörter.",
+    m3: "Ein Weg steht da. Würde dieser Leser jedes Wort kennen?",
   }
 - {
     leser: ein Kind aus der ersten Klasse,
@@ -118,7 +118,7 @@
     w2: es fehlt etwas,
     m2: "Tag, Zeit und Ort stehen da. Schau, wie der Satz klingt.",
     w3: zu schwer zu verstehen,
-    m3: "Die Wörter sind leicht. Der Ton stimmt nicht.",
+    m3: "Die Wörter sind leicht. Würdest du so mit diesem Leser sprechen?",
   }
 - {
     leser: die Bäckerin Frau Otto,
@@ -152,7 +152,7 @@
     w1: passt,
     m1: "„Leute“ und „checkt das mal“ sagt man nicht zu Eltern.",
     w2: es fehlt etwas,
-    m2: "Die Uhrzeit steht da. Schau zuerst auf den Ton.",
+    m2: "Die Uhrzeit steht da. Würdest du so mit diesem Leser sprechen?",
     w3: zu schwer zu verstehen,
     m3: "Die Wörter sind leicht, nur zu locker.",
   }

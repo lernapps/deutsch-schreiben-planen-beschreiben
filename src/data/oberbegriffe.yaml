@@ -17,7 +17,7 @@
     w2: Kleidung und Gepäck,
     m2: "Es geht ums Fahren, nicht ums Mitnehmen.",
     w3: Erlebnisse,
-    m3: "Das sind Angaben zum Hinkommen.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Zugfahrt, Umsteigen, Fußweg",
@@ -27,7 +27,7 @@
     w2: Kleidung und Gepäck,
     m2: "Nichts davon nimmt man mit.",
     w3: Erlebnisse,
-    m3: "Diese Ideen beschreiben die Anreise.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Brote, Apfelsaft, Kekse",
@@ -35,9 +35,9 @@
     w1: Weg und Anreise,
     m1: "Damit kommt niemand ans Ziel.",
     w2: Kleidung und Gepäck,
-    m2: "Man trägt sie mit, aber gemeinsam ist ihnen, dass man sie verzehrt.",
+    m2: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
     w3: Erlebnisse,
-    m3: "Diese Ideen kann man essen oder trinken.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Würstchen, Salat, Wasser",
@@ -45,9 +45,9 @@
     w1: Weg und Anreise,
     m1: "Damit kommt niemand ans Ziel.",
     w2: Kleidung und Gepäck,
-    m2: "Gemeinsam ist ihnen, dass man sie verzehrt.",
+    m2: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
     w3: Erlebnisse,
-    m3: "Diese Ideen kann man essen oder trinken.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Obstteller, Tee, Kuchen",
@@ -55,9 +55,9 @@
     w1: Weg und Anreise,
     m1: "Das hat nichts mit dem Hinkommen zu tun.",
     w2: Kleidung und Gepäck,
-    m2: "Gemeinsam ist ihnen, dass man sie verzehrt.",
+    m2: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
     w3: Erlebnisse,
-    m3: "Diese Ideen gehören zum Essen.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Regenjacke, Mütze, Gummistiefel",
@@ -65,9 +65,9 @@
     w1: Essen und Trinken,
     m1: "Nichts davon kann man essen.",
     w2: Weg und Anreise,
-    m2: "Es geht um das, was man anzieht.",
+    m2: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
     w3: Erlebnisse,
-    m3: "Das sind Dinge zum Anziehen.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Rucksack, Trinkflasche, Sitzkissen",
@@ -75,9 +75,9 @@
     w1: Essen und Trinken,
     m1: "Eine Flasche kann man nicht essen. Was haben alle drei gemeinsam?",
     w2: Weg und Anreise,
-    m2: "Diese Dinge bringt man mit.",
+    m2: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
     w3: Erlebnisse,
-    m3: "Das sind Dinge, die man einpackt.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Turnschuhe, Handschuhe, Sonnenhut",
@@ -85,9 +85,9 @@
     w1: Essen und Trinken,
     m1: "Nichts davon kann man essen.",
     w2: Weg und Anreise,
-    m2: "Es geht um das, was man anzieht.",
+    m2: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
     w3: Erlebnisse,
-    m3: "Das sind Dinge zum Anziehen.",
+    m3: "Prüf jedes der drei Wörter: Passt dieser Oberbegriff wirklich zu allen?",
   }
 - {
     ideen: "Spuren gesucht, Reh gesehen, Turm bestiegen",

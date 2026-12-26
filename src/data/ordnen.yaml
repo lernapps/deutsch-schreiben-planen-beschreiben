@@ -55,16 +55,21 @@
     - {
         id: z3,
         platz: 3,
-        text: "Ich streiche Ideen, die nicht zum Ziel passen.",
-        hinweis: "Was kann man erst streichen?",
+        text: "Ich ordne die Ideen an Äste mit Oberbegriffen.",
+        hinweis: "Was muss schon da sein, damit man es ordnen kann?",
       }
     - {
         id: z4,
         platz: 4,
-        text: "Ich ordne die übrigen Ideen in Anfang, Mitte und Schluss.",
-        hinweis: "Was wird geordnet?",
+        text: "Ich streiche, was der Leser nicht braucht.",
+        hinweis: "Was hilft dir, die Ideen vor dem Streichen zu überblicken?",
       }
-    - { id: z5, platz: 5, text: "Ich schreibe nach diesem Plan meinen Text.", hinweis: "Wonach schreibt man?" }
+    - {
+        id: z5,
+        platz: 5,
+        text: "Ich lege die Reihenfolge fest und schreibe.",
+        hinweis: "Was gehört erst an den Schluss?",
+      }
 # ---------- beschreiben: vom Ganzen zum Einzelnen
 - id: besch-rucksack
   auftrag: "Du beschreibst deinen Rucksack für das Fundbüro."
@@ -146,21 +151,16 @@
     - { id: h4, platz: 4, text: "Am Arm hängt eine gelbe Tasche.", hinweis: "Wann kommen die Gegenstände?" }
 # ---------- anleiten
 - id: weg-fest
-  auftrag: "Du erklärst deinem Cousin den Weg zur Feier. Er steht am Bahnhof."
+  auftrag: "Du erklärst deinem Cousin den Weg zur Feier. Er steht am Marktplatz."
   saetze:
-    - { id: wf1, platz: 1, text: "Geh aus dem Bahnhof und bieg links ab.", hinweis: "Wo beginnt der Weg?" }
+    - { id: wf1, platz: 1, text: "Geh vom Marktplatz los und bieg links ab.", hinweis: "Wo beginnt der Weg?" }
     - {
         id: wf2,
         platz: 2,
-        text: "Geh an der Bäckerei vorbei bis zum Brunnen.",
-        hinweis: "Von wo aus kommt man zur Bäckerei?",
+        text: "Geh an der Eisdiele vorbei bis zum Denkmal.",
+        hinweis: "Von wo aus kommt man zur Eisdiele?",
       }
-    - {
-        id: wf3,
-        platz: 3,
-        text: "Am Brunnen biegst du rechts in die Gartenstraße.",
-        hinweis: "Wann ist man am Brunnen?",
-      }
+    - { id: wf3, platz: 3, text: "Am Denkmal biegst du rechts in den Rosenweg.", hinweis: "Wann ist man am Denkmal?" }
     - { id: wf4, platz: 4, text: "Dort ist es das dritte Haus auf der linken Seite.", hinweis: "Wo ist „dort“?" }
     - { id: wf5, platz: 5, text: "Klingel dann bei Familie Sommer.", hinweis: "Wann klingelt man?" }
 - id: weg-bus

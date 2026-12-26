@@ -6,6 +6,10 @@ scope: |
   Die Kinder beschreiben einen Weg in sinnvoller Reihenfolge mit Richtungen (links, rechts, geradeaus), Orientierungs-
   punkten und Ortsangaben, aus der Laufrichtung des Gehenden.
 blocks:
+  - type: text
+    text: |
+      Beim Beschreiben soll der Leser etwas erkennen. Beim **Anleiten** soll er selbst etwas tun, Schritt für Schritt. Ein
+      Fall kommt schnell: Besuch ist unterwegs zu dir, kennt die Gegend nicht und kann dich nicht sehen.
   - type: section
     id: einstieg
     title: Wie kommt Ali zum Fest?
@@ -31,28 +35,19 @@ blocks:
         explanation: Eine Wegbeschreibung nennt Richtungen und Orte in der richtigen Reihenfolge.
   - type: section
     id: regel
-    title: Richtung und Ort
+    title: "Wohin, und woran man es merkt"
     blocks:
       - type: text
         text: |
-          Sag immer, **wohin** (links, rechts, geradeaus) und **woran** man es erkennt (ein Ort, an dem man steht oder
-          vorbeikommt). Links und rechts gelten aus der Sicht der Person, die geht.
-      - type: example
-        title: Vom Start zum Ziel
-        blocks:
-          - type: text
-            text: |
-              „Geh geradeaus bis zum Brunnen. Bieg dort rechts ab. Geh bis zur Schule. Gleich danach steht dein Ziel
-              auf der linken Seite.“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Ein Satz, ein Schritt. Nenne Orte, die man sehen kann. Denk dich in die Person hinein: Sie schaut in die
-              Richtung, in die sie geht.
+          Ali hilft nur die Nachricht mit der Kirche und „links“. Sie sagt an jeder Stelle, an der er sich entscheiden muss, zwei Dinge: **wohin**
+          (links, rechts, geradeaus) und **woran** er die Stelle erkennt (die Kirche, das rote Tor). Fehlt eins davon, muss er
+          raten. Die Sätze stehen in der Reihenfolge, in der er sie unterwegs braucht.
 
-              Typischer Fehler: links und rechts von oben auf den Plan gesehen.
+          Links und rechts gelten aus der Sicht der Person, die geht. Schaust du auf einen Plan und die Person geht darauf nach
+          unten, ist ihre linke Seite nicht deine. Dreh den Plan in Gedanken so, dass sie nach oben geht, oder stell dich in ihre
+          Richtung.
+
+          **Merke: Denk dich in die Person hinein: Was sieht sie, und wohin schaut sie?**
   - type: section
     id: uebung
     title: Übungen
@@ -135,8 +130,11 @@ blocks:
         explanation: Die Richtung gilt aus der Laufrichtung, nicht aus der Sicht auf den Plan.
   - type: section
     id: schreiben
-    title: Du beschreibst einen Weg
+    title: "Du beschreibst einen Weg"
     blocks:
+      - type: text
+        text: |
+          Für Wege und Vorgänge kommt die sechste Frage zur Checkliste:
       - type: vue-component
         id: weg-liste
         component: ChecklisteAnzeige
@@ -146,16 +144,34 @@ blocks:
           texte: { data: meldungen }
         nojs: |
           Die sechste Frage: Kann jemand meinen Weg oder Vorgang Schritt für Schritt nachgehen, ohne zu fragen?
+      - type: figure
+        image: images/stadtplan.svg
+        alt: "Stadtplan. Oben liegt der Bahnhof. Von ihm führt die Bahnhofstraße nach unten zum Brunnen. Am Brunnen geht auf dem Plan nach rechts die Gartenstraße ab, nach links der Turmweg. Die Bahnhofstraße führt auch weiter nach unten. Oberhalb der Gartenstraße steht auf dem Plan rechts die Schule. Dort geht der Lindenweg nach unten ab, die Gartenstraße führt weiter. Am Lindenweg steht auf dem Plan rechts das Haus mit dem roten Tor."
+        caption: |
+          Der Plan in Worten: Oben der Bahnhof, von ihm führt die **Bahnhofstraße** nach unten zum **Brunnen**. Dort geht
+          auf dem Plan nach rechts die **Gartenstraße** ab, nach links der **Turmweg**. An der **Schule** zweigt der
+          **Lindenweg** nach unten ab. An ihm steht auf dem Plan rechts das **Haus mit dem roten Tor**.
+        source: eigene Zeichnung
+        licence: CC BY 4.0
       - type: open-task
         id: weg-eigener
         task: |
-          Beschreibe einem neuen Kind den Weg von eurem Klassenzimmer zur Turnhalle oder von deiner Haustür zur
-          nächsten Haltestelle. Schreib vier bis sechs Sätze.
+          Mia steigt am Bahnhof aus und will zu dir, in das Haus mit dem roten Tor. Sie war noch nie hier und hat keinen Plan.
+          Du siehst ihn oben. Schreib ihr den Weg in vier bis sechs Sätzen.
         answer: [text, photo]
         points:
-          - { text: "Jeder Schritt nennt eine Richtung oder einen Ort.", source: /anleiten/weg/#regel }
-          - { text: "Die Sätze stehen in der Reihenfolge des Weges.", source: /anleiten/weg/#regel }
-          - { text: "Wer den Ort nicht kennt, findet ihn.", source: /ziel/wer-liest/#regel }
+          - text: |-
+              Mia geht vom Bahnhof die Bahnhofstraße entlang bis zum Brunnen.
+            source: /anleiten/weg/#regel
+          - text: |-
+              Am Brunnen biegt sie links in die Gartenstraße: Sie geht auf dem Plan nach unten, darum liegt die rechte Seite des Plans links von ihr.
+            source: /anleiten/weg/#regel
+          - text: |-
+              An der Schule biegt sie rechts in den Lindenweg.
+            source: /anleiten/weg/#regel
+          - text: |-
+              Das Haus mit dem roten Tor ist auf ihrer linken Seite.
+            source: /anleiten/weg/#regel
         solution: |
-          Verlass das Klassenzimmer und geh nach rechts bis zur Treppe. Geh die Treppe hinunter ins Erdgeschoss. Bieg
-          dort links ab und geh an der Bücherei vorbei. Die Turnhalle ist die große Tür am Ende des Gangs.
+          Geh vom Bahnhof die Bahnhofstraße geradeaus bis zum Brunnen. Bieg dort links in die Gartenstraße ab. Geh bis zur
+          Schule und bieg dort rechts in den Lindenweg. Auf der linken Seite steht das Haus mit dem roten Tor, da wohne ich.

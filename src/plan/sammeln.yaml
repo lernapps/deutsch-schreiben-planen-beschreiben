@@ -6,6 +6,10 @@ scope: |
   Die Kinder sammeln Ideen zu einem Thema in einer Mindmap, ordnen sie Ästen mit Oberbegriffen zu und streichen Ideen,
   die nicht zum Thema oder Ziel passen.
 blocks:
+  - type: text
+    text: |
+      Leser und Ziel stehen fest. Jetzt sitzt du vor dem leeren Blatt: Was kommt in den Text? Wer sofort losschreibt, merkt
+      oft erst am Ende, dass etwas Wichtiges fehlt oder etwas Unnötiges mitten drinsteht.
   - type: section
     id: einstieg
     title: Ein Zettel voller Ideen
@@ -33,12 +37,24 @@ blocks:
         explanation: Ordnen und Streichen macht aus einem Zettel voller Wörter einen Plan.
   - type: section
     id: regel
-    title: Die zweite Station
+    title: "Erst sammeln, dann ordnen, dann streichen"
     blocks:
       - type: text
         text: |
-          Station 2 des Schreibfahrplans ist der **Plan**. Er beginnt mit dem Sammeln: Du schreibst alles auf, was dir zum
-          Thema einfällt. Danach ordnest du.
+          Antons Zettel zeigt das Problem. Die Wörter stehen so da, wie sie ihm einfielen. *Brote* und *Bus* haben wenig
+          miteinander zu tun, und das *Fußballergebnis* hat mit dem Wald gar nichts zu tun. Darum geht Anton in drei
+          Schritten vor, und das ist die zweite Station des Schreibfahrplans, der **Plan**.
+
+          Zuerst **sammelt** er alles, ohne zu prüfen. Dann **ordnet** er: Was zusammengehört, bekommt einen gemeinsamen
+          Namen, den **Oberbegriff**. *Bus* gehört zum Weg, *Fuchsspur*, *Fernglas* und *Regen* zu den Erlebnissen,
+          *Brote* zum Essen. So entsteht eine **Mindmap**: das Thema in der Mitte, für jeden Oberbegriff ein **Ast**. Zum
+          Schluss **streicht** er, was der Leser nicht braucht, hier das Fußballergebnis. Dafür hilft die erste Frage:
+          Wer liest, und was soll er wissen?
+
+          **Merke: Gestrichen wird nicht, was dir nicht gefällt, sondern was dein Leser nicht braucht.**
+      - type: definition
+        term: Mindmap
+        explanation: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen.
       - type: vue-component
         id: fahrplan-station-2
         component: SchreibfahrplanAnzeige
@@ -60,26 +76,6 @@ blocks:
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
         nojs: |
           Station 2 ist der Plan: Welche Ideen brauche ich, und in welcher Reihenfolge?
-      - type: definition
-        term: Mindmap
-        explanation: In einer Mindmap steht das Thema in der Mitte. Von dort gehen Äste mit Oberbegriffen aus, an denen die Ideen hängen. Bei einem Cluster schreibst du Einfälle rund um das Thema und verbindest, was zusammengehört, noch ohne Oberbegriffe.
-      - type: table
-        caption: Die Mindmap zum Waldausflug als Liste
-        header: [Ast (Oberbegriff), Ideen daran]
-        rowHeaders: true
-        rows:
-          - [Weg, "Bus, Treffpunkt, Ankunft"]
-          - [Erlebnisse, "Fuchsspur, Fernglas, Regen"]
-          - [Essen, "Brote, Apfelsaft"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Erst sammeln, dann ordnen. Ein **Oberbegriff** fasst Ideen zusammen. Was nicht zum Thema und zum Ziel passt,
-              streichst du.
-
-              Typischer Fehler: Alles, was dir einfällt, gehört hinein.
   - type: section
     id: uebung
     title: Übungen
@@ -164,17 +160,38 @@ blocks:
         explanation: "Passt zum Thema heißt noch nicht: passt zum Ziel."
   - type: section
     id: schreiben
-    title: Du sammelst
+    title: "Du sammelst"
     blocks:
       - type: open-task
         id: sammeln-eigene
         task: |
-          Die Klasse plant ein Sommerfest. Sammle auf Papier mindestens acht Ideen als Cluster oder Mindmap. Ordne sie
-          dann drei Ästen mit Oberbegriffen zu.
+          Eure Klasse macht einen Flohmarkt. Die Nachbarn sollen kommen und, wenn sie wollen, selbst einen Stand aufbauen. Du
+          schreibst ihnen dazu einen Aushang. Auf dem Zettel der Klasse steht:
+
+          *Samstag · Waffeln · eigenen Tisch mitbringen · 10 bis 13 Uhr · unsere Mathearbeit · Spielzeug · Stand bis Mittwoch
+          anmelden · Schulhof · wer von uns am Freitag die Bänke holt · Bücher*
+
+          Zeichne auf Papier eine Mindmap mit drei Ästen. Finde die Oberbegriffe selbst, streich, was nicht hineingehört, und
+          schreib zu einer gestrichenen Idee, warum.
         answer: [text, photo]
         points:
-          - { text: "Das Thema steht in der Mitte.", source: /plan/sammeln/#regel }
-          - { text: "Jeder Ast hat einen Oberbegriff, unter den seine Ideen passen.", source: /plan/sammeln/#regel }
-          - { text: "Was nicht zum Fest passt, ist gestrichen.", source: /plan/sammeln/#regel }
+          - text: |-
+              Unter einem Ast wie „Wann und wo“ stehen Samstag, 10 bis 13 Uhr und Schulhof.
+            source: /plan/sammeln/#regel
+          - text: |-
+              Unter einem Ast wie „Das gibt es“ stehen Spielzeug, Bücher und Waffeln.
+            source: /plan/sammeln/#regel
+          - text: |-
+              Unter einem Ast wie „Mitmachen“ stehen: eigenen Tisch mitbringen und Stand bis Mittwoch anmelden.
+            source: /plan/sammeln/#regel
+          - text: |-
+              Gestrichen sind die Mathearbeit und das Bänkeholen: Die Bänke gehören zwar zum Flohmarkt, aber die Nachbarn müssen davon nichts wissen.
+            source: /plan/sammeln/#regel
         solution: |
-          **Essen:** Kuchen, Obst, Saft · **Spiele:** Sackhüpfen, Torwand · **Aufbau:** Tische, Schirme, Schilder
+          **Wann und wo:** Samstag, 10 bis 13 Uhr, Schulhof
+
+          **Das gibt es:** Spielzeug, Bücher, Waffeln
+
+          **Mitmachen:** eigenen Tisch mitbringen, Stand bis Mittwoch anmelden
+
+          *Gestrichen:* die Mathearbeit und das Bänkeholen. Die Bänke holt die Klasse, die Nachbarn können damit nichts anfangen.

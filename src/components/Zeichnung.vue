@@ -60,7 +60,7 @@ const farbe = (m: string) => farben[wert(m)] ?? "#888888";
       <line x1="56" y1="92" x2="34" y2="128" stroke-width="7" />
       <line x1="104" y1="92" x2="130" y2="128" stroke-width="7" />
       <circle cx="80" cy="55" r="27" fill="#f3d3b5" />
-      <path d="M52 55 Q52 22 80 26 Q108 22 108 55 Q100 40 80 40 Q60 40 52 55 Z" :fill="farbe('haare')" />
+      <path d="M50 72 Q44 22 80 24 Q116 22 110 72 L101 68 Q104 40 80 40 Q56 40 59 68 Z" :fill="farbe('haare')" />
       <circle cx="70" cy="56" r="2.5" fill="#222222" />
       <circle cx="90" cy="56" r="2.5" fill="#222222" />
       <path d="M70 70 Q80 77 90 70" fill="none" />

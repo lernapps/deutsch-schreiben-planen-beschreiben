@@ -32,12 +32,23 @@ Reihenfolge und Zuschnitt: Issue lernapps/apps#1485 und Lernlandkarte.
 
 ## Content structure
 
-Sieben Kapitel = sieben Fragen der Checkliste. Seite: Abschnitte `einstieg` (erst eine Aufgabe, dann die Erklärung),
-`regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler, Merke), `uebung` (mindestens vier Übungen, leicht nach
-schwer, mindestens eine feste Frage). Feste Folge jeder Übungsseite (Nachtrag 4): erkennen, dann anwenden, dann ein
-Grenzfall, dann offen (`open-task` am Seitenende). Keine Frage darf sich an Länge, Wortlaut oder einer unsinnigen
-falschen Antwort lösen lassen. Die letzte Seite eines Kapitels (und manche davor) endet mit Abschnitt `schreiben`: `open-task`
-mit Checkliste und Musterlösung. Höchstens 350 Wörter Lesetext je Seite.
+Sieben Kapitel = sieben Fragen der Checkliste. Jede Seite außer der Wiederholung hat diese Folge (gemeinsame Regeln,
+Nachtrag 7; Vorbild: Kapitel „wandel“ in lernapps/deutsch-sprache-und-wirkung):
+
+1. Erster Absatz (ohne Abschnitt): Anschluss an die vorige Seite und in einer Lage aus dem Leben, wozu das Kind das
+   lernt. Nie „Hier lernst du …“.
+2. `einstieg`: ein Fund, eine Frage, an der das Kind selbst etwas bemerkt, vor jeder Definition.
+3. `regel`: **eine** Erklärung im Fließtext, die genau diesen Fund erklärt, mit höchstens einem **Merke**-Satz. Keine
+   Tabelle, kein Beispiel- oder Merke-Kasten mit demselben Inhalt. Definitionskarte nur für ein neues Fachwort.
+   Werkzeuge (Schreibfahrplan, Checkliste) stehen mit einem Satz, wozu.
+4. `uebung`: mindestens vier Übungen, leicht nach schwer, mindestens eine feste Frage; Üben heißt begründen und
+   anwenden, nicht Etiketten raten.
+5. `schreiben`: eine `open-task`. Lage mit Adressat, das Material auf der Seite abgedruckt, Transfer (mehr als die
+   Aufgaben davor). 3 bis 4 `points`, die den Inhalt an diesem Material nennen, nicht die Form; die `solution` erfüllt
+   genau diese Punkte. Braucht die Aufgabe ein Bild, steht sein Inhalt auch als Text da.
+
+Feste Folge über die Seite (Nachtrag 4): erkennen, anwenden, Grenzfall, offen. Keine Frage darf sich an Länge,
+Wortlaut oder einer unsinnigen falschen Antwort lösen lassen. Höchstens 350 Wörter Lesetext je Seite.
 
 ## Terminology
 
@@ -55,8 +66,8 @@ sachlich, wertend, Präsens, Präteritum (Fachausdrücke wie KMK). Kein bestimmt
 - **Prüfen** (`Checkliste`): Mustertext mit 1–2 Mängeln, Urteil und Stelle je Frage. In `checktexte.yaml` fügt
   `neu: true` einen Störsatz ein, statt einen Kernsatz zu ersetzen; `offen` nennt Fragen, bei denen jedes Urteil über
   diesen Satz gilt. Kein Mangel als Wortsalat oder Signalwort: echte Kinderfehler.
-- **Schreiben**: `open-task` mit `points` und `solution`.
-  Stoff neu (nicht aus der Übung davor), Notizen ungeordnet.
+- **Schreiben**: `open-task` wie in „Content structure“, Schritt 5. Stoff neu, nicht aus der Übung davor. Typisch:
+  fehlerhaften Entwurf eines Kindes berichtigen, Aussagen zusammenführen, für einen anderen Leser umschreiben.
 - Jede Frage der Checkliste wird in ihrem Kapitel geübt. Generierte Fragen dazu: Welcher Satz fällt aus der Form
   (`schritte.yaml`), sachlich und Präteritum als zwei Proben (`praeteritum.yaml`), Oberbegriff, genaues Formwort,
   Stil eines Wortes.
@@ -71,7 +82,7 @@ sachlich, wertend, Präsens, Präteritum (Fachausdrücke wie KMK). Kein bestimmt
 
 ## Figures
 
-Zeichnungen nur als eigene SVG (Komponenten `Zeichnung`, `Wegkarte`), erfundene Figuren, keine Fotos. Farbe nie das
+Zeichnungen nur als eigene SVG (Komponenten `Zeichnung`, `Wegkarte`, Bild `src/images/stadtplan.svg`), erfundene Figuren, keine Fotos. Farbe nie das
 einzige Merkmal. Bilder von Personen werten keine Körper.
 
 ## Sources
@@ -92,3 +103,5 @@ commit.
 - Die richtige Antwort ist nicht die längste oder die einzige vollständige (`Zufall.test.ts` prüft Stellen und Länge).
   Alle Einzelwahlfragen haben vier Optionen.
 - Jede Rückmeldung nennt eine Prüffrage, nicht die Lösung; jeder Grenzfall wird nach richtiger Lösung erklärt.
+- Nach der Überarbeitung: eine Seite braucht zuerst ein Wozu; Kästen, die denselben Inhalt wiederholen, verwirren.
+  Offene Aufgaben ohne abgedrucktes Material sind zu unkonkret.

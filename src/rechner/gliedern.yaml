@@ -6,14 +6,18 @@ scope: |
   Die Kinder gliedern einen Text in Absätze nach Gedanken, wählen eine passende Überschrift und kennen die Befehle zum
   Ausschneiden, Kopieren, Einfügen und Rückgängigmachen.
 blocks:
+  - type: text
+    text: |
+      Dein Plan steht, jetzt schreibst du. Das ist die dritte Station. Auch ein Text mit guten Sätzen wird überflogen oder
+      weggelegt, wenn er als ein einziger Block dasteht: Der Leser findet nicht, was er sucht.
   - type: section
     id: einstieg
     title: Ein Block ohne Pause
     blocks:
       - type: text
         text: |
-          Ben tippt: „Wir backen Bananenbrot für Riesen. Man braucht 100 Bananen. Zuerst zerdrückst du sie. Dann kommt das
-          Mehl dazu. Der Ofen muss so groß wie ein Schulbus sein. Guten Appetit!“
+          Ben tippt: „Wir backen Bananenbrot für Riesen. Man braucht 100 Bananen und einen Ofen so groß wie ein Schulbus.
+          Zuerst zerdrückst du die Bananen. Dann kommt das Mehl dazu. Guten Appetit!“
       - type: single-choice
         id: gliedern-einstieg
         text: "Was macht Bens Text am schnellsten übersichtlich?"
@@ -33,31 +37,20 @@ blocks:
         explanation: "Überschrift und Absätze zeigen den Aufbau."
   - type: section
     id: regel
-    title: Neuer Gedanke, neuer Absatz
+    title: "Der Plan wird sichtbar"
     blocks:
       - type: text
         text: |
-          Station 3 ist das **Schreiben**: Aus jedem Stichwort deines Plans wird ein Satz oder mehrere. Am Rechner gliederst du mit zwei Mitteln: Die **Überschrift** sagt, worum es geht. Ein **Absatz** hält
-          zusammen, was zu einem Gedanken gehört.
+          Nach dem ersten Satz folgen bei Ben drei Gedanken: was man braucht, was man tut und der Gruß. Im Block sieht man
+          nicht, wo einer endet und der nächste beginnt. Dafür gibt es den **Absatz**: Er hält zusammen, was zu einem Gedanken gehört. Die
+          **Überschrift** sagt darüber, worum es im ganzen Text geht. Hattest du einen Plan, sind die Absätze leicht gefunden,
+          denn jeder Punkt des Plans bekommt seinen.
 
-          So teilst du Bens Text: erst die Zutaten, dann die Schritte, am Ende den Gruß.
-      - type: table
-        caption: Befehle, die du in jedem Textprogramm findest
-        header: [Du willst, Befehl]
-        rowHeaders: true
-        rows:
-          - [einen Satz an eine andere Stelle setzen, "Ausschneiden, dann Einfügen"]
-          - [einen Satz ein zweites Mal nutzen, "Kopieren, dann Einfügen"]
-          - [etwas wegnehmen, "Löschen"]
-          - [den letzten Schritt ungeschehen machen, "Rückgängig"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Neuer Gedanke, neuer Absatz. Die Überschrift passt zum ganzen Text.
+          Am Rechner musst du dafür nichts neu tippen. Einen Satz, der an der falschen Stelle steht, markierst du, **schneidest**
+          ihn **aus** und **fügst** ihn an der richtigen **ein**. Mit **Kopieren** bleibt er an beiden Stellen stehen,
+          **Löschen** nimmt ihn weg, und **Rückgängig** macht den letzten Schritt ungeschehen.
 
-              Typischer Fehler: Nach jedem Satz ein Absatz. Dann sieht man nicht mehr, was zusammengehört.
+          **Merke: Ein neuer Absatz beginnt mit einem neuen Gedanken, nicht mit einem neuen Satz.**
   - type: section
     id: uebung
     title: Übungen
@@ -112,7 +105,7 @@ blocks:
           accepted:
             - { seed: 1, answer: { "absaetze": [1, 3, 5], "ueberschrift": 0, "stile": {} } }
           rejected:
-            - { seed: 1, answer: { "absaetze": [3, 5], "ueberschrift": 0, "stile": {} } }
+            - { seed: 1, answer: { "absaetze": [5], "ueberschrift": 0, "stile": {} } }
       - type: single-choice
         id: gliedern-zuviel
         text: "„Wir kochten Nudeln. Dazu gab es Soße aus Tomaten. Nach dem Essen spielten wir Fangen.“ Wo beginnt ein neuer Absatz?"
@@ -132,13 +125,43 @@ blocks:
         explanation: "Neuer Gedanke, neuer Absatz, nicht neuer Satz."
   - type: section
     id: schreiben
-    title: Du bist dran
+    title: "Du bist dran"
     blocks:
       - type: open-task
         id: gliedern-eigener
-        task: "Stell dir vor, du hast diese Notizen für einen Zettel an die neue Klasse: *Aquarium · Fische füttern · einmal am Tag · Montags Wasser prüfen · nicht an die Scheibe klopfen*. Schreib den Zettel mit Überschrift und zwei Absätzen."
+        task: |
+          Neue Kinder kommen in eure Klasse und sollen beim Aquarium mithelfen. Mia hat ihnen diesen Zettel getippt:
+
+          „Wir haben ein Aquarium in der Klasse. Die Fische bekommen einmal am Tag Futter. Montags prüft der Dienst das Wasser.
+          Bitte klopf nicht an die Scheibe, das erschreckt die Fische. Der Deckel bleibt immer zu. Gib nur eine kleine Prise,
+          sonst wird das Wasser trüb.“
+
+          Mach daraus einen Zettel mit Überschrift und Absätzen (im Textprogramm oder auf Papier). Ein Satz steht an der falschen
+          Stelle. Schreib dazu, wohin du ihn setzt, mit welchen Befehlen und warum.
         answer: [text, photo]
         points:
-          - { text: "Die Überschrift sagt, worum es geht.", source: /rechner/gliedern/#regel }
-          - { text: "Jeder Absatz hält zusammen, was zu einem Gedanken gehört.", source: /rechner/gliedern/#regel }
-        solution: "**Unsere Fische**\n\nWir füttern die Fische einmal am Tag. Montags prüfen wir das Wasser.\n\nBitte klopft nicht an die Scheibe."
+          - text: |-
+              Die Überschrift sagt, dass es um die Fische oder das Aquarium und um Mithelfen oder Regeln geht.
+            source: /rechner/gliedern/#regel
+          - text: |-
+              „Gib nur eine kleine Prise“ setze ich mit Ausschneiden und Einfügen hinter den Satz zum Futter, weil er sagt, wie man füttert.
+            source: /rechner/gliedern/#regel
+          - text: |-
+              Füttern, Wasser prüfen und das Verhalten am Becken stehen in eigenen Absätzen.
+            source: /rechner/gliedern/#regel
+          - text: |-
+              „Nicht klopfen“ und „Deckel zu“ stehen im selben Absatz, denn beides sagt, wie man sich am Becken verhält.
+            source: /rechner/gliedern/#regel
+        solution: |
+          **So helft ihr bei unseren Fischen**
+
+          Wir haben ein Aquarium in der Klasse.
+
+          Die Fische bekommen einmal am Tag Futter. Gib nur eine kleine Prise, sonst wird das Wasser trüb.
+
+          Montags prüft der Dienst das Wasser.
+
+          Bitte klopf nicht an die Scheibe, das erschreckt die Fische. Der Deckel bleibt immer zu.
+
+          *Den Satz mit der Prise habe ich markiert, ausgeschnitten und hinter den Satz zum Futter eingefügt, weil er sagt, wie
+          man füttert.*

@@ -4,7 +4,7 @@
   auftrag: "Gliedere den Bericht über den Zoobesuch. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift."
   saetze:
     - { text: "Am Dienstag besuchte unsere Klasse den Zoo.", grenze: nein }
-    - { text: "Um acht Uhr trafen wir uns am Schultor.", grenze: ja }
+    - { text: "Um acht Uhr trafen wir uns am Schultor.", grenze: kann }
     - { text: "Dann fuhren wir mit der Straßenbahn bis zur Endhaltestelle.", grenze: nein }
     - { text: "Im Zoo sahen wir zuerst die Pinguine beim Füttern.", grenze: ja }
     - { text: "Danach beobachteten wir, wie sich der Elefant mit dem Rüssel duschte.", grenze: nein }
@@ -19,7 +19,7 @@
   auftrag: "Gliedere die Einladung für die Eltern. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift."
   saetze:
     - { text: "Liebe Eltern, wir laden Sie herzlich zu unserem Klassenfest ein.", grenze: nein }
-    - { text: "Es findet am Freitag um 15 Uhr in der Aula statt.", grenze: ja }
+    - { text: "Es findet am Freitag um 15 Uhr in der Aula statt.", grenze: kann }
     - { text: "Der Eingang ist an der Seite, denn vorn ist eine Baustelle.", grenze: nein }
     - { text: "Wir haben Musik und ein Quiz vorbereitet.", grenze: ja }
     - { text: "Außerdem gibt es Kuchen und Apfelsaft.", grenze: nein }
@@ -34,7 +34,7 @@
   auftrag: "Gliedere den Text über das Klassentier für neue Kinder. Neuer Gedanke, neuer Absatz. Tippe auf ¶, wo ein neuer Absatz beginnen soll. Wähle dann eine Überschrift."
   saetze:
     - { text: "Unser Klassentier ist der Hamster Krümel.", grenze: nein }
-    - { text: "Er hat braunes Fell und einen weißen Bauch.", grenze: ja }
+    - { text: "Er hat braunes Fell und einen weißen Bauch.", grenze: kann }
     - { text: "Seine Backen sind oft ganz dick.", grenze: nein }
     - { text: "Er frisst Körner und Gurkenstücke.", grenze: ja }
     - { text: "Wasser bekommt er jeden Morgen frisch.", grenze: nein }
@@ -45,7 +45,7 @@
     - { text: "Morgens in der Klasse", hinweis: "Der Text handelt nicht vom Morgen in der Klasse." }
     - { text: "Tiere im Wald", hinweis: "Krümel lebt nicht im Wald." }
 - id: stil-fest
-  auftrag: "Im Aushang ist zu viel hervorgehoben. Fett: nur Tag, Uhrzeit und Ort. Kursiv: nur der Titel des Theaterstücks. Alles andere normal."
+  auftrag: "Räum den Aushang auf: Hebe nur hervor, was der Leser sucht. Manche Wörter stimmen schon."
   saetze:
     - { text: "Wir laden euch ganz herzlich zu unserer Aufführung ein." }
     - { text: "Wir spielen das Stück Der Löwe und die Maus." }
@@ -62,7 +62,7 @@
       }
     - { satz: 2, wort: Freitag, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
     - { satz: 2, wort: 15 Uhr, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
-    - { satz: 2, wort: Aula, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
+    - { satz: 2, wort: Aula, start: fett, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
     - {
         satz: 3,
         wort: alle,
@@ -71,8 +71,10 @@
         hinweis: "Ist das eine Angabe, ein Titel oder nur ein Füllwort?",
       }
     - { satz: 3, wort: sehr schön, start: fett, ziel: normal, hinweis: "Ist das eine Angabe, die man sucht?" }
+    - { satz: 1, wort: spielen, start: normal, ziel: normal, hinweis: "Sucht der Leser genau dieses Wort?" }
+    - { satz: 3, wort: bitte, start: normal, ziel: normal, hinweis: "Sucht der Leser genau dieses Wort?" }
 - id: stil-ausflug
-  auftrag: "Auf dem Zettel an die Eltern ist zu viel hervorgehoben. Fett: nur Datum, Uhrzeit und Treffpunkt. Kursiv: nur der Titel des Theaterstücks. Alles andere normal."
+  auftrag: "Räum den Zettel an die Eltern auf: Hebe nur hervor, was sie suchen. Manche Wörter stimmen schon."
   saetze:
     - { text: "Liebe Eltern, bald ist unser toller Ausflug." }
     - { text: "Wir sehen am 12. Mai das Stück Der Froschkönig." }
@@ -83,5 +85,7 @@
     - { satz: 1, wort: 12. Mai, start: normal, ziel: fett, hinweis: "Sucht man diese Angabe später im Kalender?" }
     - { satz: 1, wort: Der Froschkönig, start: normal, ziel: kursiv, hinweis: "Was ist das: ein Datum oder ein Name?" }
     - { satz: 2, wort: 8 Uhr, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
-    - { satz: 2, wort: Bahnhof, start: normal, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
+    - { satz: 2, wort: Bahnhof, start: fett, ziel: fett, hinweis: "Muss der Leser diese Angabe sofort finden?" }
     - { satz: 3, wort: leckeres, start: kursiv, ziel: normal, hinweis: "Ist das eine Angabe oder eine Meinung?" }
+    - { satz: 1, wort: sehen, start: normal, ziel: normal, hinweis: "Sucht der Leser genau dieses Wort?" }
+    - { satz: 3, wort: Brot, start: normal, ziel: normal, hinweis: "Sucht der Leser genau dieses Wort?" }

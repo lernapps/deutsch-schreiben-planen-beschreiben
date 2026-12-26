@@ -6,6 +6,10 @@ scope: |
   Die Kinder bringen die Ideen in eine Reihenfolge und halten sie in einem Schreibplan mit Anfang, Mitte und Schluss in
   Stichworten fest. Sie folgen dem Plan beim Schreiben.
 blocks:
+  - type: text
+    text: |
+      Deine Mindmap sagt, **was** in den Text kommt. Sie sagt noch nicht, **in welcher Reihenfolge**. Wer deinen Text liest,
+      kann nicht zurückfragen, was zuerst war.
   - type: section
     id: einstieg
     title: Ein Text springt hin und her
@@ -33,31 +37,23 @@ blocks:
         explanation: "Ein Plan hält die Reihenfolge fest, bevor du Sätze schreibst."
   - type: section
     id: regel
-    title: Anfang, Mitte, Schluss
+    title: "Warum der Leser eine Reihenfolge braucht"
     blocks:
       - type: text
         text: |
-          Nach dem Sammeln ordnest du die Ideen. Dein **Schreibplan** hat drei Teile. Du schreibst nur Stichworte, noch
-          keine ganzen Sätze.
+          Bei Anton sind die Sätze richtig, aber der Leser springt mit: erst die Fuchsspur, dann der Abend, dann die Busfahrt.
+          Er muss selbst zusammensetzen, was wann war. Ein **Schreibplan** verhindert das, bevor der erste Satz steht. Er hat
+          drei Teile. Im **Anfang** erfährt der Leser, wer, wann und wohin, denn ohne das versteht er den Rest nicht. In der
+          **Mitte** folgt das Wichtigste der Reihe nach. Der **Schluss** sagt, wie es endet.
+
+          Für die Reihenfolge nimmst du die **Zeit**, wenn etwas nacheinander geschah. Geschah nichts nacheinander, etwa bei
+          der Beschreibung eines Raums, ordnest du nach **Gruppen** oder einen Weg entlang. In den Plan kommen nur
+          **Stichworte**: „Rückfahrt, Lied im Bus“. Ganze Sätze schreibst du erst später.
+
+          **Merke: Plane so, dass der Leser nie zurückspringen muss.**
       - type: definition
         term: Schreibplan
         explanation: Ein Schreibplan hält in Stichworten fest, was du in welcher Reihenfolge schreibst.
-      - type: table
-        caption: Der Plan für den Ausflug in den Wald
-        header: [Teil, Was steht darin, Stichworte]
-        rowHeaders: true
-        rows:
-          - [Anfang, "wer, wann, wohin", "Klasse, Dienstag, Waldausflug"]
-          - [Mitte, "das Wichtigste, der Reihe nach", "Busfahrt – Fuchsspur – Picknick"]
-          - [Schluss, "wie es endet", "Rückfahrt, Fazit"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Ordne nach der Zeit oder nach Gruppen. Schreib dann deinen Text Punkt für Punkt nach dem Plan.
-
-              Typischer Fehler: Du schreibst ganze Sätze in den Plan und hast damit schon den Text geschrieben.
   - type: section
     id: uebung
     title: Übungen
@@ -184,10 +180,11 @@ blocks:
         explanation: "Ein Plan ordnet auch Dinge, die nicht nacheinander geschehen."
   - type: section
     id: schreiben
-    title: Du planst
+    title: "Du planst"
     blocks:
       - type: text
-        text: Die zweite Frage der Checkliste prüft, ob dein Text deinem Plan folgt.
+        text: |
+          Zur ersten Frage kommt die zweite. Du brauchst sie, sobald du nach deinem Plan schreibst.
       - type: vue-component
         id: plan-checkliste
         component: ChecklisteAnzeige
@@ -200,21 +197,37 @@ blocks:
       - type: open-task
         id: plan-eigener
         task: |
-          Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Stell dir vor, du hast dir diese
-          Notizen gemacht: *Picknick · neue Jacke · zurück um 14 Uhr · Regenschauer · Treffpunkt Schule, 8 Uhr ·
-          Unterstand · Wanderweg am Bach*. Mach daraus einen Schreibplan mit Anfang, Mitte und Schluss. Streich, was die
-          Eltern nicht brauchen.
+          Die Eltern sollen erfahren, was eure Klasse beim Wandertag erlebt hat. Du hast dir gemerkt: „Am Dienstag trafen wir
+          uns um 8 Uhr an der Schule. Wir liefen am Bach entlang. Dann kam ein Schauer, und wir stellten uns unter. Als es
+          aufhörte, gab es Picknick. Um 14 Uhr waren wir zurück.“
+
+          Ben hat daraus diesen Plan gemacht:
+
+          - **Anfang:** Tschüss, bis bald
+          - **Mitte:** Picknick, meine neue Jacke, Treffpunkt 8 Uhr, Unterstand, Weg am Bach, Regenschauer
+          - **Schluss:** Wir waren beim Wandertag
+
+          Schreib den Plan richtig. Begründe zwei Stellen, die du geändert hast.
         answer: [text, photo]
         points:
-          - { text: "Der Plan hat Anfang, Mitte und Schluss.", source: /plan/schreibplan/#regel }
-          - { text: "Die Punkte stehen in einer sinnvollen Reihenfolge.", source: /plan/schreibplan/#regel }
-          - { text: "Was nicht zum Ziel passt, ist gestrichen.", source: /plan/sammeln/#regel }
-          - { text: "Der Plan hat Stichworte, keine ganzen Sätze.", kind: form }
+          - text: |-
+              Im Anfang stehen Wandertag, Dienstag, 8 Uhr, Schule: Das müssen die Eltern zuerst wissen.
+            source: /plan/schreibplan/#regel
+          - text: |-
+              In der Mitte steht: Weg am Bach, Regenschauer, Unterstand, Picknick. Picknick gab es erst nach dem Regen.
+            source: /plan/schreibplan/#regel
+          - text: |-
+              Im Schluss steht die Rückkehr um 14 Uhr, die bei Ben ganz fehlt.
+            source: /plan/schreibplan/#regel
+          - text: |-
+              Die neue Jacke ist gestrichen, weil sie den Eltern nichts über den Wandertag sagt.
+            source: /plan/sammeln/#regel
         solution: |
-          **Anfang:** Wandertag, 8 Uhr, Treffpunkt Schule
+          **Anfang:** Wandertag, Dienstag, 8 Uhr, Treffpunkt Schule
 
-          **Mitte:** Weg am Bach – Regenschauer – Unterstand – Picknick
+          **Mitte:** Weg am Bach, Regenschauer, Unterstand, Picknick
 
           **Schluss:** 14 Uhr zurück
 
-          *Gestrichen:* die neue Jacke. Sie sagt den Eltern nichts über den Wandertag.
+          Der Treffpunkt gehört an den Anfang, weil damit der Tag beginnt. Das Picknick steht am Ende der Mitte, weil wir erst
+          nach dem Regen gegessen haben.

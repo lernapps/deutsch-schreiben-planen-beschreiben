@@ -6,6 +6,11 @@ scope: |
   Die Kinder beantworten in einem Bericht die W-Fragen (wer, was, wann, wo, wie, warum) und ordnen das Geschehen
   in zeitlicher Folge.
 blocks:
+  - type: text
+    text: |
+      Eine Anleitung sagt, was jemand tun soll. Ein **Bericht** sagt, was geschehen ist, und zwar für jemanden, der nicht
+      dabei war: Die Lehrerin will wissen, warum der Ball auf dem Dach liegt, oder die Eltern, wie der Unfall mit dem Fahrrad
+      passiert ist. Nachfragen können sie in deinem Text nicht.
   - type: section
     id: einstieg
     title: Ein Kürbis rollt
@@ -32,31 +37,19 @@ blocks:
         explanation: Ein Bericht beantwortet die W-Fragen und lässt Unwichtiges weg.
   - type: section
     id: regel
-    title: Die W-Fragen
+    title: "Was jemand wissen will, der nicht dabei war"
     blocks:
       - type: text
         text: |
-          Ein **Bericht** sagt genau, was geschehen ist. Er beantwortet die **W-Fragen**: **Wer?** **Was?** **Wann?**
-          **Wo?** **Wie?** **Warum?** Dann folgt er der **Zeit**: zuerst, was zuerst geschah.
-      - type: table
-        caption: Die W-Fragen zum Kürbis
-        header: [W-Frage, Antwort]
-        rowHeaders: true
-        rows:
-          - [Wer, Ben]
-          - [Was, "Der Kürbis rollte die Treppe hinunter."]
-          - [Wann, um halb zehn]
-          - [Wo, auf dem Schulhof]
-          - [Wie, "schnell, Stufe für Stufe"]
-          - [Warum, "Ein Ball stieß ihn an."]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              W-Fragen klären, dann nach der Zeit ordnen.
+          Die Farbe des Kürbisses braucht Frau Sommer nicht. Sie will sich vorstellen können, was passiert ist, und dafür fragt
+          sie: **Wer** war beteiligt? **Was** geschah? **Wann?** **Wo?** **Wie** lief es ab? Und **warum**? Das sind die
+          **W-Fragen**. Beim Kürbis: **wer** Ben, **wann** um halb zehn, **wo** auf der Treppe zum Schulhof, **was** der Kürbis
+          rollte, **wie** Stufe für Stufe, **warum** ein Ball stieß ihn an.
 
-              Typischer Fehler: Du erzählst, was du spannend fandst, statt was geschah.
+          Damit Frau Sommer nichts verwechselt, erzählst du in der Reihenfolge, in der es **geschah**, nicht in der, in der es
+          dir einfällt. Die Ursache kommt vor der Folge. Was nur spannend war, aber nichts erklärt, lässt du weg.
+
+          **Merke: Prüf am Ende jede W-Frage einzeln: Steht die Antwort im Text?**
   - type: section
     id: uebung
     title: Übungen
@@ -152,16 +145,40 @@ blocks:
             correct: false
             info: "Es sagt nicht, auf welche Art er lief."
         explanation: "„Wegen“ zeigt einen Grund an."
+  - type: section
+    id: schreiben
+    title: "Du berichtest"
+    blocks:
       - type: open-task
         id: w-notizen
         task: |
-          Stell dir vor, du hast dir diese Notizen gemacht: *Leiter · Schulhof · Ball wieder da · Herr Yilmaz ·
-          Mittwoch · Fußball in die Regenrinne · große Pause*. Beantworte wer, was, wann, wo und wie (das Warum steht nicht in den
-          Notizen) und ordne die Geschehnisse nach der Zeit.
+          In der Regenrinne lag ein Ball, und Frau Sommer will wissen, was los war. Du hast drei Leute gefragt:
+
+          - **Mia:** „In der großen Pause am Mittwoch hat Ben den Ball hochgeschossen. Er landete in der Regenrinne.“
+          - **Ali:** „Herr Yilmaz kam mit der Leiter. Ich glaube, das war vor der Pause.“
+          - **Herr Yilmaz:** „Ben hat mich nach der Pause geholt. Ich habe die Leiter an die Turnhalle gestellt.“
+
+          Schreib für Frau Sommer Stichworte zu wer, was, wann, wo und warum und bring die Ereignisse in die richtige
+          Reihenfolge. Zwei Aussagen passen nicht zusammen: Welche übernimmst du nicht, und warum?
         answer: [text, photo]
         points:
-          - { text: "Zu wer, was, wann und wo steht eine Antwort.", source: /berichten/w-fragen/#regel }
-          - { text: "Die Geschehnisse stehen in zeitlicher Folge.", source: /berichten/w-fragen/#regel }
+          - text: |-
+              Wer, was, wann, wo: Ben und Herr Yilmaz; ein Ball in der Regenrinne; Mittwoch, große Pause; an der Turnhalle.
+            source: /berichten/w-fragen/#regel
+          - text: |-
+              Reihenfolge: Ball landet in der Regenrinne, Ben holt Herrn Yilmaz, Herr Yilmaz stellt die Leiter an.
+            source: /berichten/w-fragen/#regel
+          - text: |-
+              Alis „vor der Pause“ übernehme ich nicht: Da lag der Ball noch gar nicht oben, und Ali ist unsicher („ich glaube“).
+            source: /berichten/w-fragen/#regel
+          - text: |-
+              Warum der Ball dort lag: Ben schoss ihn in der Pause hoch.
+            source: /berichten/w-fragen/#regel
         solution: |
-          **Wer:** Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Schulhof · **Was:** Ein
-          Fußball landete in der Regenrinne. Herr Yilmaz holte die Leiter. Dann war der Ball wieder da. **Wie:** mit einer Leiter.
+          **Wer:** Ben, Herr Yilmaz · **Was:** Ball in der Regenrinne · **Wann:** Mittwoch, große Pause · **Wo:** Turnhalle ·
+          **Warum:** Ben schoss den Ball hoch.
+
+          **Reihenfolge:** Ben schoss den Ball in die Regenrinne. Nach der Pause holte er Herrn Yilmaz. Herr Yilmaz stellte die
+          Leiter an die Turnhalle.
+
+          *Nicht übernommen:* Alis „vor der Pause“. Vor der Pause lag der Ball noch nicht oben.

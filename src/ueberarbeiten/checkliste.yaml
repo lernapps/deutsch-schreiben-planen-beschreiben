@@ -6,6 +6,10 @@ scope: |
   Die Kinder prüfen Texte Frage für Frage mit der Checkliste, zeigen die Stelle, die nicht passt, und wählen eine
   bessere Fassung.
 blocks:
+  - type: text
+    text: |
+      Geplant, geschrieben, gegliedert: Trotzdem kommt beim Leser manchmal etwas anderes an. Du selbst merkst das schlecht,
+      weil du ja weißt, was du meinst.
   - type: section
     id: einstieg
     title: Fertig geschrieben ist nicht fertig
@@ -33,12 +37,21 @@ blocks:
         explanation: Überarbeiten heißt, gezielt mit Fragen zu prüfen.
   - type: section
     id: regel
-    title: Frage für Frage
+    title: "Eine Frage nach der anderen"
     blocks:
       - type: text
         text: |
-          Station 4 ist das **Überarbeiten**. Lies deinen Text mehrmals, jedes Mal nur mit **einer** Frage der
-          Checkliste. Findest du etwas, änderst du die Stelle und liest sie noch einmal.
+          In Jonas’ Einladung steckt mehr als ein Fehler, und beim bloßen Durchlesen sieht man oft nur einen Teil. Darum
+          ist die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: jedes Mal mit nur **einer** Frage der
+          Checkliste.
+
+          Jede Frage hat ihre Probe. Zu *Leser und Ziel* fragst du bei jedem Satz: Braucht die Person das, und passt er
+          zu ihr? Dabei fällt „Hallo Leute“ auf, das zu Großeltern nicht passt. Zum *Plan* legst du deine Stichworte
+          daneben und hakst ab: Der Ort steht im Plan, aber nicht im Text. Zur *Überschrift* prüfst du, ob sie zum ganzen
+          Text passt. Jonas hat noch keine. Ob alles *verständlich* ist, hörst du, wenn du laut liest: „Theater Theater,
+          wird gut“ stockt. Besser ist: „Liebe Oma, lieber Opa, am Freitag spielen wir in der Aula Theater.“
+
+          **Merke: Such zu jedem Mangel die Stelle, ändere sie und lies sie noch einmal.**
       - type: vue-component
         id: fahrplan-station-4
         component: SchreibfahrplanAnzeige
@@ -60,6 +73,9 @@ blocks:
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
         nojs: |
           Station 4 ist das Überarbeiten: Erfüllt mein Text jede Frage der Checkliste?
+      - type: text
+        text: |
+          Deine Fragen bisher:
       - type: vue-component
         id: ueberarbeiten-liste
         component: ChecklisteAnzeige
@@ -70,22 +86,6 @@ blocks:
         nojs: |
           Die Checkliste: 1. Weiß ich, für wen und wozu ich schreibe? 2. Folgt mein Text meinem Plan? 3. Zeigen
           Überschrift und Absätze meinen Plan? 4. Ist jeder Satz verständlich, und klingt kein Wort zu oft?
-      - type: example
-        title: Ein Wort, das zu oft klingt
-        blocks:
-          - type: text
-            text: |
-              „Der Hamster ist klein. Der Hamster frisst. Der Hamster schläft.“
-
-              Besser: „Unser Hamster ist klein. Er frisst gern, und am Tag schläft er.“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Eine Frage nach der anderen. Such zu jedem Mangel die Stelle.
-
-              Typischer Fehler: Überarbeiten heißt nur Rechtschreibung prüfen.
   - type: section
     id: uebung
     title: Übungen
@@ -108,27 +108,32 @@ blocks:
             correct: false
             info: "Ein langer Satz, und „Turm“ steht dreimal darin."
         explanation: Ein Pronomen wie „er“ oder ein anderes passendes Wort ersetzt Wiederholungen.
-      - type: matching
+      - type: single-choice
         id: checkliste-wie
-        text: Jede Frage der Checkliste hat ihre eigene Probe. Welche Probe gehört zu welcher Frage?
-        pairs:
-          - {
-              left: "Ich frage bei jedem Satz: Braucht das die Person, an die ich schreibe?",
-              right: "1: Leser und Ziel",
-            }
-          - { left: "Ich lege meine Stichworte daneben und hake ab, was im Text steht.", right: "2: Plan" }
-          - { left: "Ich schaue, ob die erste Zeile zum ganzen Text passt.", right: "3: Überschrift" }
-          - { left: "Ich lese laut und achte darauf, wo ich stocke.", right: "4: verständlich" }
-        explanation: Jede Frage hat ihren eigenen Weg. Arbeite sie nacheinander ab.
+        text: "Jonas prüft seine Einladung mit Frage 1 und findet nichts: Jeder Satz geht die Großeltern an. Trotzdem fehlt der Ort, obwohl er in Jonas’ Plan steht. Wie findet Jonas die Lücke?"
+        options:
+          - text: "Jonas legt den Plan daneben und hakt ab, was davon im Text steht."
+            correct: true
+            info: "Was im Plan steht und nicht abgehakt ist, fehlt im Text."
+          - text: "Jonas liest den Text laut vor und achtet darauf, wo die Stimme stockt."
+            correct: false
+            info: "So hört man unklare Sätze. Ein Satz, der gar nicht da ist, stockt nicht."
+          - text: "Jonas prüft, ob die Überschrift wirklich zum ganzen Text darunter passt."
+            correct: false
+            info: "Das prüft die Überschrift. Sie zeigt nicht, welche Angabe fehlt."
+          - text: "Jonas fragt bei jedem Satz noch einmal, ob die Großeltern ihn verstehen."
+            correct: false
+            info: "Damit prüft man die Sätze, die da sind, nicht die fehlenden."
+        explanation: Jede Frage findet andere Mängel. Darum reicht ein Durchgang nicht.
       - type: generated
         id: checkliste-frage
         given:
           a: { pick: 1, from: { data: mangelsaetze } }
         task:
           text: |
-            In einem Text an **{{a.leser}}** steht: „{{a.satz}}“
+            Dieser Entwurf geht an **{{a.leser}}**: „{{a.satz}}“
 
-            Bei welcher Frage fällt dieser Satz durch?
+            Bei welcher Frage fällt der Entwurf durch?
         answer:
           value: a.frage
           compare: { choice: [Leser und Ziel, Plan, Überschrift, "verständlich, ohne Wiederholung"] }
@@ -189,18 +194,33 @@ blocks:
         explanation: "Frage 4 heißt: verständlich. Eine Wiederholung stört nur, wenn sie nichts klärt."
   - type: section
     id: schreiben
-    title: Du prüfst
+    title: "Du prüfst"
     blocks:
       - type: open-task
         id: checkliste-eigener
         task: |
-          Stell dir vor, du hast diesen Zettel an deinen Nachbarn geschrieben: „Hey, die Katze, die Katze hat Hunger,
-          die Katze. Mach mal. Tschüss.“ Überarbeite ihn mit den ersten vier Fragen der Checkliste.
+          Du bist von Freitag bis Sonntag weg. Dein Nachbar, Herr Baum, soll deine Katze versorgen: morgens und abends füttern.
+          Das Futter steht im Flur, den Schlüssel bringst du ihm am Donnerstag. Dein erster Zettel lautet:
+
+          „Hey, die Katze, die Katze hat Hunger, die Katze. Mach mal. Tschüss.“
+
+          Prüf den Zettel mit Frage 1 und Frage 4: Nenne zu jeder eine Stelle, die nicht passt. Schreib den Zettel dann neu.
         answer: [text, photo]
         points:
-          - { text: "Der Leser weiß, was er tun soll und wann.", source: /ziel/wer-liest/#regel }
-          - { text: "Anrede und Wörter passen zum Nachbarn.", source: /ziel/passend-schreiben/#regel }
-          - { text: "Kein Wort klingt zu oft, jeder Satz ist verständlich.", source: /ueberarbeiten/checkliste/#regel }
+          - text: |-
+              Zu Frage 1: „Hey“ und „Mach mal“ passen nicht zum Nachbarn, und er erfährt nicht, was er tun soll.
+            source: /ziel/passend-schreiben/#regel
+          - text: |-
+              Zu Frage 4: „die Katze“ klingt dreimal hintereinander; im neuen Text schreibe ich danach „sie“.
+            source: /ueberarbeiten/checkliste/#regel
+          - text: |-
+              Herr Baum erfährt, dass er die Katze von Freitag bis Sonntag morgens und abends füttern soll.
+            source: /ziel/wer-liest/#regel
+          - text: |-
+              Er weiß, dass das Futter im Flur steht und dass ich ihm am Donnerstag den Schlüssel bringe.
+            source: /ziel/wer-liest/#regel
         solution: |
-          Lieber Herr Baum, ich bin bis Sonntag nicht da. Könnten Sie bitte morgens und abends unsere Katze füttern?
-          Das Futter steht im Flur. Vielen Dank! Ihre Nachbarin Lea
+          *Frage 1:* „Mach mal“ sagt Herrn Baum nicht, was er tun soll. *Frage 4:* „die Katze“ klingt dreimal.
+
+          „Lieber Herr Baum, ich bin von Freitag bis Sonntag weg. Könnten Sie bitte meine Katze versorgen? Füttern Sie sie morgens und abends.
+          Das Futter steht im Flur. Den Schlüssel bringe ich Ihnen am Donnerstag. Vielen Dank! Viele Grüße, …“
