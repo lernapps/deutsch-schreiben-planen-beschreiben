@@ -6,6 +6,10 @@ scope: |
   Die Kinder heben nur das Wichtige fett oder kursiv hervor und räumen überladene Texte auf. Sie probieren Befehle in
   einem Textprogramm selbst aus.
 blocks:
+  - type: text
+    text: |
+      Überschrift und Absätze ordnen deinen Text. Manche Angabe muss der Leser aber sofort finden, auch wenn er nur kurz
+      hinschaut, etwa auf einem Aushang im Treppenhaus.
   - type: section
     id: einstieg
     title: Alles schreit
@@ -32,28 +36,19 @@ blocks:
         explanation: "Was überall fett ist, fällt nirgends auf."
   - type: section
     id: regel
-    title: Weniger ist mehr
+    title: "Warum weniger auffällt als mehr"
     blocks:
       - type: text
         text: |
-          **Fett** nutzt du für das, was der Leser sofort finden muss, etwa Tag, Uhrzeit und Ort. *Kursiv* nutzt du
-          für Titel von Büchern, Filmen oder Theaterstücken. Alles andere bleibt normal. Eine Schrift reicht.
-      - type: example
-        title: Vorher und nachher
-        blocks:
-          - type: text
-            text: |
-              Vorher: „**Kommt** **alle** **am** **Freitag** **in** **die** **Aula**!“
+          Auf Mias Aushang ist fast jedes Wort fett, schräg oder groß geschrieben. Ein hervorgehobenes Wort fällt aber nur auf,
+          weil die anderen normal sind. Ist alles hervorgehoben, sucht das Auge wieder Wort für Wort.
 
-              Nachher: „Kommt alle am **Freitag** in die **Aula**!“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Hebe nur das hervor, was der Leser suchen wird.
+          Darum nutzt du **Fett** nur für das, was der Leser sofort finden muss, oft Tag, Uhrzeit und Ort. *Kursiv* steht für
+          Titel von Büchern, Filmen oder Theaterstücken; auf Papier setzt du sie in Anführungszeichen. Alles andere bleibt
+          normal, und eine Schriftart reicht. Aus „**Kommt** **alle** **am** **Freitag** **in** **die** **Aula**!“ wird so:
+          „Kommt alle am **Freitag** in die **Aula**!“
 
-              Typischer Fehler: Mehr Fett und mehr Schriftarten machen den Text „schöner“.
+          **Merke: Frag bei jedem Wort, das du hervorheben willst: Sucht der Leser genau das?**
   - type: section
     id: uebung
     title: Übungen
@@ -160,10 +155,11 @@ blocks:
         explanation: "Frag: Was muss mein Leser finden?"
   - type: section
     id: schreiben
-    title: Probier es im Programm
+    title: "Probier es selbst"
     blocks:
       - type: text
-        text: Die dritte Frage der Checkliste prüft Überschrift und Absätze.
+        text: |
+          Die dritte Frage der Checkliste prüft, ob Überschrift und Absätze deinen Plan zeigen.
       - type: vue-component
         id: formatieren-checkliste
         component: ChecklisteAnzeige
@@ -177,24 +173,34 @@ blocks:
       - type: open-task
         id: formatieren-programm
         task: |
-          Stell dir vor, du hast dir für eine Einladung an die Nachbarn diese Notizen gemacht: *Sommerfest ·
-          Samstag, 6. Juni · ab 14 Uhr · Schulhof · Kuchen mitbringen · Theaterstück „Der Fuchs und die Trauben“*.
-          Schreib die Einladung in einem Textprogramm (oder auf Papier). Gib ihr eine Überschrift, gliedere sie in
-          Absätze und hebe sparsam hervor. Verschiebe dabei einen Satz mit Ausschneiden und Einfügen.
+          Die Klasse hängt für Eltern und Kinder diesen Text an die Tür:
+
+          „**Lesenacht!** *Am* **Freitag**, *3. März*, **ab** 18 Uhr **lesen** wir in der Aula aus dem Buch Momo. **Achtung:**
+          Diesmal ist der Eingang nicht vorn, sondern an der Turnhalle. *Wir bringen Kissen mit.* **Es wird richtig gemütlich.**“
+
+          Schreib den Aushang neu (im Textprogramm oder auf Papier), mit Überschrift und Absätzen. Hebe nur hervor, was die Leser
+          suchen, und begründe in einem Satz eine Stelle, bei der du überlegen musstest.
         answer: [text, photo]
         points:
-          - { text: "Überschrift und Absätze zeigen, was zusammengehört.", source: /rechner/gliedern/#regel }
-          - {
-              text: "Fett sind nur Tag, Uhrzeit und Ort; der Stücktitel ist kursiv (auf Papier in Anführungszeichen).",
-              source: /rechner/formatieren/#regel,
-            }
-          - { text: "Die Einladung sagt den Nachbarn, was sie tun sollen.", source: /ziel/wer-liest/#regel }
+          - text: |-
+              Fett sind „3. März“, „18 Uhr“ und „Aula“: Danach sucht, wer kommen will.
+            source: /rechner/formatieren/#regel
+          - text: |-
+              Auch „Turnhalle“ ist fett, weil der Eingang anders ist als sonst und man sonst vor der falschen Tür steht.
+            source: /rechner/formatieren/#regel
+          - text: |-
+              „Momo“ ist kursiv oder steht in Anführungszeichen, weil es ein Buchtitel ist.
+            source: /rechner/formatieren/#regel
+          - text: |-
+              „Achtung“, „lesen“ und „richtig gemütlich“ sind normal, weil niemand nach ihnen sucht.
+            source: /rechner/formatieren/#regel
         solution: |
-          **Einladung zum Sommerfest**
+          **Einladung zur Lesenacht**
 
-          Liebe Nachbarn, wir laden Sie herzlich ein!
+          Am Freitag, **3. März**, ab **18 Uhr** lesen wir in der **Aula** aus dem Buch *Momo*.
 
-          Das Fest ist am **Samstag, 6. Juni**, ab **14 Uhr** auf dem **Schulhof**. Wir spielen *Der Fuchs und die
-          Trauben*.
+          Diesmal ist der Eingang nicht vorn, sondern an der **Turnhalle**.
 
-          Bitte bringen Sie einen Kuchen mit.
+          Wir bringen Kissen mit. Es wird richtig gemütlich.
+
+          *Überlegt habe ich bei „Turnhalle“: Sie ist wichtig, weil der Eingang neu ist.*
