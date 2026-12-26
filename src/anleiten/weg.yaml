@@ -39,7 +39,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ali hilft nur die erste Nachricht. Sie sagt an jeder Stelle, an der er sich entscheiden muss, zwei Dinge: **wohin**
+          Ali hilft nur die Nachricht mit der Kirche und „links“. Sie sagt an jeder Stelle, an der er sich entscheiden muss, zwei Dinge: **wohin**
           (links, rechts, geradeaus) und **woran** er die Stelle erkennt (die Kirche, das rote Tor). Fehlt eins davon, muss er
           raten. Die Sätze stehen in der Reihenfolge, in der er sie unterwegs braucht.
 
@@ -146,7 +146,7 @@ blocks:
           Die sechste Frage: Kann jemand meinen Weg oder Vorgang Schritt für Schritt nachgehen, ohne zu fragen?
       - type: figure
         image: images/stadtplan.svg
-        alt: "Stadtplan. Oben liegt der Bahnhof. Von ihm führt die Bahnhofstraße nach unten zum Brunnen. Am Brunnen geht auf dem Plan nach rechts die Gartenstraße ab, nach links der Turmweg. Die Bahnhofstraße führt auch weiter nach unten. An der Gartenstraße steht rechts die Schule. Dort geht der Lindenweg nach unten ab, die Gartenstraße führt weiter. Am Lindenweg steht auf dem Plan rechts das Haus mit dem roten Tor."
+        alt: "Stadtplan. Oben liegt der Bahnhof. Von ihm führt die Bahnhofstraße nach unten zum Brunnen. Am Brunnen geht auf dem Plan nach rechts die Gartenstraße ab, nach links der Turmweg. Die Bahnhofstraße führt auch weiter nach unten. Oberhalb der Gartenstraße steht auf dem Plan rechts die Schule. Dort geht der Lindenweg nach unten ab, die Gartenstraße führt weiter. Am Lindenweg steht auf dem Plan rechts das Haus mit dem roten Tor."
         caption: |
           Der Plan in Worten: Oben der Bahnhof, von ihm führt die **Bahnhofstraße** nach unten zum **Brunnen**. Dort geht
           auf dem Plan nach rechts die **Gartenstraße** ab, nach links der **Turmweg**. An der **Schule** zweigt der

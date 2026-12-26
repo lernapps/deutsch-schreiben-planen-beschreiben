@@ -41,14 +41,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          In Jonas’ Einladung steckt mehr als ein Fehler. Beim bloßen Durchlesen sieht man oft nur einen Teil. Darum ist
-          die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: jedes Mal mit nur **einer** Frage der
+          In Jonas’ Einladung steckt mehr als ein Fehler, und beim bloßen Durchlesen sieht man oft nur einen Teil. Darum
+          ist die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: jedes Mal mit nur **einer** Frage der
           Checkliste.
 
-          Jede Frage hat ihre Probe. Zu *Leser und Ziel* fragst du bei jedem Satz: Braucht die Person das? Zum *Plan* legst du
-          deine Stichworte daneben und hakst ab, was im Text steht. Zur *Überschrift* prüfst du, ob sie zum ganzen Text passt.
-          Ob alles *verständlich* ist, hörst du, wenn du laut liest: Du stockst, oder dasselbe Wort klingt immer wieder. „Der
-          Hamster ist klein. Der Hamster frisst.“ wird zu „Unser Hamster ist klein. Er frisst gern.“
+          Jede Frage hat ihre Probe. Zu *Leser und Ziel* fragst du bei jedem Satz: Braucht die Person das, und passt er
+          zu ihr? Dabei fällt „Hallo Leute“ auf, das zu Großeltern nicht passt. Zum *Plan* legst du deine Stichworte
+          daneben und hakst ab: Der Ort steht im Plan, aber nicht im Text. Zur *Überschrift* prüfst du, ob sie zum ganzen
+          Text passt. Jonas hat noch keine. Ob alles *verständlich* ist, hörst du, wenn du laut liest: „Theater Theater,
+          wird gut“ stockt. Besser ist: „Liebe Oma, lieber Opa, am Freitag spielen wir in der Aula Theater.“
 
           **Merke: Such zu jedem Mangel die Stelle, ändere sie und lies sie noch einmal.**
       - type: vue-component
@@ -130,9 +131,9 @@ blocks:
           a: { pick: 1, from: { data: mangelsaetze } }
         task:
           text: |
-            In einem Text an **{{a.leser}}** steht: „{{a.satz}}“
+            Dieser Entwurf geht an **{{a.leser}}**: „{{a.satz}}“
 
-            Bei welcher Frage fällt dieser Satz durch?
+            Bei welcher Frage fällt der Entwurf durch?
         answer:
           value: a.frage
           compare: { choice: [Leser und Ziel, Plan, Überschrift, "verständlich, ohne Wiederholung"] }
@@ -221,5 +222,5 @@ blocks:
         solution: |
           *Frage 1:* „Mach mal“ sagt Herrn Baum nicht, was er tun soll. *Frage 4:* „die Katze“ klingt dreimal.
 
-          „Lieber Herr Baum, ich bin von Freitag bis Sonntag weg. Könnten Sie bitte morgens und abends meine Katze füttern?
-          Ihr Futter steht im Flur. Den Schlüssel bringe ich Ihnen am Donnerstag. Vielen Dank! Lea“
+          „Lieber Herr Baum, ich bin von Freitag bis Sonntag weg. Könnten Sie bitte meine Katze versorgen? Füttern Sie sie morgens und abends.
+          Das Futter steht im Flur. Den Schlüssel bringe ich Ihnen am Donnerstag. Vielen Dank! Viele Grüße, …“

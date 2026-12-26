@@ -39,7 +39,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nur die erste Beschreibung nennt Dinge, die man auf dem Schulfest sehen kann. „Sympathisch“ oder „isst gern Pizza“
+          Nur die Beschreibung mit Haaren, Jacke, Hose und Buch nennt Dinge, die man auf dem Schulfest sehen kann. „Sympathisch“ oder „isst gern Pizza“
           steht niemandem ins Gesicht geschrieben, und eine Vermutung kann falsch sein. Darum gilt wie bei Gegenständen:
           sachlich, genau, im Präsens. „Coole Jacke“ wird zu „gelbe Jacke“, „sieht nett aus“ zu „lächelt“.
 
@@ -78,8 +78,8 @@ blocks:
           motiv: person
           namen: { data: bildnamen }
           texte:
-            frage: Schau dir die Zeichnung an. Wie ist jeder Satz?
-            genau: genau
+            frage: "Schau dir die Zeichnung an. Wie ist jeder Satz? „Stimmt nicht“ heißt: klar gesagt, aber am Bild falsch."
+            genau: genau und richtig
             vage: ungenau
             wertet: wertend
             falsch: stimmt nicht
@@ -176,15 +176,15 @@ blocks:
         props:
           art: person
           merkmale:
-            - { merkmal: haare, wert: schwarz }
+            - { merkmal: haare, wert: rot }
             - { merkmal: jacke, wert: gelb }
             - { merkmal: hose, wert: blau }
             - { merkmal: brille, wert: mit }
             - { merkmal: kopf, wert: muetze }
             - { merkmal: hand, wert: schirm }
-          beschreibung: "Zeichnung eines Kindes: schwarze Haare, Brille, graue Mütze, gelbe Jacke, blaue Hose, blauer Regenschirm."
+          beschreibung: "Zeichnung eines Kindes: rote Haare, Brille, graue Mütze, gelbe Jacke, blaue Hose, blauer Regenschirm."
         nojs: |
-          Ein Kind mit schwarzen Haaren, Brille, grauer Mütze, gelber Jacke, blauer Hose und blauem Regenschirm.
+          Ein Kind mit roten Haaren, Brille, grauer Mütze, gelber Jacke, blauer Hose und blauem Regenschirm.
       - type: open-task
         id: person-eigener
         task: |
@@ -203,12 +203,12 @@ blocks:
               Die graue Mütze und die Brille stehen drin: Sie unterscheiden das Kind von den beiden anderen.
             source: /beschreiben/person/#regel
           - text: |-
-              Zuerst kommt der Gesamteindruck mit der gelben Jacke, dann der Kopf mit schwarzen Haaren, Brille und Mütze.
+              Zuerst kommt der Gesamteindruck mit der gelben Jacke, dann der Kopf mit roten Haaren, Brille und Mütze.
             source: /beschreiben/person/#regel
           - text: |-
               Dann folgen die blaue Hose und der blaue Regenschirm.
             source: /beschreiben/person/#regel
         solution: |
           1. Bens Satz nennt nichts, was die drei Kinder unterscheidet.
-          2. Gesucht wird ein Kind mit gelber Jacke. Es hat schwarze Haare und trägt eine Brille und eine graue Mütze. Seine
+          2. Gesucht wird ein Kind mit gelber Jacke. Es hat rote Haare und trägt eine Brille und eine graue Mütze. Seine
           Hose ist blau. In der Hand hält es einen blauen Regenschirm.

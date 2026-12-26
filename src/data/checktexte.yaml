@@ -126,9 +126,9 @@
   saetze:
     - "Überschrift: Staffellauf in der Turnhalle"
     - "Am Freitag um 11 Uhr fand in der Turnhalle der Staffellauf statt."
-    - "Zuerst führte die zweite Klasse."
+    - "Zuerst führte die rote Staffel."
     - "Dann fiel ihr der Staffelstab zu Boden."
-    - "So gewann die erste Klasse."
+    - "So gewann die blaue Staffel."
     - "Am Ende bekamen alle Urkunden."
   maengel:
     - { frage: leser, satz: 4, text: "Mein Onkel läuft auch gern, aber nicht hier.", neu: true, offen: [plan, bericht] }
@@ -147,7 +147,7 @@
         text: "Stellt euch vor, da knallte doch glatt der Stab auf den Boden!",
         offen: [leser],
       }
-    - { frage: bericht, satz: 3, text: "Zuerst wird die zweite Klasse führen.", offen: [leser] }
+    - { frage: bericht, satz: 3, text: "Zuerst wird die rote Staffel führen.", offen: [leser] }
 - id: fundmeldung
   auftrag: "Das Fundbüro bekommt diese Beschreibung eines verlorenen Schals."
   plan: "Anfang: was gesucht wird. Mitte: Farbe, Muster, Länge, Besonderheit. Schluss: wo man sich meldet."
@@ -157,7 +157,7 @@
     - "Gesucht wird ein langer Schal."
     - "Er ist rot und weiß gestreift."
     - "An einem Ende hat er Fransen."
-    - "Wer ihn findet, meldet sich bitte in Klasse 2."
+    - "Wer ihn findet, meldet sich bitte im Sekretariat."
   maengel:
     - { frage: leser, satz: 4, text: "Am Wochenende war ich im Kino.", neu: true, offen: [beschreiben] }
     - { frage: absaetze, satz: 1, text: "Überschrift: Die Fransen" }

@@ -20,7 +20,7 @@ blocks:
         id: sach-einstieg
         text: Welcher Text ist ein Bericht?
         options:
-          - text: "„Um halb zehn stieß ein Ball den Kürbis an. Der Kürbis rollte die Treppe hinunter.“"
+          - text: "„Kurz nach halb zehn stieß ein Ball den Kürbis an. Der Kürbis rollte die Treppe hinunter.“"
             correct: true
             info: "Zeit, Ursache, Ablauf, ohne Gefühle."
           - text: "„Plötzlich – oh nein! – flog ein Ball heran, und der arme Kürbis purzelte los.“"
@@ -41,7 +41,7 @@ blocks:
         text: |
           Alle vier Texte handeln vom Kürbis, aber nur einer bleibt bei dem, was geschah. „Oh nein!“ und „der arme Kürbis“ sagen,
           wie man es finden soll. Darum ist ein Bericht **sachlich**: keine Ausrufe, keine Gefühle, keine Spannungswörter wie
-          „plötzlich wie verrückt“, und auch kein kleines Wort wie „zum Glück“, das bewertet.
+          „plötzlich“, und auch kein kleines Wort wie „zum Glück“, das bewertet.
 
           Weil alles schon vorbei ist, steht der Bericht im **Präteritum**: „Der Kürbis fiel hin.“ Was jemand gesagt hat, gibst
           du ohne wörtliche Rede wieder. Aus „‚Halt!‘, schrie Ben“ wird „Ben rief, dass alle stehen bleiben sollten.“
@@ -189,7 +189,7 @@ blocks:
           Ben will das für die Schülerzeitung einreichen:
 
           „Boah, der Vorlesewettbewerb am Dienstag war der Hammer! Um 10 Uhr ging’s in der Bücherei los. Sechs Kinder lesen vor,
-          und drei aus der Jury hören zu, total streng! Dann ruft Frau Sommer: ‚Gewonnen hat Ali!‘ Ali kriegt eine Urkunde.“
+          und die Jury, drei Leute, hört zu, total streng! Dann ruft Frau Sommer: ‚Gewonnen hat Ali!‘ Ali kriegt eine Urkunde.“
 
           Schreib daraus einen Bericht von vier bis sechs Sätzen.
         answer: [text, photo]
@@ -208,4 +208,4 @@ blocks:
             source: /berichten/sachlich/#regel
         solution: |
           Am Dienstag um 10 Uhr fand in der Bücherei der Vorlesewettbewerb statt. Sechs Kinder lasen vor. Eine Jury aus drei
-          Personen hörte zu. Dann verkündete Frau Sommer, dass Ali gewonnen hatte. Ali erhielt eine Urkunde.
+          Personen hörte zu. Dann gab Frau Sommer Ali als Sieger bekannt. Ali erhielt eine Urkunde.

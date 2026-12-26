@@ -42,14 +42,14 @@ blocks:
       - type: text
         text: |
           Antons Zettel zeigt das Problem. Die Wörter stehen so da, wie sie ihm einfielen. *Brote* und *Bus* haben wenig
-          miteinander zu tun, und das *Fußballergebnis* hat mit dem Wald gar nichts zu tun. Darum geht Anton in drei Schritten
-          vor, und das ist die zweite Station des Schreibfahrplans, der **Plan**.
+          miteinander zu tun, und das *Fußballergebnis* hat mit dem Wald gar nichts zu tun. Darum geht Anton in drei
+          Schritten vor, und das ist die zweite Station des Schreibfahrplans, der **Plan**.
 
-          Zuerst **sammelt** er alles, ohne zu prüfen. Er kann die Einfälle rund um das Thema schreiben und verbinden, was
-          zusammengehört. Das heißt **Cluster**. Dann **ordnet** er: Was zusammengehört, bekommt einen gemeinsamen Namen, den
-          **Oberbegriff**. *Bus* und *Treffpunkt* gehören zum Weg, *Fuchsspur* und *Fernglas* zu den Erlebnissen, *Brote* zum
-          Essen. Zum Schluss **streicht** er, was der Leser für das Ziel nicht braucht. Dafür hilft die erste Frage: Wer liest,
-          und was soll er wissen?
+          Zuerst **sammelt** er alles, ohne zu prüfen. Dann **ordnet** er: Was zusammengehört, bekommt einen gemeinsamen
+          Namen, den **Oberbegriff**. *Bus* gehört zum Weg, *Fuchsspur*, *Fernglas* und *Regen* zu den Erlebnissen,
+          *Brote* zum Essen. So entsteht eine **Mindmap**: das Thema in der Mitte, für jeden Oberbegriff ein **Ast**. Zum
+          Schluss **streicht** er, was der Leser nicht braucht, hier das Fußballergebnis. Dafür hilft die erste Frage:
+          Wer liest, und was soll er wissen?
 
           **Merke: Gestrichen wird nicht, was dir nicht gefällt, sondern was dein Leser nicht braucht.**
       - type: definition

@@ -107,7 +107,7 @@ blocks:
           - text: "„Trage Zahnpasta auf und reinige die Kauflächen mit kreisenden Bewegungen.“"
             correct: false
             info: "Die Wörter „Kauflächen“ und „kreisende Bewegungen“ kennt er vielleicht nicht."
-          - text: "„Zahnpasta drauf. Putz oben hin und her, außen im Kreis und innen.“"
+          - text: "„Zahnpasta drauf. Putz oben auf den Zähnen hin und her, dann außen und innen.“"
             correct: true
             info: "Kurze Sätze, bekannte Wörter, ein Schritt nach dem anderen."
           - text: "„Halte die Bürste schräg ans Zahnfleisch und wische von Rot nach Weiß.“"
@@ -182,21 +182,21 @@ blocks:
           „Yo Ben! Unser Seifenkistenrennen braucht den Hof, sonst fällt es flach. Frag ich die Stein morgen. Nächsten Samstag
           ab 10 wär mega. Übrigens hat mein Kaninchen Junge!“
 
-          Jetzt schreibst du selbst an die Schulleiterin, Frau Stein. Mach aus der Nachricht an Ben eine Bitte an sie.
+          Jetzt schreibst du selbst an die Schulleiterin, Frau Demir. Mach aus der Nachricht an Ben eine Bitte an sie.
         answer: [text, photo]
         points:
           - text: |-
-              Ich bitte Frau Stein, dass wir den Schulhof für unser Seifenkistenrennen benutzen dürfen.
+              Ich bitte Frau Demir, dass wir den Schulhof für unser Seifenkistenrennen benutzen dürfen.
             source: /ziel/wer-liest/#regel
           - text: |-
               „Nächsten Samstag ab 10 Uhr“ steht drin, damit sie prüfen kann, ob der Hof dann frei ist.
             source: /ziel/wer-liest/#regel
           - text: |-
-              „Yo“, „die Stein“ und „mega“ sind weg: Ich schreibe „Sehr geehrte Frau Stein“ und „Sie“ groß.
+              „Yo“, „die Stein“ und „mega“ sind weg: Ich schreibe „Sehr geehrte Frau Demir“ und „Sie“ groß.
             source: /ziel/passend-schreiben/#regel
           - text: |-
-              Das Kaninchen fehlt: Für ihr Ja braucht Frau Stein es nicht.
+              Das Kaninchen fehlt: Für ihr Ja braucht Frau Demir es nicht.
             source: /ziel/passend-schreiben/#regel
         solution: |
-          Sehr geehrte Frau Stein, wir planen ein Seifenkistenrennen. Dürfen wir dafür nächsten Samstag ab 10 Uhr den Schulhof
-          benutzen? Bitte sagen Sie uns, ob das geht. Viele Grüße, Lea
+          Sehr geehrte Frau Demir, wir planen ein Seifenkistenrennen. Dürfen wir dafür nächsten Samstag ab 10 Uhr den Schulhof
+          benutzen? Bitte sagen Sie uns, ob das geht. Viele Grüße, …

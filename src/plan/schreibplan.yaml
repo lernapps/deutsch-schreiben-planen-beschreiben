@@ -184,7 +184,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zur ersten Frage kommt die zweite: Folgt dein Text deinem Plan?
+          Zur ersten Frage kommt die zweite. Du brauchst sie, sobald du nach deinem Plan schreibst.
       - type: vue-component
         id: plan-checkliste
         component: ChecklisteAnzeige

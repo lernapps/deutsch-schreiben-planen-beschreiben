@@ -45,8 +45,8 @@ blocks:
 
           Darum nutzt du **Fett** nur für das, was der Leser sofort finden muss, oft Tag, Uhrzeit und Ort. *Kursiv* steht für
           Titel von Büchern, Filmen oder Theaterstücken; auf Papier setzt du sie in Anführungszeichen. Alles andere bleibt
-          normal, und eine Schriftart reicht. Aus „**Kommt** **alle** **am** **Freitag** **in** **die** **Aula**!“ wird so:
-          „Kommt alle am **Freitag** in die **Aula**!“
+          normal, und eine Schriftart reicht. Aus „**Kommt** **alle** **am** **Freitag** **um** **15 Uhr** **in** **die** **Aula**!“ wird so:
+          „Kommt alle am **Freitag** um **15 Uhr** in die **Aula**!“
 
           **Merke: Frag bei jedem Wort, das du hervorheben willst: Sucht der Leser genau das?**
   - type: section
@@ -123,7 +123,17 @@ blocks:
                   {
                     "absaetze": [],
                     "ueberschrift": -1,
-                    "stile": { "0": "normal", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
+                    "stile":
+                      {
+                        "0": "normal",
+                        "1": "fett",
+                        "2": "kursiv",
+                        "3": "fett",
+                        "4": "fett",
+                        "5": "normal",
+                        "6": "normal",
+                        "7": "normal",
+                      },
                   },
               }
           rejected:
@@ -133,7 +143,17 @@ blocks:
                   {
                     "absaetze": [],
                     "ueberschrift": -1,
-                    "stile": { "0": "fett", "1": "fett", "2": "kursiv", "3": "fett", "4": "fett", "5": "normal" },
+                    "stile":
+                      {
+                        "0": "fett",
+                        "1": "fett",
+                        "2": "kursiv",
+                        "3": "fett",
+                        "4": "fett",
+                        "5": "normal",
+                        "6": "normal",
+                        "7": "normal",
+                      },
                   },
               }
       - type: single-choice
@@ -183,21 +203,21 @@ blocks:
         answer: [text, photo]
         points:
           - text: |-
-              Fett sind „3. März“, „18 Uhr“ und „Aula“: Danach sucht, wer kommen will.
+              Fett sind „Freitag, 3. März“, „18 Uhr“ und „Aula“: Danach sucht, wer kommen will.
             source: /rechner/formatieren/#regel
           - text: |-
               Auch „Turnhalle“ ist fett, weil der Eingang anders ist als sonst und man sonst vor der falschen Tür steht.
             source: /rechner/formatieren/#regel
           - text: |-
-              „Momo“ ist kursiv oder steht in Anführungszeichen, weil es ein Buchtitel ist.
+              „Momo“ ist kursiv oder in Anführungszeichen; „Achtung“ und „richtig gemütlich“ sind normal, weil niemand danach sucht.
             source: /rechner/formatieren/#regel
           - text: |-
-              „Achtung“, „lesen“ und „richtig gemütlich“ sind normal, weil niemand nach ihnen sucht.
-            source: /rechner/formatieren/#regel
+              Der Aushang hat eine Überschrift, und Termin, Eingang und Mitbringen stehen in eigenen Absätzen.
+            source: /rechner/gliedern/#regel
         solution: |
           **Einladung zur Lesenacht**
 
-          Am Freitag, **3. März**, ab **18 Uhr** lesen wir in der **Aula** aus dem Buch *Momo*.
+          Am **Freitag, 3. März**, ab **18 Uhr** lesen wir in der **Aula** aus dem Buch *Momo*.
 
           Diesmal ist der Eingang nicht vorn, sondern an der **Turnhalle**.
 

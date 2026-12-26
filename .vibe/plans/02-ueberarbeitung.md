@@ -200,12 +200,14 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit begonnen; Recherche und Plan bestätigt, Vorschau-PR offen und grün, noch nicht veröffentlicht (Merge durch den Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0. Nach dem Plan kam keine Nachricht des Creators.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch: gemeinsame Regeln sagen `work`, der Auftrag `ueberarbeitung`; der Auftrag gilt.
+- Lerner- und Fachprüfung: statt eigener Läufe der Fable-Prüfer (Auftrag, Schritt 6).
+- Offen gelassen: `formatieren-verschieben` bleibt auf der Formatieren-Seite (Titel „bearbeiten“); zwei Hinweise `explainer-text-load`; Auswahlfeld „KI-Tutor“ ragt bei 360 px über (Vorlage, gemeldet).

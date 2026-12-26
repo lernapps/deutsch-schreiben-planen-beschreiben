@@ -328,13 +328,48 @@
         text: "Ben aus der Klasse",
         hinweis: "Nennt die Angabe eine Person, eine Zeit, einen Ort oder einen Grund?",
       }
-    - { id: wf2, fach: wer, text: "der Hausmeister Herr Yilmaz", hinweis: "Ist das eine Person?" }
-    - { id: wf3, fach: wann, text: "um halb zehn", hinweis: "Antwortet die Angabe auf die Zeit?" }
-    - { id: wf4, fach: wann, text: "nach der zweiten Stunde", hinweis: "Antwortet die Angabe auf die Zeit?" }
-    - { id: wf5, fach: wo, text: "auf der Treppe zum Schulhof", hinweis: "Nennt die Angabe eine Stelle?" }
-    - { id: wf6, fach: wo, text: "neben dem Fahrradständer", hinweis: "Nennt die Angabe eine Stelle?" }
-    - { id: wf7, fach: warum, text: "weil ein Ball dagegen flog", hinweis: "Nennt die Angabe eine Ursache?" }
-    - { id: wf8, fach: warum, text: "weil Ben ein Tor schießen wollte", hinweis: "Nennt die Angabe eine Ursache?" }
+    - {
+        id: wf2,
+        fach: wer,
+        text: "der Hausmeister Herr Yilmaz",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
+    - {
+        id: wf3,
+        fach: wann,
+        text: "um halb zehn",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
+    - {
+        id: wf4,
+        fach: wann,
+        text: "nach der zweiten Stunde",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
+    - {
+        id: wf5,
+        fach: wo,
+        text: "auf der Treppe zum Schulhof",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
+    - {
+        id: wf6,
+        fach: wo,
+        text: "neben dem Fahrradständer",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
+    - {
+        id: wf7,
+        fach: warum,
+        text: "weil ein Ball dagegen flog",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
+    - {
+        id: wf8,
+        fach: warum,
+        text: "weil Ben ein Tor schießen wollte",
+        hinweis: "Welche Frage würdest du stellen, um genau diese Angabe zu erfahren?",
+      }
     - id: wf9
       fach: warum
       text: "wegen eines Torschusses am Morgen"
@@ -369,7 +404,7 @@
     - {
         id: sb2,
         fach: ja,
-        text: "Klasse 2 führte nach zwei Runden.",
+        text: "Die rote Staffel führte nach zwei Runden.",
         hinweis: "Ist der Satz sachlich und im Präteritum?",
       }
     - { id: sb3, fach: ja, text: "Der Staffelstab fiel zu Boden.", hinweis: "Ist der Satz sachlich und im Präteritum?" }
@@ -386,9 +421,14 @@
         text: "Stell dir vor, dann fiel auch noch der Stab!",
         hinweis: "Spricht der Satz die Leser zum Mitfiebern an?",
       }
-    - { id: sb7, fach: nein, text: "Klasse 1 läuft und läuft und gewinnt.", hinweis: "In welcher Zeit steht der Satz?" }
+    - {
+        id: sb7,
+        fach: nein,
+        text: "Die blaue Staffel läuft und läuft und gewinnt.",
+        hinweis: "In welcher Zeit steht der Satz?",
+      }
     - id: sb8
       fach: nein
-      text: "Leider verlor Klasse 2 den Lauf."
+      text: "Leider verlor die rote Staffel den Lauf."
       hinweis: "Steht in dem Satz nur, was geschah?"
       grenzfall: "klingt sachlich, aber „leider“ bewertet, wie jemand das fand."

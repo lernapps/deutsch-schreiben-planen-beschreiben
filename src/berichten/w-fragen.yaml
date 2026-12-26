@@ -43,8 +43,8 @@ blocks:
         text: |
           Die Farbe des Kürbisses braucht Frau Sommer nicht. Sie will sich vorstellen können, was passiert ist, und dafür fragt
           sie: **Wer** war beteiligt? **Was** geschah? **Wann?** **Wo?** **Wie** lief es ab? Und **warum**? Das sind die
-          **W-Fragen**. Beim Kürbis: Ben stellte ihn um halb zehn auf die Treppe zum Schulhof, ein Ball stieß ihn an, und er
-          rollte Stufe für Stufe hinunter.
+          **W-Fragen**. Beim Kürbis: **wer** Ben, **wann** um halb zehn, **wo** auf der Treppe zum Schulhof, **was** der Kürbis
+          rollte, **wie** Stufe für Stufe, **warum** ein Ball stieß ihn an.
 
           Damit Frau Sommer nichts verwechselt, erzählst du in der Reihenfolge, in der es **geschah**, nicht in der, in der es
           dir einfällt. Die Ursache kommt vor der Folge. Was nur spannend war, aber nichts erklärt, lässt du weg.
@@ -163,7 +163,7 @@ blocks:
         answer: [text, photo]
         points:
           - text: |-
-              Wer, wann, wo: Ben und Herr Yilmaz, Mittwoch in der großen Pause, an der Turnhalle.
+              Wer, was, wann, wo: Ben und Herr Yilmaz; ein Ball in der Regenrinne; Mittwoch, große Pause; an der Turnhalle.
             source: /berichten/w-fragen/#regel
           - text: |-
               Reihenfolge: Ball landet in der Regenrinne, Ben holt Herrn Yilmaz, Herr Yilmaz stellt die Leiter an.
@@ -172,11 +172,11 @@ blocks:
               Alis „vor der Pause“ übernehme ich nicht: Da lag der Ball noch gar nicht oben, und Ali ist unsicher („ich glaube“).
             source: /berichten/w-fragen/#regel
           - text: |-
-              Warum die Leiter kam: Der Ball lag in der Regenrinne.
+              Warum der Ball dort lag: Ben schoss ihn in der Pause hoch.
             source: /berichten/w-fragen/#regel
         solution: |
-          **Wer:** Ben, Herr Yilmaz · **Wann:** Mittwoch, große Pause · **Wo:** Turnhalle · **Warum:** Der Ball lag in der
-          Regenrinne.
+          **Wer:** Ben, Herr Yilmaz · **Was:** Ball in der Regenrinne · **Wann:** Mittwoch, große Pause · **Wo:** Turnhalle ·
+          **Warum:** Ben schoss den Ball hoch.
 
           **Reihenfolge:** Ben schoss den Ball in die Regenrinne. Nach der Pause holte er Herrn Yilmaz. Herr Yilmaz stellte die
           Leiter an die Turnhalle.

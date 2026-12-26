@@ -159,7 +159,7 @@ blocks:
             info: "Höflich, aber welches Tor?"
           - text: "Dass Tim die Bitte selbst geschrieben und unterschrieben hat."
             correct: false
-            info: "Der Name steht da. Es fehlt, was er tun soll."
+            info: "Der Name steht da. Es fehlt, welches Tor und bis wann."
         explanation: "Frag: Kann der Leser mit diesem Text handeln?"
       - type: single-choice
         id: wer-liest-planen
@@ -186,7 +186,7 @@ blocks:
         options:
           - text: "„Wer das Spiel anfangen darf, wird zuvor durch Würfeln ermittelt.“"
             correct: false
-            info: "Kürzer ist es nicht leichter: „ermittelt“ kennt er vielleicht nicht."
+            info: "Andere Wörter, aber nicht leichter: „ermittelt“ kennt er vielleicht nicht."
           - text: "„Der Jüngste darf anfangen. Dann geht es reihum.“"
             correct: false
             info: "Leicht zu verstehen, aber es ist eine andere Regel."

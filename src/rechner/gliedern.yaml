@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ben tippt: „Wir backen Bananenbrot für Riesen. Man braucht 100 Bananen. Zuerst zerdrückst du sie. Dann kommt das
-          Mehl dazu. Der Ofen muss so groß wie ein Schulbus sein. Guten Appetit!“
+          Ben tippt: „Wir backen Bananenbrot für Riesen. Man braucht 100 Bananen und einen Ofen so groß wie ein Schulbus.
+          Zuerst zerdrückst du die Bananen. Dann kommt das Mehl dazu. Guten Appetit!“
       - type: single-choice
         id: gliedern-einstieg
         text: "Was macht Bens Text am schnellsten übersichtlich?"
@@ -41,8 +41,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Bens Sätze handeln von drei Dingen: von den Zutaten, von den Schritten und vom Gruß. Im Block sieht man nicht, wo eines
-          endet und das nächste beginnt. Dafür gibt es den **Absatz**: Er hält zusammen, was zu einem Gedanken gehört. Die
+          Nach dem ersten Satz folgen bei Ben drei Gedanken: was man braucht, was man tut und der Gruß. Im Block sieht man
+          nicht, wo einer endet und der nächste beginnt. Dafür gibt es den **Absatz**: Er hält zusammen, was zu einem Gedanken gehört. Die
           **Überschrift** sagt darüber, worum es im ganzen Text geht. Hattest du einen Plan, sind die Absätze leicht gefunden,
           denn jeder Punkt des Plans bekommt seinen.
 
@@ -105,7 +105,7 @@ blocks:
           accepted:
             - { seed: 1, answer: { "absaetze": [1, 3, 5], "ueberschrift": 0, "stile": {} } }
           rejected:
-            - { seed: 1, answer: { "absaetze": [3, 5], "ueberschrift": 0, "stile": {} } }
+            - { seed: 1, answer: { "absaetze": [5], "ueberschrift": 0, "stile": {} } }
       - type: single-choice
         id: gliedern-zuviel
         text: "„Wir kochten Nudeln. Dazu gab es Soße aus Tomaten. Nach dem Essen spielten wir Fangen.“ Wo beginnt ein neuer Absatz?"
@@ -163,4 +163,5 @@ blocks:
 
           Bitte klopf nicht an die Scheibe, das erschreckt die Fische. Der Deckel bleibt immer zu.
 
-          *Den Satz mit der Prise habe ich markiert, ausgeschnitten und hinter den Satz zum Futter eingefügt.*
+          *Den Satz mit der Prise habe ich markiert, ausgeschnitten und hinter den Satz zum Futter eingefügt, weil er sagt, wie
+          man füttert.*
