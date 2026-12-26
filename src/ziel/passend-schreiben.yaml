@@ -6,6 +6,10 @@ scope: |
   Die Kinder wählen Anrede und Wörter passend zum Adressaten, streichen Sätze, die das Ziel nicht braucht, und schreiben
   selbst eine Bitte. Sie nutzen die erste Frage der Checkliste.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, wer liest und was dann passieren soll. Damit ist noch nicht entschieden, **wie** du es sagst. Eine
+      Bitte, über die deine Freundin lacht, kann bei der Schulleitung schiefgehen.
   - type: section
     id: einstieg
     title: Wie fragt Lea Frau Demir?
@@ -32,39 +36,25 @@ blocks:
         explanation: Die Nachricht muss zur Person und zum Ziel passen.
   - type: section
     id: regel
-    title: So passt ein Text zum Leser
+    title: "Der Leser bestimmt Anrede, Wörter und Inhalt"
     blocks:
       - type: text
         text: |
-          Du schreibst für einen **Adressaten**. Nach ihm richten sich drei Dinge: die **Anrede**, die **Wörter** und die
-          **Genauigkeit**.
-      - type: table
-        caption: Anrede und Wörter für drei Leser
-        header: [Leser, Anrede, So sprichst du]
-        rowHeaders: true
-        rows:
-          - [deine Freundin, "Hallo Mia,", "du; kurze Sätze, eure Wörter"]
-          - [eine erwachsene Person, "Sehr geehrter Herr Kaya,", "Sie, Ihnen; höflich und genau"]
-          - [ein jüngeres Kind, "Hallo Ben,", "du; bekannte Wörter, ein Schritt je Satz"]
+          Lea will von Frau Demir ein Ja. „Hi“ und „okay“ klingen, als spräche Lea mit einer Freundin. Und eine höfliche
+          Nachricht ohne Bitte oder ohne die Angabe, um welche Wand es geht, hilft Frau Demir auch nicht. Nach dem **Adressaten**
+          richten sich also drei Dinge:
+
+          - Die **Anrede:** „Hallo Mia“ für die Freundin, „Sehr geehrter Herr Kaya“ für einen Erwachsenen, den du kaum kennst.
+          - Die **Wörter:** Einem jüngeren Kind schreibst du Wörter, die es kennt, und einen Schritt je Satz.
+          - Der **Inhalt:** Was der Leser braucht, um dein Ziel zu erfüllen, steht drin. Alles andere lenkt ihn ab.
+
+          An Mia schreibst du: „Kommst du am Samstag? Bring was zu essen mit!“ An Herrn Kaya: „Kommen Sie am Samstag? Bitte
+          bringen Sie etwas zu essen mit.“ Die Bitte ist dieselbe, nur der Leser ist ein anderer.
+
+          **Merke: Stell dir beim Lesen deines Satzes vor, du wärst der Adressat.**
       - type: definition
         term: Höflichkeitsanrede
         explanation: Wenn du „Sie“ zu einer erwachsenen Person sagst, schreibst du „Sie“, „Ihr“ und „Ihnen“ groß.
-      - type: example
-        title: Dieselbe Bitte zweimal
-        blocks:
-          - type: text
-            text: |
-              An Mia: „Kommst du am Samstag? Bring was zu essen mit!“
-
-              An Herrn Kaya: „Kommen Sie am Samstag? Bitte bringen Sie etwas zu essen mit.“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Passt die Anrede? Versteht der Leser jedes Wort? Steht da alles, was er braucht, und nichts Überflüssiges?
-
-              Typischer Fehler: Du schreibst jedem gleich, so wie du sprichst.
   - type: section
     id: uebung
     title: Übungen
@@ -169,11 +159,12 @@ blocks:
               }
   - type: section
     id: schreiben
-    title: Du schreibst
+    title: "Du schreibst"
     blocks:
       - type: text
         text: |
-          Die Schreib-Checkliste wächst mit jedem Kapitel. Hier ist die erste Frage. Prüfe damit deine eigene Bitte.
+          Ab jetzt sammelst du Fragen, mit denen du deine eigenen Texte prüfst. Jedes Kapitel bringt eine dazu. Prüfe mit der
+          ersten deine Bitte.
       - type: vue-component
         id: passend-checkliste
         component: ChecklisteAnzeige
@@ -186,20 +177,26 @@ blocks:
       - type: open-task
         id: passend-bitte
         task: |
-          Du fährst zwei Wochen weg. Deine Nachbarin Frau Lang soll in der Zeit deine Blumen gießen. Schreib ihr eine
-          Bitte von drei bis fünf Sätzen.
+          Du hast deinem Freund Ben geschrieben:
+
+          „Yo Ben! Unser Seifenkistenrennen braucht den Hof, sonst fällt es flach. Frag ich die Stein morgen. Nächsten Samstag
+          ab 10 wär mega. Übrigens hat mein Kaninchen Junge!“
+
+          Jetzt schreibst du selbst an die Schulleiterin, Frau Stein. Mach aus der Nachricht an Ben eine Bitte an sie.
         answer: [text, photo]
         points:
-          - { text: "Frau Lang weiß, was sie tun soll, wann und wie oft.", source: /ziel/wer-liest/#regel }
-          - {
-              text: "Die Anrede passt, und „Sie“ und „Ihnen“ sind großgeschrieben.",
-              source: /ziel/passend-schreiben/#regel,
-            }
-          - {
-              text: "Jeder Satz dient der Bitte. Nichts Überflüssiges steht da.",
-              source: /ziel/passend-schreiben/#regel,
-            }
+          - text: |-
+              Ich bitte Frau Stein, dass wir den Schulhof für unser Seifenkistenrennen benutzen dürfen.
+            source: /ziel/wer-liest/#regel
+          - text: |-
+              „Nächsten Samstag ab 10 Uhr“ steht drin, damit sie prüfen kann, ob der Hof dann frei ist.
+            source: /ziel/wer-liest/#regel
+          - text: |-
+              „Yo“, „die Stein“ und „mega“ sind weg: Ich schreibe „Sehr geehrte Frau Stein“ und „Sie“ groß.
+            source: /ziel/passend-schreiben/#regel
+          - text: |-
+              Das Kaninchen fehlt: Für ihr Ja braucht Frau Stein es nicht.
+            source: /ziel/passend-schreiben/#regel
         solution: |
-          Liebe Frau Lang, vom 2. bis zum 16. August bin ich verreist. Könnten Sie in dieser Zeit meine Blumen auf dem
-          Balkon gießen, am besten jeden zweiten Tag? Den Schlüssel bringe ich Ihnen am 1. August vorbei. Vielen Dank!
-          Viele Grüße, Lea
+          Sehr geehrte Frau Stein, wir planen ein Seifenkistenrennen. Dürfen wir dafür nächsten Samstag ab 10 Uhr den Schulhof
+          benutzen? Bitte sagen Sie uns, ob das geht. Viele Grüße, Lea
