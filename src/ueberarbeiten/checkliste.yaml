@@ -41,10 +41,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jonas’ Einladung hat mehrere Fehler zugleich: „Hallo Leute“ passt nicht zu den Großeltern, Uhrzeit und Ort fehlen, und
-          „Theater“ steht dreimal hintereinander. Wer den Text einfach noch einmal durchliest, sieht davon oft nur einen Teil.
-          Darum ist die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: Du liest deinen Text mehrmals, jedes Mal
-          mit nur **einer** Frage der Checkliste.
+          In Jonas’ Einladung steckt mehr als ein Fehler. Beim bloßen Durchlesen sieht man oft nur einen Teil. Darum ist
+          die vierte Station, das **Überarbeiten**, ein Lesen mit Auftrag: jedes Mal mit nur **einer** Frage der
+          Checkliste.
 
           Jede Frage hat ihre Probe. Zu *Leser und Ziel* fragst du bei jedem Satz: Braucht die Person das? Zum *Plan* legst du
           deine Stichworte daneben und hakst ab, was im Text steht. Zur *Überschrift* prüfst du, ob sie zum ganzen Text passt.
@@ -75,7 +74,7 @@ blocks:
           Station 4 ist das Überarbeiten: Erfüllt mein Text jede Frage der Checkliste?
       - type: text
         text: |
-          Hier stehen die vier Fragen, die du bisher gesammelt hast:
+          Deine Fragen bisher:
       - type: vue-component
         id: ueberarbeiten-liste
         component: ChecklisteAnzeige

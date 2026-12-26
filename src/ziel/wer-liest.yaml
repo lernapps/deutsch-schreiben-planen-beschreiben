@@ -45,15 +45,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jede der drei anderen Nachrichten ist freundlich geschrieben, und trotzdem bekommt Krümel damit kein Zuhause. Einmal
-          lesen die Falschen: Kinder dürfen nicht allein entscheiden. Einmal fehlt die Bitte, und einmal erfahren die Eltern nur,
-          was der Hamster frisst. Die richtige Nachricht geht an die, die entscheiden, und sagt ihnen, was sie tun sollen.
+          Die drei anderen Nachrichten sind freundlich, und trotzdem bekommt Krümel damit kein Zuhause: Einmal lesen
+          Kinder, die nicht entscheiden dürfen, einmal fehlt die Bitte, einmal erfahren die Eltern nur, was er frisst.
 
-          Deshalb fragst du vor dem Schreiben zweierlei. **Wer liest das?** Diese Person heißt beim Schreiben **Adressat**. Und:
-          **Was soll sie danach wissen oder tun?** Das ist dein **Ziel**. Du kannst informieren (der Leser weiß etwas), anleiten
-          (er macht etwas nach), um etwas bitten (er tut etwas für dich) oder unterhalten (er hat Spaß). Derselbe Leser kann
-          verschiedene Ziele bekommen: „Der Ausflug endet um 15 Uhr am Bahnhof“ informiert die Eltern, „Bitte holen Sie uns dort
-          ab“ bittet sie.
+          Darum fragst du vor dem Schreiben zweierlei. **Wer liest das?** Diese Person heißt **Adressat**. Und: **Was soll
+          sie danach wissen oder tun?** Das ist dein **Ziel**: informieren, anleiten, um etwas bitten oder unterhalten.
+          „Der Ausflug endet um 15 Uhr“ informiert die Eltern, „Bitte holen Sie uns ab“ bittet sie.
 
           **Merke: Schreib erst, wenn du weißt, wer liest und was er danach wissen oder tun soll.**
       - type: definition
@@ -61,8 +58,7 @@ blocks:
         explanation: Der Adressat ist die Person oder Gruppe, für die du schreibst.
       - type: text
         text: |
-          Ziel und Adressat sind die erste von vier Stationen beim Schreiben. Die anderen drei lernst du in den nächsten
-          Kapiteln. So sieht der **Schreibfahrplan** für Krümels Nachricht aus:
+          Das ist die erste von vier Stationen im **Schreibfahrplan**:
       - type: vue-component
         id: fahrplan-station-1
         component: SchreibfahrplanAnzeige
